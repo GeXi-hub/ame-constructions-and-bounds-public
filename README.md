@@ -1,5 +1,7 @@
 # AME 构造与存在性门槛 · V1.0.4
 
+**Zenodo 版本 DOI（V1.0.4）：[10.5281/zenodo.25469045](https://doi.org/10.5281/zenodo.25469045)**
+
 [浏览 145 项参数与文献分类](./all_results.csv) · [下载证明与验证包](./AME_GitHub_v1.0.4_public.zip) · [引用本项目](./CITATION.cff)
 
 本仓库研究同质绝对最大纠缠态的存在性。这里，AME($N,d$) 表示 $N$ 个局部维数均为 $d$ 的系统的纯态；任取不超过 $\lfloor N/2\rfloor$ 方，其约化态均为最大混合态。

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this version and the relevant mathematical proof; credit the original sources for public inputs."
+title: "Absolutely Maximally Entangled States: Explicit Constructions and Rank Bounds"
+type: software
+authors:
+  - name: "GeXi-hub"
+version: "1.0.4"
+license:
+  - MIT
+  - CC-BY-4.0
+abstract: "Explicit homogeneous AME-state constructions, uniform mixed-state rank bounds, modular proof records and exact finite-field certificates, and a scoped prior-art audit. Mathematical existence and priority assessments are recorded separately."
+keywords:
+  - absolutely maximally entangled states
+  - AME states
+  - quantum codes
+  - finite-field certificates
+  - uniform mixed states
+  - quantum combinatorial designs

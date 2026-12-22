@@ -13,11 +13,19 @@
 .detail code{overflow-wrap:anywhere;max-width:100%}.top .nav{margin-left:auto}</style>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="#top"><span class="mark">A·</span>AME Atlas</a><nav class="nav" aria-label="Navigation"><a href="#atlas">Existence atlas</a><a href="#bounds">Families & ranks</a><a href="#audit">Audit</a><a href="#references">Sources</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="#top"><span class="mark">A·</span>AME Atlas</a><nav class="nav" aria-label="Navigation"><a href="#atlas">Existence atlas</a><a href="#proofs">Selected proofs</a><a href="#bounds">Families & ranks</a><a href="#audit">Audit</a><a href="#references">Sources</a></nav></div></header>
 <main id="top">
 <section class="hero"><div class="wrap"><div><div class="version">V1.0.4 RESEARCH ARCHIVE · GEXI</div><h1>Absolutely maximally entangled states</h1><p>Explore homogeneous AME constructions, archived certificates and explicit comparisons with public results.</p><div class="links"><a class="btn primary" href="#atlas">Explore the atlas</a><a class="btn secondary repo" href="https://github.com/GeXi-hub/ame-constructions-and-bounds-public">GitHub</a><a class="btn secondary" href="https://doi.org/10.5281/zenodo.25469045">V1.0.4 archived DOI</a></div></div><div class="hero-art"><div class="formula">Tr<sub>Aᶜ</sub> |ψ⟩⟨ψ| = I<sub>dᵏ</sub> / d<sup>k</sup></div><div class="small">For every A of size k = ⌊N/2⌋; |ψ⟩ is a pure state of N local d-level systems.</div><div class="mini" aria-hidden="true"><span style="flex:109"></span><span style="flex:15"></span><span style="flex:21"></span></div><div class="small">Priority review is independent of mathematical existence.</div></div></div></section>
 <div class="wrap">
 <div class="stats" id="stats"></div>
+<section class="section" id="proofs">
+<div class="section-head"><div><h2>Selected proofs</h2><p>Open the original V1.0.4 proof PDFs without downloading the full archive. These five parameter pairs remain scoped candidates, not confirmed first results.</p></div></div>
+<div class="columns">
+<article class="panel sub"><h3>AME(15,60) and AME(15,84)</h3><p>Three-layer coupling and exact seven-party cut certificates.</p><a class="btn secondary" href="ame-15-60-and-84-proof.pdf">Open proof PDF</a></article>
+<article class="panel sub"><h3>AME(21,16)</h3><p>Graph-state construction and ten-party cuts. The same module discusses the known AME(20,16) case separately.</p><a class="btn secondary" href="ame-21-16-graph-proof.pdf">Open proof PDF</a></article>
+<article class="panel sub"><h3>AME(21,77) and AME(21,91)</h3><p>Two constructions sharing a rank-seven auxiliary state.</p><a class="btn secondary" href="ame-21-77-and-91-proof.pdf">Open proof PDF</a></article>
+</div>
+</section>
 <section class="section" id="atlas"><div class="section-head"><div><h2>Existence atlas</h2><p>Select a cell for its statement and evidence. Archive grid uses recorded dimensions only; spacing is categorical, not numerical.</p></div><button class="btn" id="download">Export filtered CSV</button></div>
 <div class="panel"><div class="tabbar"><button class="tab" id="archiveTab" aria-pressed="true">Research register</button><button class="tab" id="contextTab" aria-pressed="false">Literature context · small cases</button></div>
 <div class="toolbar" id="filters"><div class="field search"><label for="q">Search parameter or evidence</label><input id="q" placeholder="e.g. 21,16 or CLSS" autocomplete="off"></div><div class="field"><label for="n">Parties N</label><select id="n"></select></div><div class="field"><label for="range">Local dimension d</label><select id="range"></select></div><div class="field"><label for="status">Review status</label><select id="status"></select></div><button class="btn" id="reset">Reset</button></div>
@@ -45,6 +53,13 @@ const routeLabel=s=>({explicit_public:L('Direct public witness','明确公开证
 function E(tag,txt,cls){let x=document.createElement(tag);if(txt!==null&&txt!==undefined)x.textContent=txt;if(cls)x.className=cls;return x}
 function link(txt,url){const a=E('a',txt);a.href=url;return a}
 function repoLink(path){return path==='results/publication_index_v105.csv'?'https://github.com/GeXi-hub/ame-constructions-and-bounds-public/blob/v1.0.4/all_results.csv':'https://github.com/GeXi-hub/ame-constructions-and-bounds-public/releases/download/v1.0.4/AME_GitHub_v1.0.4_public.zip'}
+const directProof = Object.freeze({
+  '15,60':'ame-15-60-and-84-proof.pdf',
+  '15,84':'ame-15-60-and-84-proof.pdf',
+  '21,16':'ame-21-16-graph-proof.pdf',
+  '21,77':'ame-21-77-and-91-proof.pdf',
+  '21,91':'ame-21-77-and-91-proof.pdf'
+});
 function setRepoLinks(){document.querySelectorAll('[data-path]').forEach(a=>a.href=repoLink(a.dataset.path))}
 function opt(sel,val,txt){let o=E('option',txt);o.value=val;sel.append(o)}
 function populate(reset=false){
@@ -68,7 +83,7 @@ function matrix(){let M=$('matrix');M.replaceChildren();let ns=[...new Set(visib
 }
 function choose(x){selected=x;matrix();details()}
 function details(){let d=$('detail');d.replaceChildren();if(!selected){d.append(E('p',L('No matching entry. Adjust the filters.','没有匹配条目，请调整筛选条件。')));return}let x=selected,a=E('div'),b=E('div');a.append(E('div',L('Selected parameter','选中参数'),'label'),E('h3','AME('+x.N+', '+x.d+')'),E('span',statusLabel(st(x)),'pill '+st(x)));
- if(mode==='archive'){b.append(E('p',routeLabel(x.coverage_route)),E('p',x.prior_art_basis));let links=E('div',null,'links');for(const [t,p] of [[L('Proof in ZIP','证明在 ZIP 中'),x.proof_file],[L('Verification in ZIP','验证在 ZIP 中'),x.verification],[L('Audit in ZIP','审计在 ZIP 中'),x.audit_record]]) if(p)for(const s of p.split('; ')){const a=link(t,repoLink(s));a.title=s;links.append(a,E('code',s))};if(x.source_links)for(const u of x.source_links.split('; '))if(u.startsWith('https://'))links.append(link(L('Public source','公开来源'),u));b.append(links)}
+ if(mode==='archive'){b.append(E('p',routeLabel(x.coverage_route)),E('p',x.prior_art_basis));let links=E('div',null,'links');const pdf=directProof[x.N+','+x.d];if(pdf)links.append(link('Open proof PDF',pdf));for(const [t,p] of [[L('Proof in ZIP','证明在 ZIP 中'),x.proof_file],[L('Verification in ZIP','验证在 ZIP 中'),x.verification],[L('Audit in ZIP','审计在 ZIP 中'),x.audit_record]]) if(p)for(const s of p.split('; ')){const a=link(t,repoLink(s));a.title=s;links.append(a,E('code',s))};if(x.source_links)for(const u of x.source_links.split('; '))if(u.startsWith('https://'))links.append(link(L('Public source','公开来源'),u));b.append(links)}
  else{b.append(E('p',x.basis),link(L('Source','来源'),x.url))}
  d.append(a,b)
 }

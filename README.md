@@ -2,7 +2,7 @@
 
 **Absolutely maximally entangled states** · Explicit constructions, existence thresholds, and reproducible certificates.
 
-**[Explore the V1.0.7 interactive atlas](https://gexi-hub.github.io/ame-constructions-and-bounds-public/)** · [Download V1.0.7](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/releases/tag/v1.0.7) · [Historical V1.0.6 DOI](https://doi.org/10.5281/zenodo.25510152)
+**[Explore the V1.0.7 interactive atlas](https://gexi-hub.github.io/ame-constructions-and-bounds-public/)** · [Download V1.0.7](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/releases/tag/v1.0.7) · **[Cite V1.0.7: 10.5281/zenodo.25518758](https://doi.org/10.5281/zenodo.25518758)** · [Historical V1.0.6 DOI](https://doi.org/10.5281/zenodo.25510152)
 
 [![154 archived parameter pairs, 118 scoped candidates, 15 publicly covered, and 21 pending (finite register unchanged)](docs/atlas-overview-v106.png)](https://gexi-hub.github.io/ame-constructions-and-bounds-public/)
 
@@ -34,7 +34,7 @@ The [finite parameter register](docs/publication-index-v106.csv) contains **154 
 
 Download the matching release, extract the archive, and run bash verify.sh --index. The new proof and verification modules are under constructions/even_frobenius_pairs/ and constructions/frobenius_genus2/. Original code is MIT; original mathematical proofs and data are CC BY 4.0. Third-party material retains its source terms.
 
-- **V1.0.7 (latest):** [research archive](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/releases/tag/v1.0.7).
+- **V1.0.7 (latest):** [research archive](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/releases/tag/v1.0.7) · [Zenodo DOI 10.5281/zenodo.25518758](https://doi.org/10.5281/zenodo.25518758).
 - **V1.0.6 (historical):** [release](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/releases/tag/v1.0.6) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25510152).
 - **V1.0.4 (historical):** [release](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/releases/tag/v1.0.4) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25469045).
 

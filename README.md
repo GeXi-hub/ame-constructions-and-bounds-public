@@ -1,5 +1,12 @@
 # AME Atlas
 
+> **Latest release / 最新公开版本 — V1.0.6 (2026-12-22)**
+>
+> [GitHub release and complete archive](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/releases/tag/v1.0.6) · [Zenodo DOI 10.5281/zenodo.25510152](https://doi.org/10.5281/zenodo.25510152)
+>
+> Nine additional parameter records, **AME(N,16), 22≤N≤30**, with explicit constructions, mathematical proofs, coverage audits and exact independent certificates. The latest archive registers 154 pairs (118 scoped candidates, 15 publicly covered, 21 pending). The historical interactive V1.0.4 view below remains available; the V1.0.6 archive includes its own updated offline atlas. Candidate status is not a worldwide priority claim.
+
+
 **Absolutely maximally entangled states** · Explicit constructions, existence thresholds, and reproducible certificates.
 
 **[Explore the interactive atlas](https://gexi-hub.github.io/ame-constructions-and-bounds-public/)** · [Download V1.0.4 proofs and code](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/releases/tag/v1.0.4) · [Cite the Zenodo archive](https://doi.org/10.5281/zenodo.25469045)

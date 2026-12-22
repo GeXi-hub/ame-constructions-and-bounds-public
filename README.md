@@ -2,30 +2,42 @@
 
 **Absolutely maximally entangled states** · Explicit constructions, existence thresholds, and reproducible certificates.
 
-**[Explore the V1.0.6 interactive atlas](https://gexi-hub.github.io/ame-constructions-and-bounds-public/)** · [Download V1.0.6](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/releases/tag/v1.0.6) · [Cite V1.0.6: 10.5281/zenodo.25510152](https://doi.org/10.5281/zenodo.25510152)
+**[Explore the V1.0.7 interactive atlas](https://gexi-hub.github.io/ame-constructions-and-bounds-public/)** · [Download V1.0.7](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/releases/tag/v1.0.7) · [Historical V1.0.6 DOI](https://doi.org/10.5281/zenodo.25510152)
 
-[![V1.0.6 overview: 154 archived parameter pairs, 118 scoped candidates, 15 publicly covered, and 21 pending](docs/atlas-overview-v106.png)](https://gexi-hub.github.io/ame-constructions-and-bounds-public/)
+[![154 archived parameter pairs, 118 scoped candidates, 15 publicly covered, and 21 pending (finite register unchanged)](docs/atlas-overview-v106.png)](https://gexi-hub.github.io/ame-constructions-and-bounds-public/)
 
-## What's new in V1.0.6
+## What's new in V1.0.7
 
-**AME(N,16), 22 ≤ N ≤ 30:** five even-party constructions and four single-party projections. The same module supplies a second certificate for AME(21,16), already recorded in V1.0.4. [Open the proof PDF](https://gexi-hub.github.io/ame-constructions-and-bounds-public/ame-16-dimension-21-to-30-proof.pdf).
+| Result | Scope | Proof |
+| :--- | :--- | :--- |
+| **Theorem 9 — paired Frobenius evaluations** | AME(N,q) exists for q = 2^m, m ≥ 1, and 2 ≤ N ≤ 2q−2. | [Complete proof](docs/theorem-9-proof-v107.md) |
+| **Theorem 7 — genus-two Frobenius criterion** | q = 2^m ≥ 128; smooth projective geometrically integral genus-two hyperelliptic curve with a rational branch point. AME(N,q) exists for 2 ≤ N ≤ 2⌊#C(Fq)/2⌋. | [Complete proof](docs/theorem-7-proof-v107.md) |
 
-The [V1.0.6 parameter register](docs/publication-index-v106.csv) contains **154 distinct pairs**: 118 scoped candidates, three exact public constructions, twelve deductions from public results, and 21 pending comparisons. A candidate label is not a claim of worldwide priority.
+Theorem 7 provides an independent construction criterion; its parameter range is contained in Theorem 9. These are sufficient existence results, not a nonexistence ceiling. The [theorem register](docs/theorems-v107.csv) and [overlap ledger](docs/family-overlap-v107.csv) keep the new family separate from the fixed 154 records (13 overlaps); worldwide priority remains unconfirmed.
+
+## V1.0.6 dimension-16 constructions
+
+**AME(N,16), 22 ≤ N ≤ 30:** five even-party constructions and four single-party projections. AME(21,16) receives an additional certificate without double counting. [Open the proof PDF](https://gexi-hub.github.io/ame-constructions-and-bounds-public/ame-16-dimension-21-to-30-proof.pdf).
+
+The [finite parameter register](docs/publication-index-v106.csv) contains **154 distinct pairs**: 118 scoped candidates, three exact public constructions, twelve deductions from public results, and 21 pending comparisons. A candidate label is not a claim of worldwide priority.
 
 ## Selected earlier constructions
 
 | Parameters | Archived evidence | Coverage status |
 | :--- | :--- | :--- |
-| AME(15,60), AME(15,84) | [Three-layer constructions and cut certificates](https://gexi-hub.github.io/ame-constructions-and-bounds-public/ame-15-60-and-84-proof.pdf) | Scoped candidates |
-| AME(21,16) | [Original finite-field graph-state construction](https://gexi-hub.github.io/ame-constructions-and-bounds-public/ame-21-16-graph-proof.pdf) | Scoped candidate |
-| AME(21,77), AME(21,91) | [Two constructions sharing a rank-seven auxiliary state](https://gexi-hub.github.io/ame-constructions-and-bounds-public/ame-21-77-and-91-proof.pdf) | Scoped candidates |
-| AME(20,16) | Independent construction derived from the 21-party graph state | Existence previously established; no first-proof claim |
-
-If AME(18,q) exists, the archive gives AME(17,24q) for q ≥ 6 and AME(17,12q) for q ≥ 72. If AME(32,q) exists and q ≥ 15,625, it gives AME(31,5q). These are sufficient bounds, not claimed optimal.
+| AME(15,60), AME(15,84) | [Three-layer construction proof](https://gexi-hub.github.io/ame-constructions-and-bounds-public/ame-15-60-and-84-proof.pdf) | Scoped candidates |
+| AME(21,16) | [Graph-state proof](https://gexi-hub.github.io/ame-constructions-and-bounds-public/ame-21-16-graph-proof.pdf) | Scoped candidate |
+| AME(21,77), AME(21,91) | [Rank-seven auxiliary-state proof](https://gexi-hub.github.io/ame-constructions-and-bounds-public/ame-21-77-and-91-proof.pdf) | Scoped candidates |
+| AME(20,16) | Independent construction from the 21-party graph state | Previously established; no first-proof claim |
 
 ## Reproduce and cite
 
-Download the matching release, extract the archive, and run `bash verify.sh --index`. The V1.0.6 dimension-16 module is under `constructions/ame16_21_30/`. Original code is MIT; original proofs and data are CC BY 4.0. Third-party material retains its source terms.
+Download the matching release, extract the archive, and run bash verify.sh --index. The new proof and verification modules are under constructions/even_frobenius_pairs/ and constructions/frobenius_genus2/. Original code is MIT; original mathematical proofs and data are CC BY 4.0. Third-party material retains its source terms.
 
-- **V1.0.6 (latest):** [release files](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/releases/tag/v1.0.6) · [Zenodo DOI 10.5281/zenodo.25510152](https://doi.org/10.5281/zenodo.25510152).
-- **V1.0.4 (historical):** [fixed release](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/releases/tag/v1.0.4) · [145-pair register](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/blob/v1.0.4/all_results.csv) · [Zenodo DOI 10.5281/zenodo.25469045](https://doi.org/10.5281/zenodo.25469045).
+- **V1.0.7 (latest):** [research archive](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/releases/tag/v1.0.7).
+- **V1.0.6 (historical):** [release](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/releases/tag/v1.0.6) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25510152).
+- **V1.0.4 (historical):** [release](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/releases/tag/v1.0.4) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25469045).
+
+The root V1.0.4 ZIP, VERSION and all_results.csv are historical snapshot files; the versioned release attachments and linked registers are authoritative.
+
+ChatGPT assisted with organizing research records, drafting and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation.

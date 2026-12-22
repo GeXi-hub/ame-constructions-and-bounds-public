@@ -1,28 +1,27 @@
-# AME Atlas · 绝对最大纠缠态研究图谱
+# AME Atlas
 
-**显式构造 · 存在性门槛 · 可复现证书**  
-Explicit constructions, existence thresholds, and reproducible certificates.
+**Absolutely maximally entangled states** · Explicit constructions, existence thresholds, and reproducible certificates.
 
-**[打开双语交互图谱 / Explore the atlas](https://gexi-hub.github.io/ame-constructions-and-bounds-public/)** · [V1.0.4 证明与验证包](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/releases/tag/v1.0.4) · [Zenodo DOI: 10.5281/zenodo.25469045](https://doi.org/10.5281/zenodo.25469045)
+**[Explore the interactive atlas](https://gexi-hub.github.io/ame-constructions-and-bounds-public/)** · [Download V1.0.4 proofs and code](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/releases/tag/v1.0.4) · [Cite the Zenodo archive](https://doi.org/10.5281/zenodo.25469045)
 
-[![AME 图谱概览：145 项档案参数、109 项限定候选、15 项公开覆盖、21 项待核](docs/atlas-overview.png)](https://gexi-hub.github.io/ame-constructions-and-bounds-public/)
+[![AME Atlas overview: 145 archived parameter pairs, 109 scoped candidates, 15 publicly covered, and 21 pending](docs/atlas-overview.png)](https://gexi-hub.github.io/ame-constructions-and-bounds-public/)
 
-## 代表性构造 / Selected constructions
+## Selected constructions
 
-| 参数 | 归档内容 | 公开覆盖状态 |
+| Parameters | Archived evidence | Coverage status |
 | :--- | :--- | :--- |
-| AME(15,60)、AME(15,84) | 三层耦合构造及七方切分证书 | 限定范围候选 |
-| AME(21,16) | 有限域图态构造及十方切分证书 | 限定范围候选 |
-| AME(21,77)、AME(21,91) | 共用七维、秩 7 的十均匀辅助态，分别与 11、13 维母态耦合 | 限定范围候选 |
-| AME(20,16) | 从二十一体图态导出的独立构造 | 已有明确公开存在性，不主张首次证明 |
+| AME(15,60), AME(15,84) | Three-layer constructions and exact seven-party cut certificates | Scoped candidates |
+| AME(21,16) | Finite-field graph-state construction and ten-party cut certificates | Scoped candidate |
+| AME(21,77), AME(21,91) | Two constructions sharing a seven-dimensional, rank-seven, ten-uniform auxiliary state | Scoped candidates |
+| AME(20,16) | Independent construction derived from the 21-party graph state | Existence previously established; no first-proof claim |
 
-若 AME(18,q) 存在，档案给出 AME(17,24q)（q ≥ 6）及 AME(17,12q)（q ≥ 72）的充分条件。若 AME(32,q) 存在且 q ≥ 15,625，档案给出 AME(31,5q)。这些是有前提的充分界，并非最优门槛。
+If AME(18,q) exists, the archive gives AME(17,24q) for q ≥ 6 and AME(17,12q) for q ≥ 72. If AME(32,q) exists and q ≥ 15,625, it gives AME(31,5q). These are sufficient bounds, not claimed optimal.
 
-## 怎么查 / How to use the archive
+## Explore, verify, and cite
 
-- **图谱：**按体系数、局部维数和核查状态筛选；公开文献层与本项目档案分开。可切换中英文并导出 CSV。
-- **[固定版本参数表](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/blob/v1.0.4/all_results.csv)：**145 个不同参数，其中 109 项限定范围候选、3 项有明确公开构造、12 项可由公开结果推出、21 项待核。不是 145 项独立定理，也不主张 109 项已确认全球首创。
-- **复验：**从 V1.0.4 Release 下载原始 ZIP，解压后运行 `bash verify.sh --index` 或 `bash verify.sh --standard`。需另取的公开输入列在包内 `docs/EXTERNAL_INPUTS.md`。
-- **引用：**以对应版本的 DOI 和证明为准。自有代码 MIT，自有证明及数据 CC BY 4.0；第三方材料保留原权利。
+- **Atlas:** filter by party count, local dimension, or evidence status. The literature view is separate from the project register. Export filtered records as CSV.
+- **[Frozen parameter register](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/blob/v1.0.4/all_results.csv):** 145 distinct pairs: 109 scoped candidates, 3 exact public constructions, 12 deductions from public results, and 21 pending comparisons. A candidate label is not a claim of worldwide priority.
+- **Verify:** extract the archived ZIP and run `bash verify.sh --index` or `bash verify.sh --standard`. External inputs not bundled in the archive are documented in `docs/EXTERNAL_INPUTS.md` inside the ZIP.
+- **Cite:** use [DOI 10.5281/zenodo.25469045](https://doi.org/10.5281/zenodo.25469045) together with the relevant proof. Original code is MIT; original proofs and data are CC BY 4.0. Third-party rights remain with their respective holders.
 
-The website is a bilingual view of the existing archive, not a new research release. Exact certificate checks and priority assessments are separate. Please cite the archived DOI with the relevant proof.
+The atlas is a public view of the existing V1.0.4 archive, not a new research release. Mathematical verification and priority assessment are separate.

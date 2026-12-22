@@ -1,18 +1,14 @@
 cff-version: 1.2.0
-message: "Please cite this version and the relevant mathematical proof; credit the original sources for public inputs."
-title: "Absolutely Maximally Entangled States: Explicit Constructions and Rank Bounds"
+message: "Please cite the actual archived version and relevant mathematical proof; credit original external sources."
+title: "AME Atlas: Explicit Constructions, Existence and Rank Bounds of Homogeneous Absolutely Maximally Entangled States"
 type: software
 authors:
-  - name: "GeXi-hub"
-version: "1.0.4"
+  - family-names: "gexi"
+version: "1.0.7"
+date-released: "2026-12-22"
+repository-code: "https://github.com/GeXi-hub/ame-constructions-and-bounds-public"
+url: "https://github.com/GeXi-hub/ame-constructions-and-bounds-public/releases/tag/v1.0.7"
 license:
   - MIT
   - CC-BY-4.0
-abstract: "Explicit homogeneous AME-state constructions, uniform mixed-state rank bounds, modular proof records and exact finite-field certificates, and a scoped prior-art audit. Mathematical existence and priority assessments are recorded separately."
-keywords:
-  - absolutely maximally entangled states
-  - AME states
-  - quantum codes
-  - finite-field certificates
-  - uniform mixed states
-  - quantum combinatorial designs
+abstract: "A source-linked research register of homogeneous AME constructions, uniform mixed-state rank bounds, modular proof records and exact finite-field certificates. Mathematical existence and priority assessments are recorded separately."

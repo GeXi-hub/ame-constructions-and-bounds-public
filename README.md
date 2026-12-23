@@ -1,5 +1,8 @@
 # AME Atlas
 
+**[Fixed research references and incremental update citations](RESEARCH_UPDATES.md)**
+
+
 **Absolutely maximally entangled states** · Explicit constructions, existence thresholds, and reproducible certificates.
 
 **[Explore the live interactive atlas](https://gexi-hub.github.io/ame-constructions-and-bounds-public/)** · [Download V1.0.7](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/releases/tag/v1.0.7) · **[Cite V1.0.7: 10.5281/zenodo.25518758](https://doi.org/10.5281/zenodo.25518758)** · [Historical V1.0.6 DOI](https://doi.org/10.5281/zenodo.25510152)

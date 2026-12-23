@@ -1,0 +1,4 @@
+id,kind,statement,scope,proof,verification
+D23-T1,criterion,"Hermitian self-dual [2m,m,delta>=m] over GF(s^2)","Smooth plane quartic, Frobenius norm/difference hypotheses",ame-dec23-quartic-results.md,ame-dec23-recheck.log
+D23-T2,rank,"Seven explicit rank-s mixed-state constructions; six scoped upper-bound records, one known pure parameter","(23,8);(25,9);(23,11);(25,11);(27,11);(29,13);(31,13)",ame-dec23-quartic-results.md,ame-dec23-recheck.log
+D23-T3,family,"Six retained odd-prime-power families and two q=16 instances","Coupling credited to Pandya; mother-state ranges credited to Hontarenko–Życzkowski and gexi",ame-dec23-quartic-results.md,ame-dec23-recheck.log

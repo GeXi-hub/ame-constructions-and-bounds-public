@@ -1,0 +1,70 @@
+23 December 2026 — independent repository-update recheck
+All three core source modules rerun successfully. Original scripts and matrices preserved in JSON.
+
+--- a23-recheck.log ---
+Klein quartic: 24 points, sextic, tangent and osculating conic verified. Fy = 54
+Hermitian weights: 1 22 25 1 14 25 23 25 24 14 1 14 24 22 25 23 14 15 23 23 1 15 15 14
+code64.txt reconstructed. Rank 12, Hermitian Gram zero.
+Local swaps (1-based): [18, 19, 21, 22, 23, 24]
+graph8.txt reconstructed. Symmetric, diagonal zero.
+graph8.txt: 2496144 cuts all have rank 11
+G24_13.txt: 2704156 cuts all have rank 12
+[24,12,12]_64: 2496144 full-rank sets of size 13. Singular 12-set (original indices): 1 2 3 4 5 6 7 8 11 12 13 14
+[23,11,12]_64: 1352078 full-rank sets of size 12. Singular 11-set (original indices): 1 2 3 4 5 6 7 8 11 13 14
+All exact checks passed.
+
+--- a25-recheck.log ---
+weights [[76, 2, 76, 2, 75, 77, 1, 44, 76, 77, 2, 44, 1, 43, 43, 75, 44, 1, 2, 76, 77, 44, 43, 75, 43, 1]]
+Gram verified
+imaginary unit 42
+g, b, gamma 15 15 2
+G26_9.txt k=12 full rank on 9657700 cuts
+G26_13.txt k=13 full rank on 10400600 cuts
+All matrices matched.
+
+--- quartics-full.log ---
+graph24 rank 12 Hermitian Gram zero, graph checked
+graph26 rank 13 Hermitian Gram zero, graph checked
+graph28 rank 14 Hermitian Gram zero, graph checked
+graph30 rank 15 Hermitian Gram zero, graph checked
+graph32 rank 16 Hermitian Gram zero, graph checked
+mother26_13 rank 13 Hermitian Gram zero, graph checked
+Hontarenko-Zyczkowski g, gamma, b: 20 6 6
+24 GF(121) Hermitian Gram zero, all 2496144 subsets of 11 columns independent
+26 GF(121) Hermitian Gram zero, all 9657700 subsets of 12 columns independent
+28 GF(121) Hermitian Gram zero, all 37442160 subsets of 13 columns independent
+30 GF(169) Hermitian Gram zero, all 145422675 subsets of 14 columns independent
+32 GF(169) Hermitian Gram zero, all 565722720 subsets of 15 columns independent
+mother24_13.txt full rank: 2704156
+mother26_13.txt full rank: 10400600
+mother28_16.txt full rank: 40116600
+mother30_16.txt full rank: 155117520
+mother28_17.txt full rank: 40116600
+mother30_17.txt full rank: 155117520
+mother32_17.txt full rank: 601080390
+PASS
+
+--- combined-reconstruction.log ---
+=== s8 ===
+Klein quartic: 24 points, sextic, tangent and osculating conic verified. Fy = 54
+Hermitian weights: 1 22 25 1 14 25 23 25 24 14 1 14 24 22 25 23 14 15 23 23 1 15 15 14
+code64.txt reconstructed. Rank 12, Hermitian Gram zero.
+Local swaps (1-based): [18, 19, 21, 22, 23, 24]
+graph8.txt reconstructed. Symmetric, diagonal zero.
+s8 PASS (reconstruction only)
+=== s9 ===
+weights [[76, 2, 76, 2, 75, 77, 1, 44, 76, 77, 2, 44, 1, 43, 43, 75, 44, 1, 2, 76, 77, 44, 43, 75, 43, 1]]
+Gram verified
+imaginary unit 42
+g, b, gamma 15 15 2
+s9 PASS (reconstruction only)
+=== s11s13 ===
+graph24 rank 12 Hermitian Gram zero, graph checked
+graph26 rank 13 Hermitian Gram zero, graph checked
+graph28 rank 14 Hermitian Gram zero, graph checked
+graph30 rank 15 Hermitian Gram zero, graph checked
+graph32 rank 16 Hermitian Gram zero, graph checked
+mother26_13 rank 13 Hermitian Gram zero, graph checked
+Hontarenko-Zyczkowski g, gamma, b: 20 6 6
+s11s13 PASS (reconstruction only)
+

@@ -1,0 +1,7 @@
+N,s,R,record_status,source,proof_file,verification,v104_release_status,v104_public_rank_upper_bound,v104_public_rank_source,v104_scope,live_update
+23,8,8,scoped_candidate,D23-T2,docs/ame-dec23-quartic-results.md,docs/ame-dec23-recheck.log,scoped upper-bound candidate (live increment),,,"Constructed rank, not global optimum; older records retained",2026-12-23
+25,9,9,scoped_candidate,D23-T2,docs/ame-dec23-quartic-results.md,docs/ame-dec23-recheck.log,scoped upper-bound candidate (live increment),,,"Constructed rank, not global optimum; older records retained",2026-12-23
+25,11,11,scoped_candidate,D23-T2,docs/ame-dec23-quartic-results.md,docs/ame-dec23-recheck.log,scoped upper-bound candidate (live increment),,,"Constructed rank, not global optimum; older records retained",2026-12-23
+27,11,11,scoped_candidate,D23-T2,docs/ame-dec23-quartic-results.md,docs/ame-dec23-recheck.log,scoped upper-bound candidate (live increment),,,"Constructed rank, not global optimum; older records retained",2026-12-23
+29,13,13,scoped_candidate,D23-T2,docs/ame-dec23-quartic-results.md,docs/ame-dec23-recheck.log,scoped upper-bound candidate (live increment),,,"Constructed rank, not global optimum; older records retained",2026-12-23
+31,13,13,scoped_candidate,D23-T2,docs/ame-dec23-quartic-results.md,docs/ame-dec23-recheck.log,scoped upper-bound candidate (live increment),,,"Constructed rank, not global optimum; older records retained",2026-12-23

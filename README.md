@@ -2,9 +2,19 @@
 
 **Absolutely maximally entangled states** · Explicit constructions, existence thresholds, and reproducible certificates.
 
-**[Explore the V1.0.7 interactive atlas](https://gexi-hub.github.io/ame-constructions-and-bounds-public/)** · [Download V1.0.7](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/releases/tag/v1.0.7) · **[Cite V1.0.7: 10.5281/zenodo.25518758](https://doi.org/10.5281/zenodo.25518758)** · [Historical V1.0.6 DOI](https://doi.org/10.5281/zenodo.25510152)
+**[Explore the live interactive atlas](https://gexi-hub.github.io/ame-constructions-and-bounds-public/)** · [Download V1.0.7](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/releases/tag/v1.0.7) · **[Cite V1.0.7: 10.5281/zenodo.25518758](https://doi.org/10.5281/zenodo.25518758)** · [Historical V1.0.6 DOI](https://doi.org/10.5281/zenodo.25510152)
 
 [![154 archived parameter pairs, 118 scoped candidates, 15 publicly covered, and 21 pending (finite register unchanged)](docs/atlas-overview-v106.png)](https://gexi-hub.github.io/ame-constructions-and-bounds-public/)
+
+## Live update — 23 December 2026
+
+**Plane quartics and low-rank auxiliary states.** Nine explicit AME constructions were checked, eight scoped candidates and one (23,143) public deduction retained as an independent construction. The six odd-prime-power families and six scoped rank bounds are tracked separately. The original v1.0.7 DOI remains a fixed archive, not a DOI for this update.
+
+- [English theorem, proofs and literature audit](docs/ame-dec23-quartic-results.md)
+- [Dated results index](https://gexi-hub.github.io/ame-constructions-and-bounds-public/ame-dec23-index.html) · [parameter CSV](docs/ame-dec23-parameters.csv) · [family CSV](docs/ame-dec23-families.csv) · [rank CSV](docs/ame-dec23-ranks.csv)
+- [Plaintext certificates](docs/ame-dec23-certificates.json) · [verification runner](docs/verify-ame-dec23.py) · [full local recheck log](docs/ame-dec23-recheck.log)
+
+The live point register comprises 163 distinct records (154 historical plus 9 incremental), not 163 independent new theorems.
 
 ## What's new in V1.0.7
 

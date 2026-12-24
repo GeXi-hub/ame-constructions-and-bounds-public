@@ -2,6 +2,18 @@
 
 Curated by **gexi**. This living index distinguishes permanent, commit-specific references from the evolving main branch. The index itself may change; each linked commit identifies the exact recorded files, and the archived releases remain unchanged.
 
+## 25 December 2026
+
+**AME Constructions and Bounds — low-rank research increment.**
+
+35 additional individual AME parameter records (43 reviewed, eight previously live), 35 additional rank/coupling families (41 reviewed, six previously live), and four general sufficient bounds recorded with priority pending. Ten standalone verifier reruns completed successfully; mathematical proofs and literature scope are separately documented.
+
+- [Exact proof and catalogue snapshot](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/blob/8e7ef8993aa54734ae4530f10a872caa16e314a7/docs/ame-dec25-results.md)
+- [Commit and file history](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/commit/8e7ef8993aa54734ae4530f10a872caa16e314a7)
+- Full Git commit: `8e7ef8993aa54734ae4530f10a872caa16e314a7`
+
+Suggested citation: gexi (2026). *AME Constructions and Bounds: research update, 25 December 2026.* GitHub, commit `8e7ef8993aa54734ae4530f10a872caa16e314a7`. https://github.com/GeXi-hub/ame-constructions-and-bounds-public/blob/8e7ef8993aa54734ae4530f10a872caa16e314a7/docs/ame-dec25-results.md
+
 ## 23 December 2026
 
 **AME Constructions and Bounds — incremental research update.**
@@ -18,7 +30,7 @@ Suggested citation: gexi (2026). *AME Constructions and Bounds: research update,
 
 [v1.0.7 version DOI](https://doi.org/10.5281/zenodo.25518758) · [Version tag](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/releases/tag/v1.0.7)
 
-The DOI above identifies the exact earlier archived version, not the 23 December incremental files. Use the commit URL for the increment.
+The DOI above identifies the exact earlier archived version, not the 23 or 25 December incremental files. Use the corresponding commit URL for each increment.
 
 ## Maintenance
 

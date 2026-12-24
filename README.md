@@ -9,7 +9,17 @@
 
 [![154 archived parameter pairs, 118 scoped candidates, 15 publicly covered, and 21 pending (finite register unchanged)](docs/atlas-overview-v106.png)](https://gexi-hub.github.io/ame-constructions-and-bounds-public/)
 
-> **Version guide:** V1.0.7 is the frozen 22 December research archive. The live register below adds the dated 23 December increment; cite its fixed research reference separately. The proof views are presentation-only.
+> **Version guide:** V1.0.7 is the frozen 22 December research archive. The live register below adds the dated 23 and 25 December increments; cite its fixed research reference separately. The proof views are presentation-only.
+
+## Live update — 25 December 2026
+
+**Low-rank curves and coupled AME constructions.** 43 proposed concrete pairs contain eight already live; **35 additional pairs** are now incorporated. Of 41 rank/family entries, six were already live and **35 additional entries** are included. Four general sufficient rank bounds are separately linked, with priority pending. The live point register now contains **198 distinct records** (154 frozen + 9 Dec 23 + 35 Dec 25), not 198 independent theorems.
+
+- [Dated result register](https://gexi-hub.github.io/ame-constructions-and-bounds-public/ame-dec25-index.html) · [Fixed English statements and scope](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/blob/8e7ef8993aa54734ae4530f10a872caa16e314a7/docs/ame-dec25-results.md) · [Standalone proof notes](https://gexi-hub.github.io/ame-constructions-and-bounds-public/ame-dec25-proof-notes.html)
+- [43 reviewed parameter rows](docs/ame-dec25-parameters.csv) · [41 rank rows](docs/ame-dec25-ranks.csv) · [41 implied families](docs/ame-dec25-families.csv) · [Four general statements](docs/ame-dec25-general.csv)
+- [Reproduction bundle](docs/ame-dec25-evidence.zip) · [Verification replay](docs/ame-dec25-recheck.log)
+
+The proposed candidates are scoped by the supplied literature audit; they do not establish worldwide priority. The prior covered AME(23,143) remains covered. No frozen archive or DOI was changed.
 
 ## Live update — 23 December 2026
 
@@ -19,7 +29,7 @@
 - [Dated results index](https://gexi-hub.github.io/ame-constructions-and-bounds-public/ame-dec23-index.html) · [parameter CSV](docs/ame-dec23-parameters.csv) · [family CSV](docs/ame-dec23-families.csv) · [rank CSV](docs/ame-dec23-ranks.csv)
 - [Plaintext certificates](docs/ame-dec23-certificates.json) · [verification runner](docs/verify-ame-dec23.py) · [full local recheck log](docs/ame-dec23-recheck.log)
 
-The live point register comprises 163 distinct records (154 historical plus 9 incremental), not 163 independent new theorems.
+At the end of this increment the register comprised 163 distinct records (154 + 9). The latest live total is shown above.
 
 ## What's new in V1.0.7
 

@@ -9,6 +9,8 @@
 
 [![154 archived parameter pairs, 118 scoped candidates, 15 publicly covered, and 21 pending (finite register unchanged)](docs/atlas-overview-v106.png)](https://gexi-hub.github.io/ame-constructions-and-bounds-public/)
 
+> **Version guide:** V1.0.7 is the frozen 22 December research archive. The live register below adds the dated 23 December increment; cite its fixed research reference separately. The proof views are presentation-only.
+
 ## Live update — 23 December 2026
 
 **Plane quartics and low-rank auxiliary states.** Nine explicit AME constructions were checked, eight scoped candidates and one (23,143) public deduction retained as an independent construction. The six odd-prime-power families and six scoped rank bounds are tracked separately. The original v1.0.7 DOI remains a fixed archive, not a DOI for this update.
@@ -23,8 +25,8 @@ The live point register comprises 163 distinct records (154 historical plus 9 in
 
 | Result | Scope | Proof |
 | :--- | :--- | :--- |
-| **Theorem 9 — paired Frobenius evaluations** | AME(N,q) exists for q = 2^m, m ≥ 1, and 2 ≤ N ≤ 2q−2. | [Complete proof](docs/theorem-9-proof-v107.md) |
-| **Theorem 7 — genus-two Frobenius criterion** | q = 2^m ≥ 128; smooth projective geometrically integral genus-two hyperelliptic curve with a rational branch point. AME(N,q) exists for 2 ≤ N ≤ 2⌊#C(Fq)/2⌋. | [Complete proof](docs/theorem-7-proof-v107.md) |
+| **Theorem 9 — paired Frobenius evaluations** | AME(N,q) exists for q = 2^m, m ≥ 1, and 2 ≤ N ≤ 2q−2. | [Typeset proof](https://gexi-hub.github.io/ame-constructions-and-bounds-public/theorem-9-proof-v107.html) · [Source](docs/theorem-9-proof-v107.md) |
+| **Theorem 7 — genus-two Frobenius criterion** | q = 2^m ≥ 128; smooth projective geometrically integral genus-two hyperelliptic curve with a rational branch point. AME(N,q) exists for 2 ≤ N ≤ 2⌊#C(Fq)/2⌋. | [Typeset proof](https://gexi-hub.github.io/ame-constructions-and-bounds-public/theorem-7-proof-v107.html) · [Source](docs/theorem-7-proof-v107.md) |
 
 Theorem 7 provides an independent construction criterion; its parameter range is contained in Theorem 9. These are sufficient existence results, not a nonexistence ceiling. The [theorem register](docs/theorems-v107.csv) and [overlap ledger](docs/family-overlap-v107.csv) keep the new family separate from the fixed 154 records (13 overlaps); worldwide priority remains unconfirmed.
 

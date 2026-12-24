@@ -1,0 +1,1131 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rank-s proof notes | AME Atlas</title><style>body{margin:0;background:#f3f7f6;color:#182e3b;font:16px/1.7 system-ui,sans-serif}header{background:#102f3d;color:white;padding:2rem max(5vw,1rem)}header a{color:#c3ece5}main{max-width:1100px;margin:2rem auto;padding:1.5rem;background:white;border:1px solid #d8e1e3;border-radius:12px}h1,h2,h3{line-height:1.3}section{border-top:1px solid #d0dedc;margin:2rem 0;padding:1rem 0}pre{overflow:auto;background:#eef4f4;padding:1rem}a{color:#176a70}table{border-collapse:collapse;width:100%}td,th{padding:.45rem;border:1px solid #d8e1e3;text-align:left}math[display=block]{display:block;overflow-x:auto}.notice{background:#edf7f4;border-left:4px solid #197c76;padding:1rem}@media(max-width:600px){main{margin:0;padding:.8rem}table{font-size:13px}}</style></head><body><header><a href="index.html">← AME Atlas</a><h1>Rank-s proof notes</h1><p>gexi · 25 December 2026 · second living research increment</p></header><main><p><a href="ame-dec25b-index.html">Dated index</a> · <a href="ame-dec25b-evidence.zip">Reproduction bundle</a></p><h1 id="rank-s-auxiliary-states-and-coupled-ame-families">Rank-s
+auxiliary states and coupled AME families</h1>
+<p><strong>gexi · 25 December 2026 · second live AME increment.</strong>
+This standalone note covers 19 new or improved rank bounds and four
+recovered earlier graph bounds, not the full submission manuscript. The
+common coupling is credited to Pandya; bounded literature comparison is
+distinct from novelty or optimality.</p>
+<h2 id="common">Common evaluation-code and stabilizer argument</h2>
+<p>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mi>/</mi><msub><mi>𝔽</mi><mi>s</mi></msub></mrow><annotation encoding="application/x-tex">X/\mathbb F_s</annotation></semantics></math>
+be a smooth projective geometrically irreducible genus-four curve,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><msub><mi>𝔽</mi><msup><mi>s</mi><mn>2</mn></msup></msub></mrow><annotation encoding="application/x-tex">F=\mathbb F_{s^2}</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math>
+the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>-power
+Frobenius. Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>E</mi><annotation encoding="application/x-tex">E</annotation></semantics></math>
+be the sum of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>h</mi></mrow><annotation encoding="application/x-tex">2h</annotation></semantics></math>
+distinct base-field rational points. A divisor
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>
+defined over
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math>
+of degree
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>+</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">h+3</annotation></semantics></math>,
+with
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>+</mo><mi>σ</mi><mi>D</mi><mo>∼</mo><mi>E</mi><mo>+</mo><msub><mi>K</mi><mi>X</mi></msub><mo>,</mo><mspace width="2.0em"></mspace><mrow><mo stretchy="true" form="prefix">[</mo><mi>D</mi><mo>−</mo><mi>σ</mi><mi>D</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo>∉</mo><mo stretchy="false" form="prefix">{</mo><mrow><mo stretchy="true" form="prefix">[</mo><mi>R</mi><mo>−</mo><mi>σ</mi><mi>R</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo>:</mo><mi>R</mi><mo>≥</mo><mn>0</mn><mo>,</mo><mspace width="0.222em"></mspace><mo>deg</mo><mi>R</mi><mo>=</mo><mn>2</mn><mo>,</mo><mspace width="0.222em"></mspace><msup><mi>σ</mi><mn>2</mn></msup><mi>R</mi><mo>=</mo><mi>R</mi><mo stretchy="false" form="postfix">}</mo><mo>,</mo></mrow><annotation encoding="application/x-tex">D+\sigma D\sim E+K_X,\qquad [D-\sigma D]\notin\{[R-\sigma R]:R\ge0,\ \deg R=2,\ \sigma^2R=R\},</annotation></semantics></math>
+gives a Hermitian self-dual
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mrow><mo stretchy="true" form="prefix">[</mo><mn>2</mn><mi>h</mi><mo>,</mo><mi>h</mi><mo>,</mo><mo>≥</mo><mi>h</mi><mo stretchy="true" form="postfix">]</mo></mrow><msup><mi>s</mi><mn>2</mn></msup></msub><annotation encoding="application/x-tex">[2h,h,\ge h]_{s^2}</annotation></semantics></math>
+code. Indeed
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>ℓ</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>D</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>h</mi></mrow><annotation encoding="application/x-tex">\ell(D)=h</annotation></semantics></math>
+by Riemann–Roch (here
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>≥</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">h\ge12</annotation></semantics></math>);
+evaluate by local parameters in the base field, taking the coefficient
+of order
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><msub><mi>D</mi><mi>P</mi></msub></mrow><annotation encoding="application/x-tex">-D_P</annotation></semantics></math>
+at each evaluation point. Evaluation is injective since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>deg</mo><mi>D</mi><mo>&lt;</mo><mn>2</mn><mi>h</mi></mrow><annotation encoding="application/x-tex">\deg D&lt;2h</annotation></semantics></math>.
+If a section vanished in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">h+1</annotation></semantics></math>
+positions, its zero divisor after adding
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>
+and subtracting those rational points would be an effective
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math>-rational
+divisor of degree 2 with the forbidden difference class. Thus distance
+is at least
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>.
+A base-field meromorphic differential
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>η</mi><annotation encoding="application/x-tex">\eta</annotation></semantics></math>
+with divisor
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>+</mo><mi>σ</mi><mi>D</mi><mo>−</mo><mi>E</mi></mrow><annotation encoding="application/x-tex">D+\sigma D-E</annotation></semantics></math>
+exists because the canonical divisor on the right is rational and the
+corresponding Riemann–Roch space descends; choose each column multiplier
+of norm equal to the leading coefficient of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>η</mi><annotation encoding="application/x-tex">\eta</annotation></semantics></math>
+in its base-field parameter (order
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><msub><mi>D</mi><mi>P</mi></msub><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">2D_P-1</annotation></semantics></math>).
+The residue of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mi>σ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>g</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>η</mi></mrow><annotation encoding="application/x-tex">f\sigma(g)\eta</annotation></semantics></math>
+at an evaluation point is its coefficient of the local parameter to
+power
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math>;
+no other poles occur. The global residue sum proves Hermitian
+self-orthogonality, and half the length gives self-duality.</p>
+<p>Identify each
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math>
+symbol with a symplectic pair over
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>𝔽</mi><mi>s</mi></msub><annotation encoding="application/x-tex">\mathbb F_s</annotation></semantics></math>
+via the imaginary-coordinate Hermitian pairing, and take the trace to
+the prime field for Pauli commutation. The self-dual code gives a
+maximal commuting stabilizer group with phases chosen to avoid
+nonidentity scalar operators. The pure stabilizer state is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mi>h</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(h-1)</annotation></semantics></math>-uniform
+since every nonzero code label has support at least
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>;
+all nonidentity stabilizer terms disappear when tracing the complement
+of any set of at most
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">h-1</annotation></semantics></math>
+positions. Trace out one site. Its maximally mixed one-site marginal has
+rank
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>,
+hence the resulting
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>h</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(2h-1)</annotation></semantics></math>-party
+mixed state has rank
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
+and is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mi>h</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(h-1)</annotation></semantics></math>-uniform.
+Thus
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mrow><mn>2</mn><mi>h</mi><mo>−</mo><mn>1</mn></mrow></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>s</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>≤</mo><mi>s</mi></mrow><annotation encoding="application/x-tex">r_{2h-1}(s)\le s</annotation></semantics></math>.</p>
+<p>For the coupling, write an
+AME(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>+</mo><mn>1</mn><mo>,</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">N+1,q</annotation></semantics></math>)
+mother as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>q</mi><mrow><mi>−</mi><mn>1</mn><mi>/</mi><mn>2</mn></mrow></msup><msubsup><mo>∑</mo><mrow><mi>j</mi><mo>=</mo><mn>1</mn></mrow><mi>q</mi></msubsup><msub><mi>v</mi><mi>j</mi></msub><mo>⊗</mo><mo stretchy="false" form="prefix">|</mo><mi>j</mi><mo stretchy="false" form="postfix">⟩</mo></mrow><annotation encoding="application/x-tex">q^{-1/2}\sum_{j=1}^qv_j\otimes|j\rangle</annotation></semantics></math>.
+On any
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>N</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">k=(N-1)/2</annotation></semantics></math>
+retained mother parties the cross reductions of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>v</mi><mi>i</mi></msub><mo>,</mo><msub><mi>v</mi><mi>j</mi></msub></mrow><annotation encoding="application/x-tex">v_i,v_j</annotation></semantics></math>
+are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>δ</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mi>I</mi><mi>/</mi><msup><mi>q</mi><mi>k</mi></msup></mrow><annotation encoding="application/x-tex">\delta_{ij}I/q^k</annotation></semantics></math>,
+because their union with the last mother party is maximally mixed. If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>∑</mo><mi>j</mi></msub><msub><mi>λ</mi><mi>j</mi></msub><mrow><mo stretchy="true" form="prefix">|</mo><msub><mi>u</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">⟩</mo><mo stretchy="false" form="prefix">⟨</mo><msub><mi>u</mi><mi>j</mi></msub><mo stretchy="true" form="postfix">|</mo></mrow></mrow><annotation encoding="application/x-tex">\sum_j\lambda_j|u_j\rangle\langle u_j|</annotation></semantics></math>
+is a
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>-uniform
+auxiliary state of rank at most
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>,
+the pure state
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>∑</mo><mi>j</mi></msub><msqrt><msub><mi>λ</mi><mi>j</mi></msub></msqrt><msub><mi>u</mi><mi>j</mi></msub><mo>⊗</mo><msub><mi>v</mi><mi>j</mi></msub></mrow><annotation encoding="application/x-tex">\sum_j\sqrt{\lambda_j}u_j\otimes v_j</annotation></semantics></math>,
+with each pair of local factors grouped, is
+AME(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>,</mo><mi>s</mi><mi>q</mi></mrow><annotation encoding="application/x-tex">N,sq</annotation></semantics></math>).
+This is <a href="https://arxiv.org/html/2612.00509v2">Pandya’s coupling
+theorem</a>, not a new coupling claim. Thus for every listed rank-s
+pair,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>≥</mo><mi>s</mi></mrow><annotation encoding="application/x-tex">q\ge s</annotation></semantics></math>
+and an
+AME(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>+</mo><mn>1</mn><mo>,</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">N+1,q</annotation></semantics></math>)
+mother suffice. <a
+href="https://arxiv.org/html/2609.11796v2">Hontarenko–Życzkowski</a>
+gives the odd-prime-power mother at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>≥</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>N</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">q\ge(N+1)/2</annotation></semantics></math>;
+the frozen <a href="theorem-9-proof-v107.html">characteristic-two
+theorem</a> gives the even-prime-power mother at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>≥</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>N</mi><mo>+</mo><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">q\ge(N+3)/2</annotation></semantics></math>.
+Include
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>≥</mo><mi>s</mi></mrow><annotation encoding="application/x-tex">q\ge s</annotation></semantics></math>
+in both statements.</p>
+<h2 id="direct">Direct Hermitian self-dual matrices</h2>
+<p>The fixed systematic generators
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">[</mo><mi>I</mi><mo>∣</mo><mi>B</mi><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">G=[I\mid B]</annotation></semantics></math>
+are entirely specified in <strong>AME23_91.cpp</strong> and
+<strong>AME27_153.cpp</strong> in the evidence bundle. The former
+encodes
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>𝔽</mi><mn>49</mn></msub><annotation encoding="application/x-tex">\mathbb F_{49}</annotation></semantics></math>
+by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>+</mo><mn>7</mn><mi>b</mi></mrow><annotation encoding="application/x-tex">a+7b</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>i</mi><mn>2</mn></msup><mo>=</mo><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">i^2=-1</annotation></semantics></math>;
+the latter
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>𝔽</mi><mn>81</mn></msub><annotation encoding="application/x-tex">\mathbb F_{81}</annotation></semantics></math>
+by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>+</mo><mn>3</mn><mi>b</mi><mo>+</mo><mn>9</mn><mi>c</mi><mo>+</mo><mn>27</mn><mi>d</mi></mrow><annotation encoding="application/x-tex">a+3b+9c+27d</annotation></semantics></math>,
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>i</mi><mn>2</mn></msup><mo>=</mo><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">i^2=-1</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>t</mi><mn>2</mn></msup><mo>=</mo><mn>1</mn><mo>+</mo><mi>i</mi></mrow><annotation encoding="application/x-tex">t^2=1+i</annotation></semantics></math>
+in its tower. Independent execution confirms
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi><msup><mover><mi>G</mi><mo accent="true">¯</mo></mover><mi>𝖳</mi></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">G\overline G^{\mathsf T}=0</annotation></semantics></math>,
+and full row rank because of its identity block.</p>
+<p>For the 12-dimensional length-24 code every 13-column submatrix has
+full row rank (2,496,144 checked); some 12-column submatrices are
+deficient (43,282 of 2,704,156 checked). Thus the distance is exactly
+12. For the 14-dimensional length-28 code every 15-column submatrix has
+full row rank (37,442,160 checked); 400,046 of 40,116,600
+fourteen-column subsets are deficient, so distance is exactly 14. The
+argument follows since a nonzero word of weight
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>&lt;</mo><mi>h</mi></mrow><annotation encoding="application/x-tex">&lt;h</annotation></semantics></math>
+would vanish on at least
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">h+1</annotation></semantics></math>
+columns, and a deficient
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>-column
+restriction gives a nonzero word vanishing on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>
+positions. These are Hermitian self-dual
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mrow><mo stretchy="true" form="prefix">[</mo><mn>24</mn><mo>,</mo><mn>12</mn><mo>,</mo><mn>12</mn><mo stretchy="true" form="postfix">]</mo></mrow><mn>49</mn></msub><annotation encoding="application/x-tex">[24,12,12]_{49}</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mrow><mo stretchy="true" form="prefix">[</mo><mn>28</mn><mo>,</mo><mn>14</mn><mo>,</mo><mn>14</mn><mo stretchy="true" form="postfix">]</mo></mrow><mn>81</mn></msub><annotation encoding="application/x-tex">[28,14,14]_{81}</annotation></semantics></math>
+codes. Applying the common stabilizer argument gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mn>23</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mn>7</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>≤</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">r_{23}(7)\le7</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mn>27</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mn>9</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>≤</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">r_{27}(9)\le9</annotation></semantics></math>.</p>
+<h2 id="odd">Odd-characteristic genus-four curves</h2>
+<p>For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>y</mi><mn>2</mn></msup><mo>=</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><msup><mi>z</mi><mn>2</mn></msup><mo>=</mo><mi>g</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">y^2=f(x),z^2=g(x)</annotation></semantics></math>
+with monic coprime separable cubics, the biquadratic extension is
+geometrically connected, with six distinct finite branch values and one
+branch at infinity (two geometric points of ramification index two over
+each branch). Riemann–Hurwitz gives genus four;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>I</mi><annotation encoding="application/x-tex">I</annotation></semantics></math>
+denotes the sum of the two infinities,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mi>X</mi></msub><mo>∼</mo><mn>3</mn><mi>I</mi></mrow><annotation encoding="application/x-tex">K_X\sim3I</annotation></semantics></math>
+by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>x</mi><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>y</mi><mi>z</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">dx/(yz)</annotation></semantics></math>.
+A complete ordinary fiber is linearly equivalent to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>I</mi></mrow><annotation encoding="application/x-tex">2I</annotation></semantics></math>
+and a reduced split branch fiber
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>
+satisfies
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>B</mi><mo>∼</mo><mn>2</mn><mi>I</mi></mrow><annotation encoding="application/x-tex">2B\sim2I</annotation></semantics></math>.
+The finite programs below fix the actual field towers and the
+coordinates of every auxiliary point.</p>
+<h3 id="odd11">s=11 (N=31)</h3>
+<p>For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mi>x</mi><mo>+</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">f=x^3+x+3</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">g=x^3+3x^2+10</annotation></semantics></math>,
+the base-field point count is 32,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>∼</mo><mn>15</mn><mi>I</mi><mo>+</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">E\sim15I+B</annotation></semantics></math>,
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>
+over
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=3</annotation></semantics></math>.
+Take
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>−</mo><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>+</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>z</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>9</mn><mo>+</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>5</mn><mi>z</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>y</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">H=(x-3)(x+x^2+2z)+(9+4x+5z)y.</annotation></semantics></math>
+In base-11 encoding in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><msub><mi>𝔽</mi><mn>121</mn></msub></mrow><annotation encoding="application/x-tex">F=\mathbb F_{121}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>41</mn><mo>,</mo><mn>28</mn><mo>,</mo><mn>8</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">P=(41,28,8)</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>34</mn><mo>,</mo><mn>36</mn><mo>,</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">U=(34,36,2)</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>51</mn><mo>,</mo><mn>77</mn><mo>,</mo><mn>42</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">V=(51,77,42)</annotation></semantics></math>;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+is the sum of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>,</mo><mn>7</mn><mo>,</mo><mn>5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>6</mn><mo>,</mo><mn>7</mn><mo>,</mo><mn>9</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>7</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>7</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>9</mn><mo>,</mo><mn>9</mn><mo>,</mo><mn>6</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">(1,7,5),(6,7,9),(7,1,7),(9,9,6)</annotation></semantics></math>.
+The program verifies the zeros and first derivatives of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>H</mi><annotation encoding="application/x-tex">H</annotation></semantics></math>
+at these points; also
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>H</mi><annotation encoding="application/x-tex">H</annotation></semantics></math>
+vanishes at the two points over
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=3</annotation></semantics></math>.
+The total zero multiplicity equals the pole degree 12, so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>H</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>B</mi><mo>+</mo><mi>P</mi><mo>+</mo><mi>σ</mi><mi>P</mi><mo>+</mo><mn>2</mn><mi>A</mi><mo>−</mo><mn>6</mn><mi>I</mi></mrow><annotation encoding="application/x-tex">(H)=B+P+\sigma P+2A-6I</annotation></semantics></math>.
+Then
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>7</mn><mi>I</mi><mo>+</mo><mi>P</mi><mo>+</mo><mi>A</mi><mo>+</mo><mi>U</mi><mo>−</mo><mi>σ</mi><mi>U</mi><mo>+</mo><mi>V</mi><mo>−</mo><mi>σ</mi><mi>V</mi></mrow><annotation encoding="application/x-tex">D=7I+P+A+U-\sigma U+V-\sigma V</annotation></semantics></math>
+has degree 19 and
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>+</mo><mi>σ</mi><mi>D</mi><mo>∼</mo><mn>20</mn><mi>I</mi><mo>−</mo><mi>B</mi><mo>∼</mo><mn>18</mn><mi>I</mi><mo>+</mo><mi>B</mi><mo>∼</mo><mi>E</mi><mo>+</mo><msub><mi>K</mi><mi>X</mi></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">D+\sigma D\sim20I-B\sim18I+B\sim E+K_X.</annotation></semantics></math>
+The difference class is that of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>P</mi><mo>+</mo><mn>2</mn><mi>U</mi><mo>+</mo><mn>2</mn><mi>V</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><mi>σ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>P</mi><mo>+</mo><mn>2</mn><mi>U</mi><mo>+</mo><mn>2</mn><mi>V</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">(P+2U+2V)-\sigma(P+2U+2V)</annotation></semantics></math>.
+<strong>AME31_187.cpp</strong> tests all 12,928 effective degree-two
+divisors; none match. Therefore
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mn>31</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mn>11</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>≤</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">r_{31}(11)\le11</annotation></semantics></math>.</p>
+<h3 id="oddgroup">s=19,23,27,37,41,47 (N=47,55,59,61,63,79,85,95)</h3>
+<p>For the following curves, coefficients in a triple are those of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">x^3+ax^2+bx+c</annotation></semantics></math>;
+the
+base-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>27</mn><annotation encoding="application/x-tex">27</annotation></semantics></math>
+field uses
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝔽</mi><mn>3</mn></msub><mrow><mo stretchy="true" form="prefix">[</mo><mi>b</mi><mo stretchy="true" form="postfix">]</mo></mrow><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>b</mi><mn>3</mn></msup><mo>−</mo><mi>b</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\mathbb F_3[b]/(b^3-b-1)</annotation></semantics></math>
+and ternary digit encoding.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: right;">s</th>
+<th>f</th>
+<th>g</th>
+<th style="text-align: right;">Base points</th>
+<th>split branch x</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">19</td>
+<td>(2,12,11)</td>
+<td>(0,0,5)</td>
+<td style="text-align: right;">48</td>
+<td>18</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">23</td>
+<td>(0,1,10)</td>
+<td>(2,12,3)</td>
+<td style="text-align: right;">56</td>
+<td>21</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">27</td>
+<td>(19,2,26)</td>
+<td>(0,2,9)</td>
+<td style="text-align: right;">64</td>
+<td>22</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">37</td>
+<td>(7,6,16)</td>
+<td>(0,0,2)</td>
+<td style="text-align: right;">80</td>
+<td>10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">41</td>
+<td>(25,8,26)</td>
+<td>(0,1,20)</td>
+<td style="text-align: right;">86</td>
+<td>none</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">47</td>
+<td>(6,33,46)</td>
+<td>(0,1,38)</td>
+<td style="text-align: right;">96</td>
+<td>42</td>
+</tr>
+</tbody>
+</table>
+<p>For all but
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>41</mn></mrow><annotation encoding="application/x-tex">s=41</annotation></semantics></math>
+use
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>c</mi><mn>0</mn></msub><mo>+</mo><msub><mi>c</mi><mn>1</mn></msub><mi>x</mi><mo>+</mo><msub><mi>c</mi><mn>2</mn></msub><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><msub><mi>c</mi><mn>3</mn></msub><mi>z</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mi>y</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>c</mi><mn>4</mn></msub><mo>+</mo><msub><mi>c</mi><mn>5</mn></msub><mi>x</mi><mo>+</mo><msub><mi>c</mi><mn>6</mn></msub><mi>z</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">H=(x-a)(c_0+c_1x+c_2x^2+c_3z)+y(c_4+c_5x+c_6z)</annotation></semantics></math>
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>
+the split branch value, and respective coefficient rows -
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>19</mn></mrow><annotation encoding="application/x-tex">s=19</annotation></semantics></math>:
+(15,3,9,14,13,14,0); -
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>23</mn></mrow><annotation encoding="application/x-tex">s=23</annotation></semantics></math>:
+(17,1,2,11,13,19,14); -
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>27</mn></mrow><annotation encoding="application/x-tex">s=27</annotation></semantics></math>:
+(12,18,22,4,23,26,26); -
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>37</mn></mrow><annotation encoding="application/x-tex">s=37</annotation></semantics></math>:
+(1,30,22,18,35,11,4); -
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>47</mn></mrow><annotation encoding="application/x-tex">s=47</annotation></semantics></math>:
+(11,11,42,5,7,46,40).</p>
+<p>The five-point divisor
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math>
+and points
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>U</mi><annotation encoding="application/x-tex">U</annotation></semantics></math>
+are specified in the supplied fixed verifier functions. The programs
+check the prescribed zeros including multiplicities (for rational double
+zeros, check first derivatives), giving
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>H</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>B</mi><mo>+</mo><mi>W</mi><mo>+</mo><mi>σ</mi><mi>W</mi><mo>−</mo><mn>6</mn><mi>I</mi></mrow><annotation encoding="application/x-tex">(H)=B+W+\sigma W-6I</annotation></semantics></math>.
+Thus
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mo>+</mo><mi>σ</mi><mi>W</mi><mo>∼</mo><mn>6</mn><mi>I</mi><mo>−</mo><mi>B</mi><mo>∼</mo><mn>4</mn><mi>I</mi><mo>+</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">W+\sigma W\sim6I-B\sim4I+B</annotation></semantics></math>.
+In the ordinary full-point cases
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>∼</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>h</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>I</mi><mo>+</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">E\sim(h-1)I+B</annotation></semantics></math>,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>h</mi><mo>−</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>I</mi><mo>+</mo><mi>W</mi><mo>+</mo><mi>U</mi><mo>−</mo><mi>σ</mi><mi>U</mi></mrow><annotation encoding="application/x-tex">D=((h-2)/2)I+W+U-\sigma U</annotation></semantics></math>
+has degree
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>+</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">h+3</annotation></semantics></math>
+with the correct norm relation. For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>27</mn></mrow><annotation encoding="application/x-tex">s=27</annotation></semantics></math>
+choose length 64 with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>15</mn><mi>I</mi><mo>+</mo><mi>W</mi><mo>+</mo><mi>U</mi><mo>−</mo><mi>σ</mi><mi>U</mi></mrow><annotation encoding="application/x-tex">D=15I+W+U-\sigma U</annotation></semantics></math>;
+length 60 deletes a full four-point fiber and uses
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>14</mn><mi>I</mi><mo>+</mo><mi>W</mi><mo>+</mo><mi>U</mi><mo>−</mo><mi>σ</mi><mi>U</mi></mrow><annotation encoding="application/x-tex">D=14I+W+U-\sigma U</annotation></semantics></math>;
+length 62 deletes the split branch
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>
+and uses
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>17</mn><mi>I</mi><mo>+</mo><mi>L</mi><mo>−</mo><mi>σ</mi><mi>L</mi></mrow><annotation encoding="application/x-tex">D=17I+L-\sigma L</annotation></semantics></math>,
+where the two-point
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math>
+is fixed in the source. Indeed
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mn>62</mn></msub><mo>∼</mo><mn>31</mn><mi>I</mi></mrow><annotation encoding="application/x-tex">E_{62}\sim31I</annotation></semantics></math>,
+so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mn>62</mn></msub><mo>+</mo><msub><mi>K</mi><mi>X</mi></msub><mo>∼</mo><mn>34</mn><mi>I</mi></mrow><annotation encoding="application/x-tex">E_{62}+K_X\sim34I</annotation></semantics></math>.
+For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>41</mn></mrow><annotation encoding="application/x-tex">s=41</annotation></semantics></math>
+there is no split branch,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>∼</mo><mn>43</mn><mi>I</mi></mrow><annotation encoding="application/x-tex">E\sim43I</annotation></semantics></math>,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>23</mn><mi>I</mi><mo>+</mo><mi>L</mi><mo>−</mo><mi>σ</mi><mi>L</mi></mrow><annotation encoding="application/x-tex">D=23I+L-\sigma L</annotation></semantics></math>
+gives the norm relation and degree 46. These are separate
+evaluation-divisor proofs, not claims that projecting the longest mixed
+state automatically preserves the rank. For full length 48,56,80,96 and
+the three lengths at 27 and length 86 at 41, this gives the required
+code lengths.</p>
+<p>To exclude differences, write
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>−</mo><mi>σ</mi><mi>D</mi><mo>=</mo><mi>M</mi><mo>−</mo><mi>σ</mi><mi>M</mi></mrow><annotation encoding="application/x-tex">D-\sigma D=M-\sigma M</annotation></semantics></math>,
+where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mi>W</mi><mo>+</mo><mn>2</mn><mi>U</mi></mrow><annotation encoding="application/x-tex">M=W+2U</annotation></semantics></math>
+or
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>L</mi></mrow><annotation encoding="application/x-tex">2L</annotation></semantics></math>
+respectively. Enumerate pairs of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math>-rational
+points allowing repetitions, together with pairs of degree-two conjugate
+points in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>𝔽</mi><msup><mi>s</mi><mn>4</mn></msup></msub><annotation encoding="application/x-tex">\mathbb F_{s^4}</annotation></semantics></math>;
+this is every effective degree-two divisor over
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math>
+and has count
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>#</mi><mi>X</mi><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>F</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mi>#</mi><mi>X</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>𝔽</mi><msup><mi>s</mi><mn>4</mn></msup></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">(\#X(F)^2+\#X(\mathbb F_{s^4}))/2</annotation></semantics></math>.
+Test
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>−</mo><mi>σ</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">T-\sigma T</annotation></semantics></math>
+for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mi>M</mi><mo>+</mo><mi>σ</mi><mi>R</mi></mrow><annotation encoding="application/x-tex">T=M+\sigma R</annotation></semantics></math>.
+The two elliptic quotient pushforwards are necessary tests; if either
+differs, equality is impossible. For the rest, clear poles of the
+difference with finite fibers
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>−</mo><msub><mi>x</mi><mn>0</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(x-x_0)</annotation></semantics></math>
+and with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>I</mi><annotation encoding="application/x-tex">I</annotation></semantics></math>
+for infinities. The residual effective divisor has degree
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>m</mi></mrow><annotation encoding="application/x-tex">2m</annotation></semantics></math>
+with pole budget
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mi>I</mi></mrow><annotation encoding="application/x-tex">mI</annotation></semantics></math>.
+The basis
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mi>j</mi></msup><msup><mi>y</mi><mi>b</mi></msup><msup><mi>z</mi><mi>c</mi></msup></mrow><annotation encoding="application/x-tex">x^j y^b z^c</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>,</mo><mi>c</mi><mo>∈</mo><mo stretchy="false" form="prefix">{</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">b,c\in\{0,1\}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>j</mi><mo>+</mo><mn>3</mn><mi>b</mi><mo>+</mo><mn>3</mn><mi>c</mi><mo>≤</mo><mi>m</mi></mrow><annotation encoding="application/x-tex">2j+3b+3c\le m</annotation></semantics></math>,
+has the prescribed pole orders and Riemann–Roch dimension (leading
+coefficients at the two infinities prevent simultaneous cancellation of
+higher-order terms). The difference is principal iff a nonzero member
+vanishes with the residual multiplicities. Local jets at ordinary points
+use
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>−</mo><msub><mi>x</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">x-x_0</annotation></semantics></math>,
+branch points use the vanishing square-root variable, and infinities use
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><msup><mi>u</mi><mrow><mi>−</mi><mn>2</mn></mrow></msup></mrow><annotation encoding="application/x-tex">x=u^{-2}</annotation></semantics></math>;
+exact finite-field elimination excludes all remaining candidates. The
+fixed programs <strong>AME47_55.cpp</strong>,
+<strong>AME59_61_63.cpp</strong>, <strong>AME79_85_95.cpp</strong>
+contain all curve and divisor inputs and the exact tests. The optional
+FULL flag performs the direct tests also on elliptic-filtered entries;
+our replay used the default mathematically necessary two-quotient screen
+and verified zero unresolved candidates.</p>
+<h3 id="oddlong">s=31,37,43,53 (N=71,81,91,107)</h3>
+<p>The four-construction standalone source note provided with the
+program is included as <strong>AME71_81_91_107_CN.md</strong> in the
+reproduction bundle (proof only, not a complete manuscript). Curve pairs
+and parameters are:</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: right;">s</th>
+<th>f</th>
+<th>g</th>
+<th style="text-align: right;">N+1</th>
+<th>split branch x</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">31</td>
+<td>(11,4,3)</td>
+<td>(0,29,6)</td>
+<td style="text-align: right;">72</td>
+<td>29</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">37</td>
+<td>(0,15,0)</td>
+<td>(27,36,13)</td>
+<td style="text-align: right;">82</td>
+<td>none</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">43</td>
+<td>(0,37,4)</td>
+<td>(8,10,0)</td>
+<td style="text-align: right;">92</td>
+<td>0,2,3</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">53</td>
+<td>(3,11,49)</td>
+<td>(0,40,25)</td>
+<td style="text-align: right;">108</td>
+<td>34</td>
+</tr>
+</tbody>
+</table>
+<p>The note supplies the point and polynomial coordinates,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mi>a</mi><mi>I</mi><mo>+</mo><mi>W</mi><mo>+</mo><mi>U</mi><mo>−</mo><mi>σ</mi><mi>U</mi><mo>+</mo><mi>J</mi><mo>−</mo><mi>σ</mi><mi>J</mi></mrow><annotation encoding="application/x-tex">D=aI+W+U-\sigma U+J-\sigma J</annotation></semantics></math>,
+and checks
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>+</mo><mi>σ</mi><mi>D</mi><mo>∼</mo><mi>E</mi><mo>+</mo><msub><mi>K</mi><mi>X</mi></msub></mrow><annotation encoding="application/x-tex">D+\sigma D\sim E+K_X</annotation></semantics></math>
+using the computed auxiliary function divisor at each split fiber. For
+37 use
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">W=0</annotation></semantics></math>;
+for the other three use
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>J</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">J=0</annotation></semantics></math>.
+The same complete divisor enumeration, elliptic quotient test, and
+local-jet elimination described above yields no unresolved candidates.
+<strong>AME71_81_91_107.cpp</strong> implements these actual fixed
+inputs.</p>
+<h2 id="char2">Characteristic-two genus-four curve (s=16, N=41,43)</h2>
+<p>Use
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><msub><mi>𝔽</mi><mn>2</mn></msub><mrow><mo stretchy="true" form="prefix">[</mo><mi>b</mi><mo stretchy="true" form="postfix">]</mo></mrow><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>b</mi><mn>4</mn></msup><mo>+</mo><mi>b</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">k=\mathbb F_2[b]/(b^4+b+1)</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mi>k</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>t</mi><mo stretchy="true" form="postfix">]</mo></mrow><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mi>t</mi><mo>+</mo><mn>8</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">F=k[t]/(t^2+t+8)</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mi>′</mi><mo>=</mo><mi>F</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>j</mi><mo stretchy="true" form="postfix">]</mo></mrow><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>j</mi><mn>2</mn></msup><mo>+</mo><mi>j</mi><mo>+</mo><mn>128</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">F&#39;=F[j]/(j^2+j+128)</annotation></semantics></math>
+with low coefficients first. Let
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>y</mi><mn>2</mn></msup><mo>+</mo><mi>y</mi><mo>=</mo><mn>7</mn><mi>x</mi><mo>+</mo><msup><mi>x</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo>,</mo><mspace width="2.0em"></mspace><msup><mi>z</mi><mn>2</mn></msup><mo>+</mo><mi>z</mi><mo>=</mo><mn>6</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mi>−</mi><mn>1</mn></mrow></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">y^2+y=7x+x^{-1},\qquad z^2+z=6(x+1)+(x+1)^{-1}.</annotation></semantics></math>
+The three nontrivial Artin–Schreier combinations have simple poles: at 0
+and 1 respectively one combination is regular, and at infinity all three
+have a simple pole because
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>7</mn><mo>,</mo><mn>6</mn><mo>,</mo><mn>7</mn><mo>+</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">7,6,7+6</annotation></semantics></math>
+are distinct and nonzero. This gives ramification index two above 0 and
+1, and total ramification at infinity with different exponent 6. If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>=</mo><msub><mi>P</mi><mi>∞</mi></msub></mrow><annotation encoding="application/x-tex">I=P_\infty</annotation></semantics></math>,
+the differential satisfies
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>d</mi><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>2</mn><msub><mi>B</mi><mn>0</mn></msub><mo>+</mo><mn>2</mn><msub><mi>B</mi><mn>1</mn></msub><mo>−</mo><mn>2</mn><mi>I</mi></mrow><annotation encoding="application/x-tex">(dx)=2B_0+2B_1-2I</annotation></semantics></math>,
+of degree six; thus genus four. Both finite branch fibers split over the
+base field;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><msub><mi>B</mi><mi>i</mi></msub><mo>∼</mo><mn>4</mn><mi>I</mi></mrow><annotation encoding="application/x-tex">2B_i\sim4I</annotation></semantics></math>
+from the respective functions
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>,</mo><mi>x</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x,x+1</annotation></semantics></math>.
+There are 45 base-field points: ten ordinary complete fibers and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>B</mi><mn>0</mn></msub><mo>+</mo><msub><mi>B</mi><mn>1</mn></msub><mo>+</mo><mi>I</mi></mrow><annotation encoding="application/x-tex">B_0+B_1+I</annotation></semantics></math>,
+so the full rational divisor is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>41</mn><mi>I</mi><mo>+</mo><msub><mi>B</mi><mn>0</mn></msub><mo>+</mo><msub><mi>B</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">41I+B_0+B_1</annotation></semantics></math>
+in its class.</p>
+<p>Put
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mi>x</mi><mi>y</mi></mrow><annotation encoding="application/x-tex">Y=xy</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Z</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>z</mi></mrow><annotation encoding="application/x-tex">Z=(x+1)z</annotation></semantics></math>.
+Their zero divisors are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>B</mi><mn>0</mn></msub><mo>+</mo><mn>2</mn><msub><mi>R</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">B_0+2R_0</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>B</mi><mn>1</mn></msub><mo>+</mo><mn>2</mn><msub><mi>R</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">B_1+2R_1</annotation></semantics></math>
+where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mi>i</mi></msub><annotation encoding="application/x-tex">R_i</annotation></semantics></math>
+consist of the two points on the ordinary split fiber at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x=7</annotation></semantics></math>
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y=0</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">z=0</annotation></semantics></math>
+respectively. The finite equations for these zeros are double-root
+quadratics at that fiber; the branch zeros have order one. Since both
+functions have pole order six at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>I</mi><annotation encoding="application/x-tex">I</annotation></semantics></math>,
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>Y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>B</mi><mn>0</mn></msub><mo>+</mo><mn>2</mn><msub><mi>R</mi><mn>0</mn></msub><mo>−</mo><mn>6</mn><mi>I</mi><mo>,</mo><mspace width="1.0em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>Z</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>B</mi><mn>1</mn></msub><mo>+</mo><mn>2</mn><msub><mi>R</mi><mn>1</mn></msub><mo>−</mo><mn>6</mn><mi>I</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">(Y)=B_0+2R_0-6I,\quad (Z)=B_1+2R_1-6I.</annotation></semantics></math>
+Write
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><msub><mi>B</mi><mn>0</mn></msub><mo>+</mo><msub><mi>B</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">B=B_0+B_1</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><msub><mi>R</mi><mn>0</mn></msub><mo>+</mo><msub><mi>R</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">R=R_0+R_1</annotation></semantics></math>.
+Then
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>+</mo><mn>2</mn><mi>R</mi><mo>∼</mo><mn>12</mn><mi>I</mi></mrow><annotation encoding="application/x-tex">B+2R\sim12I</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>B</mi><mo>∼</mo><mn>8</mn><mi>I</mi></mrow><annotation encoding="application/x-tex">2B\sim8I</annotation></semantics></math>.</p>
+<p>For length 42, discard
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>,</mo><mi>P</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>7</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mi>P</mi><mi>′</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>15</mn><mo>,</mo><mn>12</mn><mo>,</mo><mn>6</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">I,P=(7,0,0),P&#39;=(15,12,6)</annotation></semantics></math>.
+Put
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>135</mn><mo>,</mo><mn>242</mn><mo>,</mo><mn>144</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>227</mn><mo>,</mo><mn>80</mn><mo>,</mo><mn>133</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>231</mn><mo>,</mo><mn>118</mn><mo>,</mo><mn>233</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">W=(135,242,144)+(227,80,133)+(231,118,233)</annotation></semantics></math>
+(sum of points),
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>28</mn><mo>,</mo><mn>170</mn><mo>,</mo><mn>192</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">U=(28,170,192)</annotation></semantics></math>.
+The function
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>14</mn><mi>x</mi><mo>+</mo><mn>10</mn><mo>+</mo><mn>7</mn><mi>Y</mi><mo>+</mo><mn>4</mn><mi>Z</mi></mrow><annotation encoding="application/x-tex">H=x^2+14x+10+7Y+4Z</annotation></semantics></math>
+has pole order eight and its verified eight distinct zeros are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>+</mo><mi>P</mi><mi>′</mi><mo>+</mo><mi>W</mi><mo>+</mo><mi>σ</mi><mi>W</mi></mrow><annotation encoding="application/x-tex">P+P&#39;+W+\sigma W</annotation></semantics></math>.
+Thus
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mo>+</mo><mi>σ</mi><mi>W</mi><mo>∼</mo><mn>8</mn><mi>I</mi><mo>−</mo><mi>P</mi><mo>−</mo><mi>P</mi><mi>′</mi></mrow><annotation encoding="application/x-tex">W+\sigma W\sim8I-P-P&#39;</annotation></semantics></math>.
+Set
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>13</mn><mi>I</mi><mo>+</mo><mi>B</mi><mo>+</mo><mi>R</mi><mo>+</mo><mi>W</mi><mo>+</mo><mi>U</mi><mo>−</mo><mi>σ</mi><mi>U</mi></mrow><annotation encoding="application/x-tex">D=13I+B+R+W+U-\sigma U</annotation></semantics></math>.
+Its degree is 24,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>+</mo><mi>σ</mi><mi>D</mi><mo>∼</mo><mn>46</mn><mi>I</mi><mo>+</mo><mi>B</mi><mo>−</mo><mi>P</mi><mo>−</mo><mi>P</mi><mi>′</mi><mo>∼</mo><mn>38</mn><mi>I</mi><mo>+</mo><mn>3</mn><mi>B</mi><mo>−</mo><mi>P</mi><mo>−</mo><mi>P</mi><mi>′</mi><mo>=</mo><msub><mi>E</mi><mn>42</mn></msub><mo>+</mo><msub><mi>K</mi><mi>X</mi></msub></mrow><annotation encoding="application/x-tex">D+\sigma D\sim46I+B-P-P&#39;\sim38I+3B-P-P&#39;=E_{42}+K_X</annotation></semantics></math>.</p>
+<p>For length 44 discard
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mi>″</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>15</mn><mo>,</mo><mn>12</mn><mo>,</mo><mn>7</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">P&#39;&#39;=(15,12,7)</annotation></semantics></math>.
+Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>18</mn><mo>,</mo><mn>134</mn><mo>,</mo><mn>252</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>149</mn><mo>,</mo><mn>121</mn><mo>,</mo><mn>156</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">W=(18,134,252)+(149,121,156)</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>135</mn><mo>,</mo><mn>242</mn><mo>,</mo><mn>145</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">U=(135,242,145)</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>14</mn><mo>,</mo><mn>20</mn><mo>,</mo><mn>25</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">V=(14,20,25)</annotation></semantics></math>.
+The function
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo>=</mo><mn>9</mn><mi>x</mi><mo>+</mo><mn>7</mn><mo>+</mo><mn>6</mn><mi>Y</mi><mo>+</mo><mi>Z</mi></mrow><annotation encoding="application/x-tex">H=9x+7+6Y+Z</annotation></semantics></math>
+has pole order five (see below) and its five verified zeros are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mi>″</mi><mo>+</mo><mi>W</mi><mo>+</mo><mi>σ</mi><mi>W</mi></mrow><annotation encoding="application/x-tex">P&#39;&#39;+W+\sigma W</annotation></semantics></math>.
+Take
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>15</mn><mi>I</mi><mo>+</mo><mi>B</mi><mo>+</mo><mi>R</mi><mo>+</mo><mi>W</mi><mo>+</mo><mi>U</mi><mo>+</mo><mi>V</mi><mo>−</mo><mi>σ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>U</mi><mo>+</mo><mi>V</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">D=15I+B+R+W+U+V-\sigma(U+V)</annotation></semantics></math>,
+degree 25. Then
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>+</mo><mi>σ</mi><mi>D</mi><mo>∼</mo><mn>47</mn><mi>I</mi><mo>+</mo><mi>B</mi><mo>−</mo><mi>P</mi><mi>″</mi><mo>∼</mo><mn>39</mn><mi>I</mi><mo>+</mo><mn>3</mn><mi>B</mi><mo>−</mo><mi>P</mi><mi>″</mi><mo>=</mo><msub><mi>E</mi><mn>44</mn></msub><mo>+</mo><msub><mi>K</mi><mi>X</mi></msub></mrow><annotation encoding="application/x-tex">D+\sigma D\sim47I+B-P&#39;&#39;\sim39I+3B-P&#39;&#39;=E_{44}+K_X</annotation></semantics></math>.</p>
+<p>For clarity on the pole order and local-jet basis: put
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">\alpha=6</annotation></semantics></math>,
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>7</mn><msup><mi>α</mi><mn>2</mn></msup><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">7\alpha^2=6</annotation></semantics></math>.
+At infinity
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>v</mi><mi>I</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>−</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">v_I(x)=-4</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>v</mi><mi>I</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>Y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>v</mi><mi>I</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>Z</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>−</mi><mn>6</mn></mrow><annotation encoding="application/x-tex">v_I(Y)=v_I(Z)=-6</annotation></semantics></math>.
+The leading terms of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Z</mi><mo>+</mo><mi>α</mi><mi>Y</mi></mrow><annotation encoding="application/x-tex">Z+\alpha Y</annotation></semantics></math>
+cancel. In the squared equation for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Z</mi><mo>+</mo><mi>α</mi><mi>Y</mi></mrow><annotation encoding="application/x-tex">Z+\alpha Y</annotation></semantics></math>
+the unique term of pole order 10 is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>α</mi><mo>+</mo><msup><mi>α</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow><mi>x</mi><mi>Y</mi></mrow><annotation encoding="application/x-tex">(\alpha+\alpha^2)xY</annotation></semantics></math>
+(nonzero), while terms involving
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Z</mi><mo>+</mo><mi>α</mi><mi>Y</mi></mrow><annotation encoding="application/x-tex">Z+\alpha Y</annotation></semantics></math>
+have pole at most 9 and remaining terms at most 8. Thus
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>W</mi><mo>*</mo></msub><mo>=</mo><mi>Z</mi><mo>+</mo><mi>α</mi><mi>Y</mi></mrow><annotation encoding="application/x-tex">W_*=Z+\alpha Y</annotation></semantics></math>
+has pole order 5. The monomials based on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>,</mo><mi>Y</mi><mo>,</mo><msub><mi>W</mi><mo>*</mo></msub><mo>,</mo><mi>Y</mi><msub><mi>W</mi><mo>*</mo></msub></mrow><annotation encoding="application/x-tex">1,Y,W_*,YW_*</annotation></semantics></math>
+have pole orders 0,6,5,11 modulo the x-order 4; distinct residues
+prevent cancellation, and these pole orders give the genus-four
+Riemann–Roch dimensions. Every negative coefficient of the difference
+divisor is at an ordinary point because branch and infinity points are
+fixed by Frobenius. Clearing by full finite fibers, use
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>−</mo><msub><mi>x</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">x-x_0</annotation></semantics></math>
+as local parameter, expanding the Artin–Schreier equations coefficient
+by coefficient. The two programs <strong>AME41_368.cpp</strong>,
+<strong>AME43_368.cpp</strong> perform exact unfiltered elimination for
+all 51,075 effective degree-two divisors in each case, yielding zero
+exceptions. The common argument proves both rank bounds.</p>
+<h2 id="s49">Two lengths over F49 (N=99,101)</h2>
+<p>The curve
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>y</mi><mn>2</mn></msup><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">y^2=x^3+2</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>z</mi><mn>2</mn></msup><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>3</mn></msup><mo>+</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">z^2=(x+1)^3+5</annotation></semantics></math>
+over
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝔽</mi><mn>49</mn></msub><mo>=</mo><msub><mi>𝔽</mi><mn>7</mn></msub><mrow><mo stretchy="true" form="prefix">[</mo><mi>i</mi><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">\mathbb F_{49}=\mathbb F_7[i]</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>i</mi><mn>2</mn></msup><mo>=</mo><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">i^2=-1</annotation></semantics></math>,
+has genus four by the preceding odd-characteristic argument. The cubics
+are coprime and irreducible over the base and remain irreducible over
+its quadratic extension. There are 102 base-field points. The three
+quotient curves are the elliptic curves
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mn>1</mn></msub><mo>:</mo><msup><mi>y</mi><mn>2</mn></msup><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">E_1:y^2=x^3+2</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mn>2</mn></msub><mo>:</mo><msup><mi>z</mi><mn>2</mn></msup><mo>=</mo><msup><mi>u</mi><mn>3</mn></msup><mo>+</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">E_2:z^2=u^3+5</annotation></semantics></math>
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><mi>x</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">u=x+1</annotation></semantics></math>,
+and genus-two
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>:</mo><msup><mi>w</mi><mn>2</mn></msup><mo>=</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>g</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">Y:w^2=f(x)g(x)</annotation></semantics></math>
+via
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mi>z</mi><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(x,yz)</annotation></semantics></math>.
+Their Jacobian pushforward product
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Φ</mi><mo>:</mo><msub><mi>J</mi><mi>X</mi></msub><mo>→</mo><msub><mi>E</mi><mn>1</mn></msub><mo>×</mo><msub><mi>E</mi><mn>2</mn></msub><mo>×</mo><msub><mi>J</mi><mi>Y</mi></msub></mrow><annotation encoding="application/x-tex">\Phi:J_X\to E_1\times E_2\times J_Y</annotation></semantics></math>
+is a 2-power isogeny: the three double-cover pushforward/pullback
+relations give multiplication by 2 on the product and the dimensions
+agree. Each quotient Jacobian has odd order over
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><msub><mi>𝔽</mi><msup><mn>49</mn><mn>2</mn></msup></msub></mrow><annotation encoding="application/x-tex">F=\mathbb F_{49^2}</annotation></semantics></math>;
+on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Y</mi><annotation encoding="application/x-tex">Y</annotation></semantics></math>
+the six branch points are two orbits of odd length three, so no nonzero
+rational even-subset class modulo complements gives rational 2-torsion.
+Isogenous abelian varieties have the same rational point count over
+finite fields, hence
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>J</mi><mi>X</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>F</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">J_X(F)</annotation></semantics></math>
+has odd order and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Φ</mi><annotation encoding="application/x-tex">\Phi</annotation></semantics></math>
+induces an isomorphism on these groups.</p>
+<p>Take
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>t</mi><mn>2</mn></msup><mo>=</mo><mn>2</mn><mo>+</mo><mi>i</mi></mrow><annotation encoding="application/x-tex">t^2=2+i</annotation></semantics></math>
+and use the source’s base-seven digit encoding. Points
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>L</mi><mn>1</mn></msub><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>7</mn><mo>,</mo><mn>1470</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">L_1=(7,1470)</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>L</mi><mn>2</mn></msub><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>7</mn><mo>,</mo><mn>2058</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">L_2=(7,2058)</annotation></semantics></math>
+on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mn>1</mn></msub><mo>,</mo><msub><mi>E</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">E_1,E_2</annotation></semantics></math>
+are anti-invariant under the 49-power Frobenius, and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>112</mn><mo>,</mo><mn>1479</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">Q=(112,1479)</annotation></semantics></math>
+on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Y</mi><annotation encoding="application/x-tex">Y</annotation></semantics></math>.
+Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mo>=</mo><msup><mi>Φ</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>L</mi><mn>1</mn></msub><mo>,</mo><msub><mi>L</mi><mn>2</mn></msub><mo>,</mo><mrow><mo stretchy="true" form="prefix">[</mo><mi>Q</mi><mo>−</mo><mi>σ</mi><mi>Q</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\delta=\Phi^{-1}(L_1,L_2,[Q-\sigma Q])</annotation></semantics></math>,
+an anti-invariant class. The program <strong>AME49_verify.cpp</strong>
+enumerates all 5,124,885 degree-two effective divisors over
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math>,
+and elliptic difference projections filter to 3,900 candidates. On
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Y</mi><annotation encoding="application/x-tex">Y</annotation></semantics></math>
+the remaining equality would imply
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>+</mo><mi>B</mi><mo>+</mo><mi>ι</mi><mi>σ</mi><mi>A</mi><mo>+</mo><mi>ι</mi><mi>σ</mi><mi>B</mi><mo>+</mo><mi>ι</mi><mi>Q</mi><mo>+</mo><mi>σ</mi><mi>Q</mi><mo>∼</mo><mn>3</mn><msub><mi>H</mi><mi>Y</mi></msub><mo>,</mo></mrow><annotation encoding="application/x-tex">A+B+\iota\sigma A+\iota\sigma B+\iota Q+\sigma Q\sim3H_Y,</annotation></semantics></math>
+where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>,</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">A,B</annotation></semantics></math>
+are projected points of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ι</mi><annotation encoding="application/x-tex">\iota</annotation></semantics></math>
+is hyperelliptic conjugation and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mi>Y</mi></msub><annotation encoding="application/x-tex">H_Y</annotation></semantics></math>
+is the fiber at infinity. Remove full hyperelliptic fibers; the
+surviving degree 2,4,6 divisors have respectively 104,492,3304
+candidates. For degrees 2 and 4 only polynomials in x can occur; for 6
+the basis of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ℒ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>3</mn><msub><mi>H</mi><mi>Y</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\mathcal L(3H_Y)</annotation></semantics></math>
+is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>,</mo><mi>x</mi><mo>,</mo><msup><mi>x</mi><mn>2</mn></msup><mo>,</mo><msup><mi>x</mi><mn>3</mn></msup><mo>,</mo><mi>w</mi></mrow><annotation encoding="application/x-tex">1,x,x^2,x^3,w</annotation></semantics></math>.
+Test the vanishing conditions including first derivatives at repeated
+points, by exact finite-field elimination. No candidate remains. For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>50</mn><mo>,</mo><mn>51</mn></mrow><annotation encoding="application/x-tex">h=50,51</annotation></semantics></math>
+choose
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>h</mi></mrow><annotation encoding="application/x-tex">2h</annotation></semantics></math>
+rational evaluation points and a rational point
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>O</mi><annotation encoding="application/x-tex">O</annotation></semantics></math>.
+Define the class
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">[</mo><mi>D</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>h</mi><mo>+</mo><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">[</mo><mi>O</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo>+</mo><mfrac displaystyle="false"><mn>1</mn><mn>2</mn></mfrac><mrow><mo stretchy="true" form="prefix">(</mo><mrow><mo stretchy="true" form="prefix">[</mo><mi>E</mi><mo>+</mo><msub><mi>K</mi><mi>X</mi></msub><mo>−</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>h</mi><mo>+</mo><mn>6</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>O</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo>+</mo><mi>δ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">[D]=(h+3)[O]+\tfrac12([E+K_X-(2h+6)O]+\delta).</annotation></semantics></math>
+Division by 2 is possible and unique because the group order is odd. The
+norm of this class is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>+</mo><msub><mi>K</mi><mi>X</mi></msub></mrow><annotation encoding="application/x-tex">E+K_X</annotation></semantics></math>
+and its Frobenius difference is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>δ</mi><annotation encoding="application/x-tex">\delta</annotation></semantics></math>.
+The general criterion now proves
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mn>99</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mn>49</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><msub><mi>r</mi><mn>101</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mn>49</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>≤</mo><mn>49</mn></mrow><annotation encoding="application/x-tex">r_{99}(49),r_{101}(49)\le49</annotation></semantics></math>
+separately.</p>
+<h2 id="graph">Recovered historical graph witnesses</h2>
+<p>The merged manuscript table has four older graph rows not represented
+as separate live rank records. They are recovered, not counted among the
+19 new improvements. We independently ran all graph cuts using
+<strong>graph-baseline.cpp</strong>, supplied in the evidence bundle.
+Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>c</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>=</mo><msub><mi>c</mi><mrow><mi>j</mi><mo>−</mo><mi>i</mi><mrow><mspace width="0.222em"></mspace><mo>mod</mo><mspace width="0.222em"></mspace><mi>m</mi></mrow></mrow></msub></mrow><annotation encoding="application/x-tex">C(c)_{ij}=c_{j-i\bmod m}</annotation></semantics></math>.
+For the 21-party GF(7) graph use
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">m=10</annotation></semantics></math>,
+two cyclic diagonal blocks with c=0435646534, e=0342131243 and
+off-diagonal d=4530563210. Append the last vertex with connections 0 to
+the first block and 2 to the second. The label vector
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>5</mn><msub><mn>𝟏</mn><mn>10</mn></msub><mo>,</mo><msub><mn>𝟎</mn><mn>10</mn></msub><mo>,</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">L=(5\mathbf1_{10},\mathbf0_{10},1)</annotation></semantics></math>.
+The normalized equal mixture over the seven graph states whose phases
+are shifted by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>L</mi></mrow><annotation encoding="application/x-tex">aL</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><msub><mi>𝔽</mi><mn>7</mn></msub></mrow><annotation encoding="application/x-tex">a\in\mathbb F_7</annotation></semantics></math>,
+has rank seven (distinct orthogonal labels). For each 10-party cut
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>,
+cross-tracing graph amplitudes forces
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>M</mi><mrow><msup><mi>T</mi><mi>c</mi></msup><mo>,</mo><mi>T</mi></mrow></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>−</mo><mi>x</mi><mi>′</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">M_{T^c,T}(x-x&#39;)=0</annotation></semantics></math>,
+and averaging the label adds
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>L</mi><mi>T</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>−</mo><mi>x</mi><mi>′</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">L_T(x-x&#39;)=0</annotation></semantics></math>.
+Full column rank of the augmented matrix, verified for all 352716 cuts,
+forces diagonality, and every diagonal coefficient is uniform. This is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mn>21</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mn>7</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>≤</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">r_{21}(7)\le7</annotation></semantics></math>.</p>
+<p>For the following three graphs form
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">[</mo><mi>C</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>c</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mi>C</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>d</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>;</mo><mi>C</mi><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>d</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>t</mi></msup><mo>,</mo><mi>C</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>e</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">M=[C(c),C(d);C(d)^t,C(e)]</annotation></semantics></math>,
+with GF(8) defined by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>t</mi><mn>3</mn></msup><mo>+</mo><mi>t</mi><mo>+</mo><mn>1</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t^3+t+1=0</annotation></semantics></math>
+and GF(9) by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>i</mi><mn>2</mn></msup><mo>=</mo><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">i^2=-1</annotation></semantics></math>.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Graph length</th>
+<th style="text-align: right;">s</th>
+<th style="text-align: right;">k</th>
+<th>c</th>
+<th>d</th>
+<th>e</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">10</td>
+<td>05721331275</td>
+<td>10657007560</td>
+<td>05721331275</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">10</td>
+<td>00753113570</td>
+<td>23602332063</td>
+<td>00576226750</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">11</td>
+<td>055548684555</td>
+<td>346776867764</td>
+<td>033312421333</td>
+</tr>
+</tbody>
+</table>
+<p>The graph amplitude calculation just given without label averaging
+yields k-uniformity iff the ordinary cross matrix has full column rank
+at every k-cut. We have checked 646646, 646646, and 2496144 cuts
+respectively, all full-rank. Tracing one party gives rank s because its
+marginal is maximally mixed. Thus
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mn>21</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mn>8</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><msub><mi>r</mi><mn>21</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mn>9</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><msub><mi>r</mi><mn>23</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mn>9</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">r_{21}(8),r_{21}(9),r_{23}(9)</annotation></semantics></math>
+are bounded by 8,9,9 respectively. The graph bounds and their couplings
+were part of earlier manuscript work; this is a catalogue
+supplement.</p>
+<h2 id="attribution-and-limitations">Attribution and limitations</h2>
+<p><a href="ame-dec25b-evidence.zip">Fixed verifier bundle</a> · <a
+href="ame-dec25b-recheck.log">Exact replay log</a> · <a
+href="ame-dec25b-ranks.csv">Rank/coupling table</a>. The exact programs
+validate finite ingredients; analytic arguments connect them to
+existence. The rank assertions are upper bounds, not minima. The
+supplied literature review reports no matching new rank bounds in its
+checked sources; we credit the known mother and coupling inputs and keep
+priority scoped, not globally certified. Relevant comparisons: <a
+href="https://github.com/palashpandya/ame-constructions-composite">Pandya’s
+companion repository</a>, <a
+href="https://arxiv.org/html/2612.17724v3">McGuire v3</a>, <a
+href="https://www.codetables.de/QECC/index.html">Grassl code tables</a>
+(some domains not available). No original full manuscript is published.
+Code MIT; original proofs and data CC BY 4.0; third-party rights
+retained. ChatGPT assisted with organizing research records, drafting
+and checking mathematical arguments, developing and running verification
+programs, literature searches, and archive preparation. ChatGPT is not
+an author.</p>
+<section id="oddlong-full"><h2>Original standalone proof for four long curves</h2><article lang="zh-Hans"><h1 id="四组复合维数-ame-态的存在性">四组复合维数 AME 态的存在性</h1>
+<h2 id="定理">定理</h2>
+<p>下表每行均有
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mi>N</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>s</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>≤</mo><mi>s</mi></mrow><annotation encoding="application/x-tex">r_N(s)\le s</annotation></semantics></math>，其中
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mi>N</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>s</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">r_N(s)</annotation></semantics></math>
+为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
+体局部维数
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>、任取
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>N</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">(N-1)/2</annotation></semantics></math>
+方均最大混合的密度矩阵最小秩。若
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>≥</mo><mi>s</mi></mrow><annotation encoding="application/x-tex">q\ge s</annotation></semantics></math>
+且存在
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>AME</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>N</mi><mo>+</mo><mn>1</mn><mo>,</mo><mi>q</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\operatorname{AME}(N+1,q)</annotation></semantics></math>，则存在
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>AME</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>N</mi><mo>,</mo><mi>s</mi><mi>q</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\operatorname{AME}(N,sq)</annotation></semantics></math>。特别地，任意奇素数幂
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>≥</mo><mi>h</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>N</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">q\ge h=(N+1)/2</annotation></semantics></math>
+均适用。</p>
+<table>
+<thead>
+<tr class="header">
+<th
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math></th>
+<th
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math></th>
+<th
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math></th>
+<th style="text-align: right;">示例
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math></th>
+<th
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mi>q</mi></mrow><annotation encoding="application/x-tex">sq</annotation></semantics></math></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">31</td>
+<td style="text-align: right;">71</td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;">37</td>
+<td style="text-align: right;">1147</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">37</td>
+<td style="text-align: right;">81</td>
+<td style="text-align: right;">41</td>
+<td style="text-align: right;">41</td>
+<td style="text-align: right;">1517</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">43</td>
+<td style="text-align: right;">91</td>
+<td style="text-align: right;">46</td>
+<td style="text-align: right;">47</td>
+<td style="text-align: right;">2021</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">53</td>
+<td style="text-align: right;">107</td>
+<td style="text-align: right;">54</td>
+<td style="text-align: right;">59</td>
+<td style="text-align: right;">3127</td>
+</tr>
+</tbody>
+</table>
+<p>以下为计算机辅助证明。固定输入见同名 C++ 程序 AME71_81_91_107.cpp 的
+run 函数。所有运算均在有限域中完成。</p>
+<h2 id="曲线与除子">曲线与除子</h2>
+<p>取
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math>
+为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>y</mi><mn>2</mn></msup><mo>=</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="0.222em"></mspace><msup><mi>z</mi><mn>2</mn></msup><mo>=</mo><mi>g</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">y^2=f(x),\ z^2=g(x)</annotation></semantics></math>
+的光滑射影模型。表中三元组
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>,</mo><mi>b</mi><mo>,</mo><mi>c</mi><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(a,b,c)</annotation></semantics></math>
+表示
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">x^3+ax^2+bx+c</annotation></semantics></math>。令
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><msub><mi>𝔽</mi><msup><mi>s</mi><mn>2</mn></msup></msub></mrow><annotation encoding="application/x-tex">F=\mathbb F_{s^2}</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math>
+为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
+次 Frobenius。令
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>I</mi><annotation encoding="application/x-tex">I</annotation></semantics></math>
+为无穷远两点之和，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>E</mi><annotation encoding="application/x-tex">E</annotation></semantics></math>
+为所有基域有理点之和，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>
+为分裂的有限分支纤维中所有点之和，每点只计一次。</p>
+<table>
+<thead>
+<tr class="header">
+<th
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math></th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math></th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>g</mi><annotation encoding="application/x-tex">g</annotation></semantics></math></th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>
+对应横坐标</th>
+<th
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>∼</mo><mi>e</mi><mi>I</mi><mo>+</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">E\sim eI+B</annotation></semantics></math>
+中的
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>e</mi><annotation encoding="application/x-tex">e</annotation></semantics></math></th>
+<th
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">31</td>
+<td>(11,4,3)</td>
+<td>(0,29,6)</td>
+<td>29</td>
+<td style="text-align: right;">35</td>
+<td style="text-align: right;">17</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">37</td>
+<td>(0,15,0)</td>
+<td>(27,36,13)</td>
+<td>无</td>
+<td style="text-align: right;">41</td>
+<td style="text-align: right;">22</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">43</td>
+<td>(0,37,4)</td>
+<td>(8,10,0)</td>
+<td>0,2,3</td>
+<td style="text-align: right;">43</td>
+<td style="text-align: right;">22</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">53</td>
+<td>(3,11,49)</td>
+<td>(0,40,25)</td>
+<td>34</td>
+<td style="text-align: right;">53</td>
+<td style="text-align: right;">26</td>
+</tr>
+</tbody>
+</table>
+<p>两三次式互素且无重根，可通过逐一检查二次域中的根及导数验证。因两首一三次式不同，共同不可约三次因子也不可能出现。分支集合说明两个平方类几何独立。四次覆盖有七个分支值，每处上方均为两个分歧指数为2的几何点。无穷远的
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mi>/</mi><mi>y</mi></mrow><annotation encoding="application/x-tex">z/y</annotation></semantics></math>
+趋于
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>±</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">\pm1</annotation></semantics></math>。Riemann–Hurwitz
+公式给出亏格4，微分
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>x</mi><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>y</mi><mi>z</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">dx/(yz)</annotation></semantics></math>
+的除子为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi>I</mi></mrow><annotation encoding="application/x-tex">3I</annotation></semantics></math>。每个普通有理纤维若有有理点即有四点，其和等价于
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>I</mi></mrow><annotation encoding="application/x-tex">2I</annotation></semantics></math>。每个分裂分支纤维的约化除子
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>B</mi><mi>j</mi></msub><annotation encoding="application/x-tex">B_j</annotation></semantics></math>
+满足
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><msub><mi>B</mi><mi>j</mi></msub><mo>∼</mo><mn>2</mn><mi>I</mi></mrow><annotation encoding="application/x-tex">2B_j\sim2I</annotation></semantics></math>，由
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>−</mo><mi>j</mi></mrow><annotation encoding="application/x-tex">x-j</annotation></semantics></math>
+得到。点数见下表。</p>
+<p>以基
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>,</mo><mi>i</mi><mo>,</mo><mi>t</mi><mo>,</mo><mi>i</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">1,i,t,it</annotation></semantics></math>
+的四个系数为从低到高的
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
+进制位。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>i</mi><mn>2</mn></msup><annotation encoding="application/x-tex">i^2</annotation></semantics></math>
+在
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>31</mn></mrow><annotation encoding="application/x-tex">s=31</annotation></semantics></math>
+时为3，其余为2。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>t</mi><mn>2</mn></msup><annotation encoding="application/x-tex">t^2</annotation></semantics></math>
+在
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>31</mn><mo>,</mo><mn>43</mn></mrow><annotation encoding="application/x-tex">s=31,43</annotation></semantics></math>
+时为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">i+1</annotation></semantics></math>，其余为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>。二次扩域的非平方条件直接用
+Euler 判据和范数验证。以下各点三元组按
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>,</mo><mi>z</mi><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(x,y,z)</annotation></semantics></math>
+排列。</p>
+<p><strong><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>31</mn></mrow><annotation encoding="application/x-tex">s=31</annotation></semantics></math></strong></p>
+<pre class="text"><code>U={383,611,348};
+c={18,30,25,3,2,25,27}
+W={{68,383,693},{165,363,433},{269,489,218},{273,720,884},{383,381,644}}</code></pre>
+<p><strong><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>37</mn></mrow><annotation encoding="application/x-tex">s=37</annotation></semantics></math></strong></p>
+<pre class="text"><code>U={463,1167,530};J={365,881,1106};</code></pre>
+<p><strong><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>43</mn></mrow><annotation encoding="application/x-tex">s=43</annotation></semantics></math></strong></p>
+<pre class="text"><code>U={462,551,1781};
+c={28,31,15,36,23,38,42}
+W={{250,74,1120},{508,1712,1117},{519,1782,1177},{906,1161,1285},{943,1548,1718}}</code></pre>
+<p><strong><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>53</mn></mrow><annotation encoding="application/x-tex">s=53</annotation></semantics></math></strong></p>
+<pre class="text"><code>U={265,491,2681};
+c={18,33,41,6,31,3,8}
+W={{359,2684,2129},{440,1573,1446},{522,1387,1362},{800,363,543},{957,2603,1167}}</code></pre>
+<p>取
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mi>a</mi><mi>I</mi><mo>+</mo><mi>W</mi><mo>+</mo><mi>U</mi><mo>−</mo><mi>σ</mi><mi>U</mi><mo>+</mo><mi>J</mi><mo>−</mo><mi>σ</mi><mi>J</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">D=aI+W+U-\sigma U+J-\sigma J.</annotation></semantics></math>
+其中
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>37</mn></mrow><annotation encoding="application/x-tex">s=37</annotation></semantics></math>
+时
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">W=0</annotation></semantics></math>，其余情形
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>J</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">J=0</annotation></semantics></math>。点列
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math>
+表示五点之和。下标从0开始。对
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>31</mn><mo>,</mo><mn>53</mn></mrow><annotation encoding="application/x-tex">s=31,53</annotation></semantics></math>，取
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>=</mo><mn>29</mn><mo>,</mo><mn>34</mn></mrow><annotation encoding="application/x-tex">b=29,34</annotation></semantics></math>，分别令
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>−</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>c</mi><mn>0</mn></msub><mo>+</mo><msub><mi>c</mi><mn>1</mn></msub><mi>x</mi><mo>+</mo><msub><mi>c</mi><mn>2</mn></msub><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><msub><mi>c</mi><mn>3</mn></msub><mi>z</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mi>y</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>c</mi><mn>4</mn></msub><mo>+</mo><msub><mi>c</mi><mn>5</mn></msub><mi>x</mi><mo>+</mo><msub><mi>c</mi><mn>6</mn></msub><mi>z</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">H=(x-b)(c_0+c_1x+c_2x^2+c_3z)+y(c_4+c_5x+c_6z).</annotation></semantics></math>
+对
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>43</mn></mrow><annotation encoding="application/x-tex">s=43</annotation></semantics></math>，取
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo>=</mo><mi>x</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>−</mo><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>c</mi><mn>0</mn></msub><mo>+</mo><msub><mi>c</mi><mn>2</mn></msub><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><msub><mi>c</mi><mn>1</mn></msub><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mi>z</mi><mrow><mo stretchy="true" form="prefix">(</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>c</mi><mn>3</mn></msub><mo>+</mo><msub><mi>c</mi><mn>4</mn></msub><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mi>y</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>c</mi><mn>5</mn></msub><mo>+</mo><msub><mi>c</mi><mn>6</mn></msub><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">H=x(x-3)((x-2)(c_0+c_2x)+c_1y)+z((x-2)(c_3+c_4x)+y(c_5+c_6x)).</annotation></semantics></math>
+由
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>c</mi><mn>2</mn></msub><mo>≠</mo><mi>±</mi><msub><mi>c</mi><mn>6</mn></msub></mrow><annotation encoding="application/x-tex">c_2\ne\pm c_6</annotation></semantics></math>，两无穷远处的极阶分别同为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">d=6</annotation></semantics></math>
+或同为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">d=8</annotation></semantics></math>。函数在
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>
+上消失，程序验证五点及其共轭两两不同、均非分支点且为零点。已计零点数
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>deg</mo><mi>B</mi><mo>+</mo><mn>10</mn><mo>=</mo><mn>2</mn><mi>d</mi></mrow><annotation encoding="application/x-tex">\deg B+10=2d</annotation></semantics></math>，故
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>H</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>B</mi><mo>+</mo><mi>W</mi><mo>+</mo><mi>σ</mi><mi>W</mi><mo>−</mo><mi>d</mi><mi>I</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">(H)=B+W+\sigma W-dI.</annotation></semantics></math>
+于是
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mo>+</mo><mi>σ</mi><mi>W</mi><mo>∼</mo><mn>4</mn><mi>I</mi><mo>+</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">W+\sigma W\sim 4I+B</annotation></semantics></math>
+对
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>31</mn><mo>,</mo><mn>53</mn></mrow><annotation encoding="application/x-tex">s=31,53</annotation></semantics></math>
+成立，对
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>43</mn></mrow><annotation encoding="application/x-tex">s=43</annotation></semantics></math>
+则为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>I</mi><mo>+</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">2I+B</annotation></semantics></math>。逐行代入得
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>deg</mo><mi>D</mi><mo>=</mo><mi>h</mi><mo>+</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">\deg D=h+3</annotation></semantics></math>
+及
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>+</mo><mi>σ</mi><mi>D</mi><mo>∼</mo><mi>E</mi><mo>+</mo><mn>3</mn><mi>I</mi></mrow><annotation encoding="application/x-tex">D+\sigma D\sim E+3I</annotation></semantics></math>。</p>
+<h2 id="差类验证">差类验证</h2>
+<p>置
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mi>W</mi><mo>+</mo><mn>2</mn><mi>U</mi><mo>+</mo><mn>2</mn><mi>J</mi></mrow><annotation encoding="application/x-tex">A=W+2U+2J</annotation></semantics></math>，则
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>−</mo><mi>σ</mi><mi>D</mi><mo>=</mo><mi>A</mi><mo>−</mo><mi>σ</mi><mi>A</mi></mrow><annotation encoding="application/x-tex">D-\sigma D=A-\sigma A</annotation></semantics></math>。枚举定义在
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math>
+上的所有有效二次除子
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math>，即两个
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math>
+点的无序对（允许相同），或四次域中一个非
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math>
+点与其
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^2</annotation></semantics></math>
+共轭组成的点对。总数为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>#</mi><mi>X</mi><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>F</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mi>#</mi><mi>X</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>𝔽</mi><msup><mi>s</mi><mn>4</mn></msup></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">(\#X(F)^2+\#X(\mathbb F_{s^4}))/2</annotation></semantics></math>。</p>
+<p>先利用两个椭圆商
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>,</mo><mi>z</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">(x,y),(x,z)</annotation></semantics></math>。若
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>−</mo><mi>σ</mi><mi>A</mi><mo>∼</mo><mi>R</mi><mo>−</mo><mi>σ</mi><mi>R</mi></mrow><annotation encoding="application/x-tex">A-\sigma A\sim R-\sigma R</annotation></semantics></math>，推前后两边的点群和在两个商上均相同。只有通过此必要条件的候选需要做下述精确检验，程序以
+key 计算这两个群和。</p>
+<p>令
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mi>A</mi><mo>+</mo><mi>σ</mi><mi>R</mi></mrow><annotation encoding="application/x-tex">T=A+\sigma R</annotation></semantics></math>，须证
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>−</mo><mi>σ</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">T-\sigma T</annotation></semantics></math>
+非主。对
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">\sigma T</annotation></semantics></math>
+中每一有限点
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>，取因子
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>−</mo><mi>x</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>P</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">x-x(P)</annotation></semantics></math>，其零除子为整个纤维，含分歧重数，极除子为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>I</mi></mrow><annotation encoding="application/x-tex">2I</annotation></semantics></math>。对每个无穷远点取有效除子
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>I</mi><annotation encoding="application/x-tex">I</annotation></semantics></math>。将这些纤维和
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>I</mi><annotation encoding="application/x-tex">I</annotation></semantics></math>
+相加得到
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>∼</mo><mi>m</mi><mi>I</mi></mrow><annotation encoding="application/x-tex">C\sim mI</annotation></semantics></math>，其中每个有限点对
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>
+贡献2，每个无穷远点贡献1。则
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Z</mi><mo>=</mo><mi>T</mi><mo>−</mo><mi>σ</mi><mi>T</mi><mo>+</mo><mi>C</mi></mrow><annotation encoding="application/x-tex">Z=T-\sigma T+C</annotation></semantics></math>
+有效，次数
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>m</mi></mrow><annotation encoding="application/x-tex">2m</annotation></semantics></math>。差为主当且仅当
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ℒ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>m</mi><mi>I</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\mathcal L(mI)</annotation></semantics></math>
+中存在非零函数在
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Z</mi><annotation encoding="application/x-tex">Z</annotation></semantics></math>
+上按重数消失。</p>
+<p>取基
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mi>j</mi></msup><msup><mi>y</mi><mi>b</mi></msup><msup><mi>z</mi><mi>c</mi></msup></mrow><annotation encoding="application/x-tex">x^j y^b z^c</annotation></semantics></math>，其中
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>j</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">j\ge0</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>,</mo><mi>c</mi><mo>∈</mo><mo stretchy="false" form="prefix">{</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">b,c\in\{0,1\}</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>j</mi><mo>+</mo><mn>3</mn><mi>b</mi><mo>+</mo><mn>3</mn><mi>c</mi><mo>≤</mo><mi>m</mi></mrow><annotation encoding="application/x-tex">2j+3b+3c\le m</annotation></semantics></math>。函数域的四个基元给出线性无关性，计数与
+Riemann–Roch 维数相同。对重数
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>
+的点取局部展开前
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>
+项。普通点以
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>−</mo><mi>x</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>P</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">x-x(P)</annotation></semantics></math>
+作参数，分支点用消失的
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>
+或
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>z</mi><annotation encoding="application/x-tex">z</annotation></semantics></math>
+作参数，无穷远处取
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><msup><mi>u</mi><mrow><mi>−</mi><mn>2</mn></mrow></msup></mrow><annotation encoding="application/x-tex">x=u^{-2}</annotation></semantics></math>
+且
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>u</mi><mn>3</mn></msup><mi>y</mi></mrow><annotation encoding="application/x-tex">u^3y</annotation></semantics></math>
+常数项为1，先乘
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>u</mi><mi>m</mi></msup><annotation encoding="application/x-tex">u^m</annotation></semantics></math>。程序
+rows 实现这些展开，excluded
+用有限域消元验证列满秩。通过两个椭圆商的所有候选均列满秩。</p>
+<table>
+<thead>
+<tr class="header">
+<th
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math></th>
+<th style="text-align: right;">基域点</th>
+<th style="text-align: right;">二次域点</th>
+<th style="text-align: right;">四次域点</th>
+<th style="text-align: right;">有效二次除子</th>
+<th style="text-align: right;">需消元</th>
+<th style="text-align: right;">未排除</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">31</td>
+<td style="text-align: right;">72</td>
+<td style="text-align: right;">810</td>
+<td style="text-align: right;">925434</td>
+<td style="text-align: right;">790767</td>
+<td style="text-align: right;">1651</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">37</td>
+<td style="text-align: right;">82</td>
+<td style="text-align: right;">1178</td>
+<td style="text-align: right;">1873962</td>
+<td style="text-align: right;">1630823</td>
+<td style="text-align: right;">2467</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">43</td>
+<td style="text-align: right;">92</td>
+<td style="text-align: right;">1618</td>
+<td style="text-align: right;">3420138</td>
+<td style="text-align: right;">3019031</td>
+<td style="text-align: right;">2966</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">53</td>
+<td style="text-align: right;">108</td>
+<td style="text-align: right;">2502</td>
+<td style="text-align: right;">7887210</td>
+<td style="text-align: right;">7073607</td>
+<td style="text-align: right;">4184</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<h2 id="评价码与量子态">评价码与量子态</h2>
+<p>Riemann–Roch 给出
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>ℓ</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>D</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>h</mi></mrow><annotation encoding="application/x-tex">\ell(D)=h</annotation></semantics></math>。若非零截面在
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">h+1</annotation></semantics></math>
+个评价位置消失，取这些点之和为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>0</mn></msub><annotation encoding="application/x-tex">T_0</annotation></semantics></math>，则
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>f</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mi>D</mi><mo>−</mo><msub><mi>T</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">R=(f)+D-T_0</annotation></semantics></math>
+是定义在
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math>
+上的有效二次除子且
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>−</mo><mi>σ</mi><mi>R</mi><mo>∼</mo><mi>D</mi><mo>−</mo><mi>σ</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">R-\sigma R\sim D-\sigma D</annotation></semantics></math>，与验证矛盾。这里评价为取局部参数
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>u</mi><mi>P</mi></msub><annotation encoding="application/x-tex">u_P</annotation></semantics></math>
+后的
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><msubsup><mi>u</mi><mi>P</mi><msub><mi>D</mi><mi>P</mi></msub></msubsup><mi>f</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>P</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">(u_P^{D_P}f)(P)</annotation></semantics></math>，参数定义在基域。故评价单射且距离至少为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>。</p>
+<p>取基域微分
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>η</mi><annotation encoding="application/x-tex">\eta</annotation></semantics></math>
+满足
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>η</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>D</mi><mo>+</mo><mi>σ</mi><mi>D</mi><mo>−</mo><mi>E</mi></mrow><annotation encoding="application/x-tex">(\eta)=D+\sigma D-E</annotation></semantics></math>。该微分存在，因为所需的除子下界定义在基域上，扩域后对应的微分空间为一维，故可下降到基域。以
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>λ</mi><mi>P</mi></msub><annotation encoding="application/x-tex">\lambda_P</annotation></semantics></math>
+表示局部
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>u</mi><mi>P</mi><mrow><mn>2</mn><msub><mi>D</mi><mi>P</mi></msub><mo>−</mo><mn>1</mn></mrow></msubsup><mi>d</mi><msub><mi>u</mi><mi>P</mi></msub></mrow><annotation encoding="application/x-tex">u_P^{2D_P-1}du_P</annotation></semantics></math>
+的系数。选列乘子
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>v</mi><mi>P</mi></msub><annotation encoding="application/x-tex">v_P</annotation></semantics></math>
+使
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>v</mi><mi>P</mi><mrow><mi>s</mi><mo>+</mo><mn>1</mn></mrow></msubsup><mo>=</mo><msub><mi>λ</mi><mi>P</mi></msub></mrow><annotation encoding="application/x-tex">v_P^{s+1}=\lambda_P</annotation></semantics></math>。对
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>,</mo><mi>g</mi><mo>∈</mo><mi>ℒ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>D</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">f,g\in\mathcal L(D)</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mi>σ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>g</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>η</mi></mrow><annotation encoding="application/x-tex">f\sigma(g)\eta</annotation></semantics></math>
+仅可能在评价点有单极点，留数定理恰给出加权评价码的 Hermitian
+自正交性。码维数为长度的一半，故自对偶。</p>
+<p>通过有限域稳定子对应，该码的迹辛形式为零，大小为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>s</mi><mrow><mn>2</mn><mi>h</mi></mrow></msup><annotation encoding="application/x-tex">s^{2h}</annotation></semantics></math>，给出
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>h</mi></mrow><annotation encoding="application/x-tex">2h</annotation></semantics></math>
+体纯稳定子态。任一支撑大小不超过
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">h-1</annotation></semantics></math>
+的非恒等稳定子均被距离条件排除，因此偏迹后的这些边缘均最大混合。迹去一方得到秩恰为
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
+的
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mi>h</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(h-1)</annotation></semantics></math>
+均匀混态。</p>
+<p>最后用 Pandya 的混态耦合定理（arXiv:2612.00509v2，定理1），与
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>AME</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>h</mi><mo>,</mo><mi>q</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\operatorname{AME}(2h,q)</annotation></semantics></math>
+耦合。奇素数幂母态由 Hontarenko 和
+Życzkowski（arXiv:2609.11796v2）给出。由此得到表中各族。证毕。</p>
+<h2 id="复算">复算</h2>
+<p>使用支持 C++20 的 g++，保留断言。允许在运行时加单个参数 31、37、43 或
+53，仅核验对应一行。</p>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="ex">g++</span> <span class="at">-O3</span> <span class="at">-std</span><span class="op">=</span>c++20 AME71_81_91_107.cpp <span class="at">-o</span> verify</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="ex">./verify</span></span></code></pre></div>
+<p>以上为具体充分性结果。曲线、评价判据、稳定子对应和混态耦合方法不主张首创。文献未检出完全相同的参数不等于证明优先权。</p>
+</article></section></main></body></html>

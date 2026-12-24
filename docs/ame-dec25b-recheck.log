@@ -1,0 +1,92 @@
+AME rank-s second increment — independent replay, assertions enabled
+C++20 (graph baseline C++17), optimized integer arithmetic; default rigorous quotient filters, not FULL mode where optional.
+
+=== AME23_91 (exit 0) ===
+Hermitian Gram matrix zero
+13 columns: 2496144 checked, 0 deficient
+12 columns: 2704156 checked, 43282 deficient
+PASS: Hermitian self-dual [24,12,12] over F_49
+
+elapsed_seconds=4
+
+=== AME27_153 (exit 0) ===
+Hermitian Gram zero
+14 columns: 40116600 subsets, 400046 deficient
+15 columns: 37442160 subsets, 0 deficient
+PASS [28,14,14] over GF(81)
+
+elapsed_seconds=9
+
+=== AME31_187 (exit 0) ===
+15040 104 34
+All divisors 12928, elliptic matches 237, unresolved 0
+PASS
+
+elapsed_seconds=0
+
+=== AME41_368 (exit 0) ===
+points 45 189 66429; divisors 51075; PASS
+
+elapsed_seconds=2
+
+=== AME43_368 (exit 0) ===
+points 45 189 66429; divisors 51075; PASS
+
+elapsed_seconds=3
+
+=== AME47_55 (exit 0) ===
+130832 308 130
+q=19 base=48 divisors=112848 elliptic matches=756 unresolved=0
+281200 452 198
+q=23 base=56 divisors=242752 elliptic matches=883 unresolved=0
+PASS
+
+elapsed_seconds=0
+
+=== AME49_verify (exit 0) ===
+gen 2404
+102 2118 5763846
+7 1470
+7 2058
+1872
+3900
+112 1479 0
+0 0 104 0 492 0 3304 
+PASS
+
+elapsed_seconds=16
+
+=== AME59_61_63 (exit 0) ===
+532288 616 274
+q=27 base=64 divisors=455872 elliptic matches=1496 unresolved=0
+q=27 base=64 divisors=455872 elliptic matches=1232 unresolved=0
+PASS
+
+elapsed_seconds=1
+
+=== AME71_81_91_107 (exit 0) ===
+31 72 810 925434 790767 1651 PASS
+37 82 1178 1873962 1630823 2467 PASS
+43 92 1618 3420138 3019031 2966 PASS
+53 108 2502 7887210 7073607 4184 PASS
+
+elapsed_seconds=46
+
+=== AME79_85_95 (exit 0) ===
+1872480 1208 562
+q=37 base=80 divisors=1665872 elliptic matches=2231 unresolved=0
+2830000 1520 714
+q=41 base=86 divisors=2570200 elliptic matches=2665 unresolved=0
+4883568 2004 954
+q=47 base=96 divisors=4449792 elliptic matches=3666 unresolved=0
+PASS
+
+elapsed_seconds=31
+
+=== graph-baseline (exit 0) ===
+N=21 s=7 k=10 cuts=352716 deficient=0
+N=22 s=8 k=10 cuts=646646 deficient=0
+N=22 s=9 k=10 cuts=646646 deficient=0
+N=24 s=9 k=11 cuts=2496144 deficient=0
+PASS
+

@@ -35,3 +35,10 @@ The DOI above identifies the exact earlier archived version, not the 23 or 25 De
 ## Maintenance
 
 When adding a verified result, append its date, scope, proof path and full published commit hash to this register. Keep previous entries unchanged. Record verification limits and literature overlap; a timestamp and finite certificate do not establish global novelty or peer review.
+
+## 25 December 2026 — second rank-s increment
+
+19 new or improved bounds, four earlier graph rows restored; 63-row merged table. [Fixed statements and audit](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/blob/0f854b3a856c87f97987348a7ec4009819e655a0/docs/ame-dec25b-results.md) · [Merged rank-s CSV](docs/ame-dec25b-merged63.csv). The 198 finite pure-state entries are unchanged.
+
+- [Published proof and data commit](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/commit/0f854b3a856c87f97987348a7ec4009819e655a0)
+- Full Git commit: `0f854b3a856c87f97987348a7ec4009819e655a0`

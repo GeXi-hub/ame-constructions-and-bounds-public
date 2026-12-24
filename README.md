@@ -11,7 +11,16 @@
 
 > **Version guide:** V1.0.7 is the frozen 22 December research archive. The live register below adds the dated 23 and 25 December increments; cite its fixed research reference separately. The proof views are presentation-only.
 
-## Live update — 25 December 2026
+## Live update — 25 December 2026 (second increment)
+
+**19 new or improved rank-s bounds plus four recovered historical graph bounds.** The merged 63-row rank-s table is now indexed in full. 17 new rank pairs and two improved bounds; the four earlier graph witnesses are not newly discovered results. Eleven fixed programs ran successfully. The point atlas remains 198 distinct pairs; the broader live register contains 108 rank-bound and 98 family records.
+
+- [Dated rank-s index](https://gexi-hub.github.io/ame-constructions-and-bounds-public/ame-dec25b-index.html) · [Fixed statements and audit](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/blob/0f854b3a856c87f97987348a7ec4009819e655a0/docs/ame-dec25b-results.md) · [Standalone typeset proofs](https://gexi-hub.github.io/ame-constructions-and-bounds-public/ame-dec25b-proof-notes.html) · [63-row CSV](docs/ame-dec25b-merged63.csv) · [23 incremental rows](docs/ame-dec25b-ranks.csv)
+- [Exact replay log](docs/ame-dec25b-recheck.log) · [Reproduction bundle](docs/ame-dec25b-evidence.zip)
+
+Scope and priority remain distinct from existence. Existing frozen archive and DOI unchanged.
+
+## Prior live update — 25 December 2026
 
 **Low-rank curves and coupled AME constructions.** 43 proposed concrete pairs contain eight already live; **35 additional pairs** are now incorporated. Of 41 rank/family entries, six were already live and **35 additional entries** are included. Four general sufficient rank bounds are separately linked, with priority pending. The live point register now contains **198 distinct records** (154 frozen + 9 Dec 23 + 35 Dec 25), not 198 independent theorems.
 

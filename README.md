@@ -15,6 +15,17 @@
 
 **[Fixed verification programs, SHA-256 manifest and successful replay](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/blob/9792f65730ec763740dd7d4c3f456dbdca104b17/docs/ame-v21-verification.md).** Both the original certificate suite and all ten programs for the 19 additional rank bounds were rerun successfully. This record supports reproduction of the English manuscript's five theorems and 63 rank-bound pairs, including its finite checks for fifteen- and seventeen-party states. It excludes the later 87-party supplement and does not redistribute the pinned external input. This is a verification-only archive increment; it does not change the result register or the V1.0.7 DOI.
 
+## Live update — 25 December 2026 (fourth increment)
+
+**Cubic norm evaluation code, with exact parameters [2s,s,s] over the field of order s² for s=2^m, m≥2.** Its associated rank-s bound on 2s−1 parties and composite-dimension AME family are already consequences of the archived characteristic-two theorem and published padding/coupling. The distinct contribution recorded here is an alternative algebraic construction, not a newly solved family of AME existence problems. Finite-field sanity checks passed for s=4,8,16,32,64,128,256 (43,942 Hermitian Gram checks). The analytic proof establishes the distance for every s in the theorem.
+
+Twenty previously unindexed examples (N=31,63,127,255,511) are now separately tagged as earlier-theorem deductions. The four N=15 examples have stronger published coverage and are not added to the count. The live atlas contains **247 parameter pairs, 114 rank-bound records and 100 family records**; the original-candidate count is unchanged.
+
+- [Fixed statements, proof and overlap audit](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/blob/d7d008e0c29b5a31affa8b084e5d7bfe323dce3d/docs/ame-dec25d-results.md) · [Typeset proof](https://gexi-hub.github.io/ame-constructions-and-bounds-public/ame-dec25d-proof.html) · [Verifier](docs/verify_cubic_norm.cpp) · [Log](docs/ame-dec25d-recheck.log)
+- [24 reviewed parameter examples (20 indexed)](docs/ame-dec25d-parameters.csv) · [Five illustrative rank records](docs/ame-dec25d-ranks.csv) · [Family record](docs/ame-dec25d-families.csv)
+
+Neither the frozen archive nor the V21 manuscript verification snapshot has been modified. No new DOI is issued. Earlier sections below describe previous snapshots.
+
 ## Live update — 25 December 2026 (third increment)
 
 **87-party rank bound and recovered family instances.** The new bound `r_87(41) ≤ 41` implies AME(87,41q) whenever q ≥ 41 and AME(88,q) exists. The fixed certificate replay passed 2,505,919 divisor checks. Eight examples of the new family and 21 instances of previously recorded families are indexed individually for the first time. They are not 29 independent new theorems; their point-level priority is pending. The live register now has **227 distinct parameter pairs, 109 rank-bound records and 99 family records**.

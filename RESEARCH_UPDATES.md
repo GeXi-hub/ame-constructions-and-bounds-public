@@ -56,3 +56,7 @@ Suggested citation: gexi (2026). *AME Constructions and Bounds: 87-party rank bo
 ## 25 December 2026 — manuscript verification only
 
 [Fixed reproduction record, hashes, and complete successful finite replay](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/blob/9792f65730ec763740dd7d4c3f456dbdca104b17/docs/ame-v21-verification.md) at commit `9792f65730ec763740dd7d4c3f456dbdca104b17`. Both manuscript verification entry points are available; the original one is adapted only to use the pinned external source instead of bundling it, omit noncomputational draft notes, and explicitly replay the three fixed finite 15/17-party checks. No new mathematical statement or DOI is issued.
+
+## 25 December 2026 — fourth increment, alternative cubic norm construction
+
+[Fixed proof, overlap analysis and linked certificate files](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/blob/d7d008e0c29b5a31affa8b084e5d7bfe323dce3d/docs/ame-dec25d-results.md), commit `d7d008e0c29b5a31affa8b084e5d7bfe323dce3d`. One alternative near-MDS construction, five illustrative rank entries and twenty newly indexed AME specializations of earlier research. None is counted as an additional independent existence theorem. The four fifteen-party examples are documented as covered and excluded from the new point index. Original-candidate total and archived DOI unchanged.

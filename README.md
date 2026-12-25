@@ -11,6 +11,14 @@
 
 > **Version guide:** V1.0.7 is the frozen 22 December research archive. The live register below adds the dated 23 and 25 December increments; cite its fixed research reference separately. The proof views are presentation-only.
 
+## Progress on open parameters — 25 December 2026
+
+**AME(11,3) remains open.** In any local product basis, a hypothetical state has support 972 or at least 981 (at least 999 if not 972 and no amplitude is saturated). At most 81 amplitudes attain squared modulus 1/729. An exact restricted Golay-support maximum of 444 out of 462 five-site reductions and a four-coset obstruction are documented separately. AME(11,6) also remains open; a specific Dodecacode–Golay coupling is excluded.
+
+[Fixed proof of support bounds and rigidity](https://github.com/GeXi-hub/quantum-combinatorial-results/blob/f99a5f8a5a3ffa779435837426abab2cf48c1569/dec25-ame11-support-proof.md) · [Fixed Golay and coupling proofs](https://github.com/GeXi-hub/quantum-combinatorial-results/blob/f99a5f8a5a3ffa779435837426abab2cf48c1569/dec25-golay-obstructions.md) · [Verifier replay](https://github.com/GeXi-hub/quantum-combinatorial-results/blob/f99a5f8a5a3ffa779435837426abab2cf48c1569/dec25-ame11-recheck.log).
+
+These structural statements belong to the separate comprehensive research collection. They do not alter the 247 concrete-parameter records, 114 rank bounds, 100 families, or existing DOI.
+
 ## External literature status — 25 December 2026
 
 **AME(15,3) does not exist (unrestricted pure states).** [Pandya, arXiv:2612.37243v1 (22 December 2026), Theorem 1](https://arxiv.org/html/2612.37243v1) and the [concurrent MathWorkbench / felayerlatos certificate, E14](https://github.com/jpbruneton/open_quantum_problems/issues/160) establish this external nonexistence result. It supersedes the formerly open pure-state case, but merely imposes rank at least two on seven-uniform mixed fifteen-qutrit states. It does not rule out composite-dimension constructions using mixed seeds. AME(11,3) remains open in the cited classification.

@@ -52,3 +52,7 @@ When adding a verified result, append its date, scope, proof path and full publi
 - Full Git commit: `273e36c477ed8a89a51f0fe2151b8972455c7e52`
 
 Suggested citation: gexi (2026). *AME Constructions and Bounds: 87-party rank bound and recovered family instances.* GitHub, commit `273e36c477ed8a89a51f0fe2151b8972455c7e52`. https://github.com/GeXi-hub/ame-constructions-and-bounds-public/blob/273e36c477ed8a89a51f0fe2151b8972455c7e52/docs/ame-dec25c-results.md
+
+## 25 December 2026 — manuscript verification only
+
+[Fixed reproduction record, hashes, and complete successful finite replay](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/blob/9792f65730ec763740dd7d4c3f456dbdca104b17/docs/ame-v21-verification.md) at commit `9792f65730ec763740dd7d4c3f456dbdca104b17`. Both manuscript verification entry points are available; the original one is adapted only to use the pinned external source instead of bundling it, omit noncomputational draft notes, and explicitly replay the three fixed finite 15/17-party checks. No new mathematical statement or DOI is issued.

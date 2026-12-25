@@ -11,6 +11,10 @@
 
 > **Version guide:** V1.0.7 is the frozen 22 December research archive. The live register below adds the dated 23 and 25 December increments; cite its fixed research reference separately. The proof views are presentation-only.
 
+## Manuscript verification record — 25 December 2026
+
+**[Fixed verification programs, SHA-256 manifest and successful replay](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/blob/9792f65730ec763740dd7d4c3f456dbdca104b17/docs/ame-v21-verification.md).** Both the original certificate suite and all ten programs for the 19 additional rank bounds were rerun successfully. This record supports reproduction of the English manuscript's five theorems and 63 rank-bound pairs, including its finite checks for fifteen- and seventeen-party states. It excludes the later 87-party supplement and does not redistribute the pinned external input. This is a verification-only archive increment; it does not change the result register or the V1.0.7 DOI.
+
 ## Live update — 25 December 2026 (third increment)
 
 **87-party rank bound and recovered family instances.** The new bound `r_87(41) ≤ 41` implies AME(87,41q) whenever q ≥ 41 and AME(88,q) exists. The fixed certificate replay passed 2,505,919 divisor checks. Eight examples of the new family and 21 instances of previously recorded families are indexed individually for the first time. They are not 29 independent new theorems; their point-level priority is pending. The live register now has **227 distinct parameter pairs, 109 rank-bound records and 99 family records**.

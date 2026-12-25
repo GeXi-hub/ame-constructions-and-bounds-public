@@ -1,0 +1,2 @@
+family_id,N,s,R,statement,disposition,proof_file,priority_status
+D25C-F01,87,41,41,"AME(87,41q) if q >= 41 and AME(88,q) exists; odd prime-power q >= 44 or even prime-power q >= 45 suffice.",new_live_bound,docs/ame-dec25c-proof.html#rank87,"Scoped candidate; finite bound, priority pending"

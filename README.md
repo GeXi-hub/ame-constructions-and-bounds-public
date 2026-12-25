@@ -11,6 +11,15 @@
 
 > **Version guide:** V1.0.7 is the frozen 22 December research archive. The live register below adds the dated 23 and 25 December increments; cite its fixed research reference separately. The proof views are presentation-only.
 
+## Live update — 25 December 2026 (third increment)
+
+**87-party rank bound and recovered family instances.** The new bound `r_87(41) ≤ 41` implies AME(87,41q) whenever q ≥ 41 and AME(88,q) exists. The fixed certificate replay passed 2,505,919 divisor checks. Eight examples of the new family and 21 instances of previously recorded families are indexed individually for the first time. They are not 29 independent new theorems; their point-level priority is pending. The live register now has **227 distinct parameter pairs, 109 rank-bound records and 99 family records**.
+
+- [Fixed statements and proof](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/blob/273e36c477ed8a89a51f0fe2151b8972455c7e52/docs/ame-dec25c-results.md) · [Typeset proof](https://gexi-hub.github.io/ame-constructions-and-bounds-public/ame-dec25c-proof.html) · [29 parameter rows](docs/ame-dec25c-parameters.csv) · [Extended 64-row rank-s table](docs/ame-dec25c-merged64.csv)
+- [Rank record](docs/ame-dec25c-ranks.csv) · [Family record](docs/ame-dec25c-families.csv) · [Certificate source](docs/ame87_1927.cpp) · [Replay log](docs/ame-dec25c-recheck.log)
+
+The frozen V1.0.7 archive and DOI remain unchanged. The earlier sections below describe their respective historical snapshots.
+
 ## Live update — 25 December 2026 (second increment)
 
 **19 new or improved rank-s bounds plus four recovered historical graph bounds.** The merged 63-row rank-s table is now indexed in full. 17 new rank pairs and two improved bounds; the four earlier graph witnesses are not newly discovered results. Eleven fixed programs ran successfully. The point atlas remains 198 distinct pairs; the broader live register contains 108 rank-bound and 98 family records.

@@ -42,3 +42,13 @@ When adding a verified result, append its date, scope, proof path and full publi
 
 - [Published proof and data commit](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/commit/0f854b3a856c87f97987348a7ec4009819e655a0)
 - Full Git commit: `0f854b3a856c87f97987348a7ec4009819e655a0`
+
+## 25 December 2026 — third increment
+
+87-party rank bound and eight consequences; 21 earlier family instances individually indexed. All 29 point entries remain priority-review pending. Exact certificate replay passed; frozen releases remain unchanged.
+
+- [Fixed proof and statements](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/blob/273e36c477ed8a89a51f0fe2151b8972455c7e52/docs/ame-dec25c-results.md)
+- [Published research commit](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/commit/273e36c477ed8a89a51f0fe2151b8972455c7e52)
+- Full Git commit: `273e36c477ed8a89a51f0fe2151b8972455c7e52`
+
+Suggested citation: gexi (2026). *AME Constructions and Bounds: 87-party rank bound and recovered family instances.* GitHub, commit `273e36c477ed8a89a51f0fe2151b8972455c7e52`. https://github.com/GeXi-hub/ame-constructions-and-bounds-public/blob/273e36c477ed8a89a51f0fe2151b8972455c7e52/docs/ame-dec25c-results.md

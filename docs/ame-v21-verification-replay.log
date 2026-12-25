@@ -1,0 +1,235 @@
+AME manuscript verification replay — 25 December 2026
+Fixed source commit: d641008ededff98ba74a33cf7aed01a5aa3ddb72
+Original public wrapper and new19 scripts both exited 0.
+External Six216.txt SHA-256: cd312beacc3defd7b1a0c436ce0e6e06c313c5afefaf64a8ae5a62c2eb10
+Original public wrapper SHA-256: d90131b89df2edcdc39aa1cfb82bdbabed367a31877ad4c635ded82ecc3876fb
+New19 SHA-256: dd505bf8c03e65c4acc7cdb6afcbdca6e88cea82de6828d0f67dda8cc058f4cb
+
+=== Original checks ===
+Exported 118 verified program/data files (3 upstream-derived files)
+46 explicit pairs: PASS
+15-party interval 139/139, 17-party symbolic threshold 8/8: PASS
+Public Pandya v2 comparison 25/25 not reached by reproduced baseline (not global priority).
+15,140 included in appendix as alternative, public rank: 1
+GF(11), GF(121), GF(13), GF(169) divisor identities: PASS
+q = 3 nullity of D : number of cuts {0: 5900, 2: 535}
+q = 4 nullity of D : number of cuts {0: 6161, 2: 274}
+q = 5 nullity of D : number of cuts {0: 6281, 2: 154}
+q = 7 nullity of D : number of cuts {0: 6372, 2: 63}
+Logical tensor (3, 4, 5) verified, nonzero entries 10
+d = 60 active layers {(): 5472, (3,): 535, (4,): 274, (5,): 154}
+Logical tensor (3, 4, 7) verified, nonzero entries 12
+d = 84 active layers {(): 5563, (3,): 535, (4,): 274, (7,): 63}
+PASS
+q 3 (rank R, rank D) {(7, 8): 5900, (7, 6): 535}
+q 4 (rank R, rank D) {(7, 8): 6161, (7, 6): 274}
+q 5 (rank R, rank D) {(7, 8): 6281, (7, 6): 154}
+q 7 (rank R, rank D) {(7, 8): 6417, (7, 6): 18}
+q 8 (rank R, rank D) {(7, 8): 6378, (7, 6): 57}
+d 84 all erase 5608 one exceptional layer 827
+d 140 all erase 5989 one exceptional layer 446
+d 105 all erase 5728 one exceptional layer 707
+d 120 all erase 5689 one exceptional layer 746
+d 168 all erase 5825 one exceptional layer 610
+PASS
+parent 9 12870/12870
+parent 11 12870/12870
+parent 13 12870/12870
+pure 7 6435/6435
+pure 8 6435/6435
+six and ten verified Counter({(0, 0): 4690, (2, 0): 1590, (0, 2): 150, (4, 0): 5})
+71 through 209: 139 PASS
+Ternary logical Gram [[0, 0, 1, 1], [0, 0, 1, 0], [2, 2, 0, 0], [2, 0, 0, 0]]
+24 levels: (ternary defect, octonary defect over GF(64)) [((0, 0), 21646), ((0, 1), 36), ((2, 0), 2628)]
+12 levels: (ternary defect, quaternary defect over GF(2)) [((0, 0), 22460), ((0, 2), 1675), ((2, 0), 175)]
+Auxiliary ranks verified: 6 72
+AME(18,5) parent: 48620 full ranks
+AME(18,7) parent: 48620 full ranks
+PASS
+All 24310 cuts. Defects in the two constructions: 2628 and 36, 175 and 1675. Both intersections empty. PASS
+17 sites: 24310 cuts; Appendix A rank-27 and AME(17,8) PASS
+Pandya Six216: base ranks 11,14; ternary failures 175; binary failures 884 806 1200 984 1084 856 1088 1058; common 0; ranks 64,27,216 PASS
+Trace Hermitian Gram zero; weight distribution [(0, 1), (10, 398), (12, 1540), (14, 3324), (16, 2491), (18, 438)] PASS
+GF(3) cuts with rank 9: 92378
+q = 11, simultaneous checks of the two graph conditions: 352716
+unaugmented GF(7) cut rank 9: 5940
+unaugmented GF(7) cut rank 10: 346776
+q = 13, simultaneous checks of the two graph conditions: 352716
+unaugmented GF(7) cut rank 9: 5940
+unaugmented GF(7) cut rank 10: 346776
+Hermitian self-orthogonality PASS
+Explicit word of weight 11
+GF(49) restrictions of rank 10: 352716
+GF(49) to graph with label: exact agreement
+PASS
+11 columns, rank 9: 352716
+10 columns, rank 8: 900
+10 columns, rank 9: 351816
+PASS
+G22_8 q=8 n=22 t=10 permutations=44 representatives=14938 covered=646646 PASS
+G22_9 q=9 n=22 t=10 permutations=22 representatives=29624 covered=646646 PASS
+G24_9 q=9 n=24 t=11 permutations=24 representatives=104468 covered=2496144 PASS
+Klein quartic: 24 points, sextic, tangent and osculating conic verified. Fy = 54
+Hermitian weights: 1 22 25 1 14 25 23 25 24 14 1 14 24 22 25 23 14 15 23 23 1 15 15 14
+code64.txt reconstructed. Rank 12, Hermitian Gram zero.
+Local swaps (1-based): [18, 19, 21, 22, 23, 24]
+graph8.txt reconstructed. Symmetric, diagonal zero.
+graph8.txt: 2496144 cuts all have rank 11
+G24_13.txt: 2704156 cuts all have rank 12
+[24,12,12]_64: 2496144 full-rank sets of size 13. Singular 12-set (original indices): 1 2 3 4 5 6 7 8 11 12 13 14
+[23,11,12]_64: 1352078 full-rank sets of size 12. Singular 11-set (original indices): 1 2 3 4 5 6 7 8 11 13 14
+All exact checks passed.
+weights [[76, 2, 76, 2, 75, 77, 1, 44, 76, 77, 2, 44, 1, 43, 43, 75, 44, 1, 2, 76, 77, 44, 43, 75, 43, 1]]
+Gram verified
+imaginary unit 42
+g, b, gamma 15 15 2
+G26_9.txt k=12 full rank on 9657700 cuts
+G26_13.txt k=13 full rank on 10400600 cuts
+All matrices matched.
+graph24 rank 12 Hermitian Gram zero, graph checked
+graph26 rank 13 Hermitian Gram zero, graph checked
+graph28 rank 14 Hermitian Gram zero, graph checked
+graph30 rank 15 Hermitian Gram zero, graph checked
+graph32 rank 16 Hermitian Gram zero, graph checked
+mother26_13 rank 13 Hermitian Gram zero, graph checked
+Hontarenko-Zyczkowski g, gamma, b: 20 6 6
+q=2: subsets=1, balanced minors=2, PASS
+q=4: subsets=7, balanced minors=44, PASS
+q=8: subsets=127, balanced minors=18482, PASS
+q=16, k=15, modulus=0x11b, s=18, S=[1, 12, 13, 80, 81, 92, 93, 176, 177, 188, 189, 224, 225, 236, 237]: exact Hermitian Gram and rank PASS
+q=32, k=31, modulus=0x409, s=182, S=[1, 14, 15, 84, 85, 90, 91, 308, 309, 314, 315, 352, 353, 366, 367, 566, 567, 568, 569, 610, 611, 620, 621, 770, 771, 780, 781, 854, 855, 856, 857]: exact Hermitian Gram and rank PASS
+q=64, k=63, modulus=0x1009, s=8, S=[1, 32, 33, 72, 73, 104, 105, 130, 131, 162, 163, 202, 203, 234, 235, 1024, 1025, 1056, 1057, 1096, 1097, 1128, 1129, 1154, 1155, 1186, 1187, 1226, 1227, 1258, 1259, 2304, 2305, 2336, 2337, 2376, 2377, 2408, 2409, 2434, 2435, 2466, 2467, 2506, 2507, 2538, 2539, 3328, 3329, 3360, 3361, 3400, 3401, 3432, 3433, 3458, 3459, 3490, 3491, 3530, 3531, 3562, 3563]: exact Hermitian Gram and rank PASS
+Fixed verification completed
+11 points 30 126 15414
+PASS 262 excluded
+13 points 38 126 28854
+PASS 414 excluded
+19 points 46 334 131510
+PASS 744 excluded
+37 points 78 1254 1877862
+PASS 2378 excluded
+43 points 90 1662 3423030
+PASS 3180 excluded
+46 230 84934 508 excluded
+54 478 281174 977 excluded
+66 750 711894 1454 excluded
+70 846 926646 1820 excluded
+25 points 62 502 391782
+PASS 1055 excluded
+27 points 58 710 534214
+PASS 1212 excluded
+206 38 89
+6 24
+7 24
+[{None, (15, 252), (8, 132), (15, 243), (8, 140)}, {None, (15, 252), (8, 132), (15, 243), (8, 140)}, {None, (12, 197), (10, 170), (10, 160), (12, 201)}]
+36 ((15, 243), (15, 243), None)
+PASS
+41 42 52 968
+69 951 1053231 groups 120
+PASS 1510
+41 223 65471 groups 72
+PASS: excluded 700
+71 917 1052653 groups 483
+2,39,60 6,55,61 
+6,55,60 29,38,62 
+11,54,53 29,38,63 
+305,699,860 312,687,839 
+PASS
+17 sites: 24310 cuts; Appendix A rank-27 and AME(17,8) PASS
+Pandya Six216: base ranks 11,14; ternary failures 175; binary failures 884 806 1200 984 1084 856 1088 1058; common 0; ranks 64,27,216 PASS
+Ranks of the nine blocks: 2 each. Total rank: 18
+Counts for (01,10,11,12) by Pauli index
+2 [15, 35, 10, 0]
+5 [0, 0, 0, 0]
+7 [0, 5, 0, 0]
+16 [0, 10, 0, 0]
+18 [0, 5, 5, 5]
+21 [15, 35, 10, 0]
+23 [15, 35, 10, 0]
+40 [0, 0, 0, 0]
+42 [0, 10, 0, 0]
+45 [0, 0, 0, 0]
+47 [0, 5, 5, 5]
+56 [0, 5, 0, 0]
+58 [0, 10, 0, 0]
+61 [0, 5, 5, 5]
+63 [0, 5, 0, 0]
+6435 cuts, all mixed sums zero
+isotropy: 225 entries OK
+nine-position ranks: {15: 24310}
+Overlap counts by group set (1,2,12), row=A, column=B
+    0    8    7
+    3    0    6
+    9    6    0
+r=12 cuts=24310 active A,B,both=2226,809,39 common masks=0 rank=108
+AME(18,5) verified
+AME(18,7) verified
+Eligible q in [108,143] coprime to 6 and resulting d:
+109 -> 1308
+113 -> 1356
+115 -> 1380
+119 -> 1428
+121 -> 1452
+125 -> 1500
+127 -> 1524
+131 -> 1572
+133 -> 1596
+137 -> 1644
+139 -> 1668
+143 -> 1716
+All original fixed checks and explicit finite 15/17 checks passed.
+
+=== Ten checks for 19 new rank bounds ===
+--- AME23_91.cpp ---
+Hermitian Gram matrix zero
+13 columns: 2496144 checked, 0 deficient
+12 columns: 2704156 checked, 43282 deficient
+PASS: Hermitian self-dual [24,12,12] over F_49
+--- AME27_153.cpp ---
+Hermitian Gram zero
+14 columns: 40116600 subsets, 400046 deficient
+15 columns: 37442160 subsets, 0 deficient
+PASS [28,14,14] over GF(81)
+--- AME31_187.cpp ---
+15040 104 34
+All divisors 12928, elliptic matches 237, unresolved 0
+PASS
+--- AME41_368.cpp ---
+points 45 189 66429; divisors 51075; PASS
+--- AME43_368.cpp ---
+points 45 189 66429; divisors 51075; PASS
+--- AME47_55.cpp ---
+130832 308 130
+q=19 base=48 divisors=112848 elliptic matches=756 unresolved=0
+281200 452 198
+q=23 base=56 divisors=242752 elliptic matches=883 unresolved=0
+PASS
+--- AME49_verify.cpp ---
+gen 2404
+102 2118 5763846
+7 1470
+7 2058
+1872
+3900
+112 1479 0
+0 0 104 0 492 0 3304 
+PASS
+--- AME59_61_63.cpp ---
+532288 616 274
+q=27 base=64 divisors=455872 elliptic matches=1496 unresolved=0
+q=27 base=64 divisors=455872 elliptic matches=1232 unresolved=0
+PASS
+--- AME71_81_91_107.cpp ---
+31 72 810 925434 790767 1651 PASS
+37 82 1178 1873962 1630823 2467 PASS
+43 92 1618 3420138 3019031 2966 PASS
+53 108 2502 7887210 7073607 4184 PASS
+--- AME79_85_95.cpp ---
+1872480 1208 562
+q=37 base=80 divisors=1665872 elliptic matches=2231 unresolved=0
+2830000 1520 714
+q=41 base=86 divisors=2570200 elliptic matches=2665 unresolved=0
+4883568 2004 954
+q=47 base=96 divisors=4449792 elliptic matches=3666 unresolved=0
+PASS
+All 10 programs passed (19 rank bounds).

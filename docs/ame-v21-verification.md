@@ -75,3 +75,15 @@ Original code: MIT. Original research data: CC BY 4.0. Third-party inputs retain
 their source terms. ChatGPT assisted with organizing research records, drafting
 and checking mathematical arguments, developing and executing verification
 programs, literature searches, and archive preparation; it is not an author.
+
+## Replay record
+
+Both entry points above were rerun successfully on 25 December 2026, including
+the complete original checks, the three explicit finite 15/17-party checks,
+the exact upstream-input verification, and all ten C++ programs for the 19
+new rank bounds. Both returned exit status 0. See the
+[full replay log](ame-v21-verification-replay.log) and
+[SHA-256 manifest](ame-v21-verification-sha256.txt). The original source
+snapshot is fixed at
+[commit d641008ededf](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/commit/d641008ededff98ba74a33cf7aed01a5aa3ddb72);
+the current replay log is an additional record, not a changed mathematical claim.

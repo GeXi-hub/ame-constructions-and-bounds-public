@@ -11,6 +11,12 @@
 
 > **Version guide:** V1.0.7 is the frozen 22 December research archive. The live register below adds the dated 23 and 25 December increments; cite its fixed research reference separately. The proof views are presentation-only.
 
+## External literature status — 25 December 2026
+
+**AME(15,3) does not exist (unrestricted pure states).** [Pandya, arXiv:2612.37243v1 (22 December 2026), Theorem 1](https://arxiv.org/html/2612.37243v1) and the [concurrent MathWorkbench / felayerlatos certificate, E14](https://github.com/jpbruneton/open_quantum_problems/issues/160) establish this external nonexistence result. It supersedes the formerly open pure-state case, but merely imposes rank at least two on seven-uniform mixed fifteen-qutrit states. It does not rule out composite-dimension constructions using mixed seeds. AME(11,3) remains open in the cited classification.
+
+[External literature-context record](https://gexi-hub.github.io/ame-constructions-and-bounds-public/#literature-ame-15-3). This is not a new result of this repository, and does not change the research counts, frozen archive, or DOI.
+
 ## Manuscript verification record — 25 December 2026
 
 **[Fixed verification programs, SHA-256 manifest and successful replay](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/blob/9792f65730ec763740dd7d4c3f456dbdca104b17/docs/ame-v21-verification.md).** Both the original certificate suite and all ten programs for the 19 additional rank bounds were rerun successfully. This record supports reproduction of the English manuscript's five theorems and 63 rank-bound pairs, including its finite checks for fifteen- and seventeen-party states. It excludes the later 87-party supplement and does not redistribute the pinned external input. This is a verification-only archive increment; it does not change the result register or the V1.0.7 DOI.

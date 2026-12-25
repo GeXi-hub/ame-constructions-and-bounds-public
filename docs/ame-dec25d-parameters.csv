@@ -1,0 +1,25 @@
+N,d,s,R,q,parent,atlas_disposition,priority_status,proof_file,family_id
+15,72,8,8,9,"AME(16,9)",not added; publicly covered by tensor products,"published pure AME(15,8) stronger",docs/ame-dec25d-proof.html#coupling,D25D-F01
+15,88,8,8,11,"AME(16,11)",not added; publicly covered by tensor products,"published pure AME(15,8) stronger",docs/ame-dec25d-proof.html#coupling,D25D-F01
+15,104,8,8,13,"AME(16,13)",not added; publicly covered by tensor products,"published pure AME(15,8) stronger",docs/ame-dec25d-proof.html#coupling,D25D-F01
+15,136,8,8,17,"AME(16,17)",not added; publicly covered by tensor products,"published pure AME(15,8) stronger",docs/ame-dec25d-proof.html#coupling,D25D-F01
+31,272,16,16,17,"AME(32,17)",newly indexed prior-archive-derived example,not independent new theorem; external point coverage pending,docs/ame-dec25d-proof.html#coupling,D25D-F01
+31,304,16,16,19,"AME(32,19)",newly indexed prior-archive-derived example,not independent new theorem; external point coverage pending,docs/ame-dec25d-proof.html#coupling,D25D-F01
+31,368,16,16,23,"AME(32,23)",newly indexed prior-archive-derived example,not independent new theorem; external point coverage pending,docs/ame-dec25d-proof.html#coupling,D25D-F01
+31,400,16,16,25,"AME(32,25)",newly indexed prior-archive-derived example,not independent new theorem; external point coverage pending,docs/ame-dec25d-proof.html#coupling,D25D-F01
+63,1184,32,32,37,"AME(64,37)",newly indexed prior-archive-derived example,not independent new theorem; external point coverage pending,docs/ame-dec25d-proof.html#coupling,D25D-F01
+63,1312,32,32,41,"AME(64,41)",newly indexed prior-archive-derived example,not independent new theorem; external point coverage pending,docs/ame-dec25d-proof.html#coupling,D25D-F01
+63,1376,32,32,43,"AME(64,43)",newly indexed prior-archive-derived example,not independent new theorem; external point coverage pending,docs/ame-dec25d-proof.html#coupling,D25D-F01
+63,1504,32,32,47,"AME(64,47)",newly indexed prior-archive-derived example,not independent new theorem; external point coverage pending,docs/ame-dec25d-proof.html#coupling,D25D-F01
+127,4288,64,64,67,"AME(128,67)",newly indexed prior-archive-derived example,not independent new theorem; external point coverage pending,docs/ame-dec25d-proof.html#coupling,D25D-F01
+127,4544,64,64,71,"AME(128,71)",newly indexed prior-archive-derived example,not independent new theorem; external point coverage pending,docs/ame-dec25d-proof.html#coupling,D25D-F01
+127,4672,64,64,73,"AME(128,73)",newly indexed prior-archive-derived example,not independent new theorem; external point coverage pending,docs/ame-dec25d-proof.html#coupling,D25D-F01
+127,5056,64,64,79,"AME(128,79)",newly indexed prior-archive-derived example,not independent new theorem; external point coverage pending,docs/ame-dec25d-proof.html#coupling,D25D-F01
+255,16768,128,128,131,"AME(256,131)",newly indexed prior-archive-derived example,not independent new theorem; external point coverage pending,docs/ame-dec25d-proof.html#coupling,D25D-F01
+255,17536,128,128,137,"AME(256,137)",newly indexed prior-archive-derived example,not independent new theorem; external point coverage pending,docs/ame-dec25d-proof.html#coupling,D25D-F01
+255,17792,128,128,139,"AME(256,139)",newly indexed prior-archive-derived example,not independent new theorem; external point coverage pending,docs/ame-dec25d-proof.html#coupling,D25D-F01
+255,19072,128,128,149,"AME(256,149)",newly indexed prior-archive-derived example,not independent new theorem; external point coverage pending,docs/ame-dec25d-proof.html#coupling,D25D-F01
+511,65792,256,256,257,"AME(512,257)",newly indexed prior-archive-derived example,not independent new theorem; external point coverage pending,docs/ame-dec25d-proof.html#coupling,D25D-F01
+511,67328,256,256,263,"AME(512,263)",newly indexed prior-archive-derived example,not independent new theorem; external point coverage pending,docs/ame-dec25d-proof.html#coupling,D25D-F01
+511,68864,256,256,269,"AME(512,269)",newly indexed prior-archive-derived example,not independent new theorem; external point coverage pending,docs/ame-dec25d-proof.html#coupling,D25D-F01
+511,69376,256,256,271,"AME(512,271)",newly indexed prior-archive-derived example,not independent new theorem; external point coverage pending,docs/ame-dec25d-proof.html#coupling,D25D-F01

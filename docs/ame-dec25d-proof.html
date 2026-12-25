@@ -1,0 +1,352 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cubic norm evaluation codes | AME Atlas</title><meta name="description" content="An exact Hermitian self-dual near-MDS construction and its previously derived AME existence family."><style>body{margin:0;background:#f4f7f5;color:#172e29;font:16px/1.68 system-ui,sans-serif}main{max-width:850px;background:white;margin:28px auto;padding:32px;border:1px solid #dce6df;border-radius:16px}h1{line-height:1.2;font-size:2rem}a{color:#226c65}h2{border-top:1px solid #e4eae7;padding-top:20px}math[display="block"]{overflow:auto;padding:10px 0}table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid #dce6df;padding:8px;text-align:left}pre{background:#eef5ef;overflow:auto;padding:12px}.nav{font-weight:650}@media(max-width:600px){main{margin:8px;padding:15px}}</style></head><body><main><p class="nav"><a href="index.html#live-dec25d">← AME Atlas</a> · <a href="https://github.com/GeXi-hub/ame-constructions-and-bounds-public/blob/main/docs/ame-dec25d-results.md">Source proof</a></p><h1
+id="cubic-norm-evaluation-codes-in-characteristic-two-25-december-2026">Cubic
+norm evaluation codes in characteristic two (25 December 2026)</h1>
+<p><strong>Scope.</strong> This supplement records an independent
+algebraic construction of a Hermitian self-dual near-MDS code. The
+resulting rank and AME families are consequences of the existing
+characteristic-two AME theorem, and are <strong>not counted as new
+independent existence results</strong>. Twenty previously unindexed
+concrete specializations are indexed separately as earlier-theorem
+deductions. The four fifteen-party examples are documented here, but are
+not added to the research point register because they have stronger
+published coverage. No minimum-rank or worldwide priority claim is
+made.</p>
+<h2 id="cubic-code">The cubic norm code</h2>
+<p><strong>Theorem.</strong> Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><msup><mn>2</mn><mi>m</mi></msup></mrow><annotation encoding="application/x-tex">s=2^m</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>≥</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">m\ge2</annotation></semantics></math>.
+There is an
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math>-linear
+Hermitian self-dual code with parameters
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mrow><mo stretchy="true" form="prefix">[</mo><mn>2</mn><mi>s</mi><mo>,</mo><mi>s</mi><mo>,</mo><mi>s</mi><mo stretchy="true" form="postfix">]</mo></mrow><msup><mi>s</mi><mn>2</mn></msup></msub><annotation encoding="application/x-tex">[2s,s,s]_{s^2}</annotation></semantics></math>,
+where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>=</mo><msub><mi>𝔽</mi><msup><mi>s</mi><mn>2</mn></msup></msub></mrow><annotation encoding="application/x-tex">L=\mathbb F_{s^2}</annotation></semantics></math>.
+In particular
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mrow><mn>2</mn><mi>s</mi><mo>−</mo><mn>1</mn></mrow></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>s</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>≤</mo><mi>s</mi></mrow><annotation encoding="application/x-tex">r_{2s-1}(s)\le s</annotation></semantics></math>,
+where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mi>N</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>s</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">r_N(s)</annotation></semantics></math>
+denotes the minimum rank of a
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⌊</mo><mi>N</mi><mi>/</mi><mn>2</mn><mo stretchy="false" form="postfix">⌋</mo></mrow><annotation encoding="application/x-tex">\lfloor N/2\rfloor</annotation></semantics></math>-uniform
+mixed state on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
+parties of dimension
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>.</p>
+<p><strong>Proof.</strong> Write
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><msub><mi>𝔽</mi><mi>s</mi></msub></mrow><annotation encoding="application/x-tex">K=\mathbb F_s</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>=</mo><msub><mi>𝔽</mi><msup><mi>s</mi><mn>2</mn></msup></msub></mrow><annotation encoding="application/x-tex">L=\mathbb F_{s^2}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mi>s</mi><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">h=s/2</annotation></semantics></math>,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>a</mi><mo accent="true">‾</mo></mover><mo>=</mo><msup><mi>a</mi><mi>s</mi></msup></mrow><annotation encoding="application/x-tex">\bar a=a^s</annotation></semantics></math>.
+Take a monic irreducible cubic
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>∈</mo><mi>K</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>X</mi><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">f\in K[X]</annotation></semantics></math>.
+It remains irreducible in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>X</mi><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">L[X]</annotation></semantics></math>
+because its roots have degree three over
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>gcd</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\gcd(2,3)=1</annotation></semantics></math>.
+In particular
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">f(x)\ne0</annotation></semantics></math>
+for all
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>∈</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">x\in K</annotation></semantics></math>.</p>
+<p>For every
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>∈</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">x\in K</annotation></semantics></math>,
+choose
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>z</mi><mi>x</mi></msub><mo>∈</mo><mi>L</mi><mo>\</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">z_x\in L\setminus K</annotation></semantics></math>
+such that
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>z</mi><mi>x</mi></msub><msub><mover><mi>z</mi><mo accent="true">‾</mo></mover><mi>x</mi></msub><mo>=</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">z_x\bar z_x=f(x)</annotation></semantics></math>.
+The norm map on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>L</mi><mo>×</mo></msup><annotation encoding="application/x-tex">L^\times</annotation></semantics></math>
+is surjective onto
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>K</mi><mo>×</mo></msup><annotation encoding="application/x-tex">K^\times</annotation></semantics></math>
+with fibers of size
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">s+1</annotation></semantics></math>.
+Each nonzero fiber contains exactly one member of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>:
+the unique square root in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>
+of its norm value. Thus the required
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>z</mi><mi>x</mi></msub><annotation encoding="application/x-tex">z_x</annotation></semantics></math>
+exists. Its trace
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>z</mi><mi>x</mi></msub><mo>+</mo><msub><mover><mi>z</mi><mo accent="true">‾</mo></mover><mi>x</mi></msub></mrow><annotation encoding="application/x-tex">z_x+\bar z_x</annotation></semantics></math>
+is nonzero, so there exists
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>w</mi><mi>x</mi></msub><mo>∈</mo><msup><mi>K</mi><mo>×</mo></msup></mrow><annotation encoding="application/x-tex">w_x\in K^\times</annotation></semantics></math>
+such that</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>w</mi><mi>x</mi><mn>2</mn></msubsup><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>z</mi><mi>x</mi></msub><mo>+</mo><msub><mover><mi>z</mi><mo accent="true">‾</mo></mover><mi>x</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>1</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">w_x^2(z_x+\bar z_x)=1.</annotation></semantics></math></p>
+<p>Use the following
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math>-linear
+evaluation map, where coefficients of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>,</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">A,B</annotation></semantics></math>
+are in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math>:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mo>,</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>↦</mo><msub><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>w</mi><mi>x</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><msub><mi>z</mi><mi>x</mi></msub><mi>B</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="0.278em"></mspace><msub><mi>w</mi><mi>x</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><msub><mover><mi>z</mi><mo accent="true">‾</mo></mover><mi>x</mi></msub><mi>B</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mi>x</mi><mo>∈</mo><mi>K</mi></mrow></msub><mo>,</mo><mspace width="2.0em"></mspace><mo>deg</mo><mi>A</mi><mo>≤</mo><mi>h</mi><mo>,</mo><mspace width="1.0em"></mspace><mo>deg</mo><mi>B</mi><mo>≤</mo><mi>h</mi><mo>−</mo><mn>2</mn><mi>.</mi></mrow><annotation encoding="application/x-tex"> (A,B)\longmapsto\left( w_x(A(x)+z_xB(x)),\;w_x(A(x)+\bar z_x B(x))\right)_{x\in K},\qquad \deg A\le h,\quad\deg B\le h-2.</annotation></semantics></math></p>
+<p>(The zero polynomial is allowed.) At a zero coordinate, the norm
+relation gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">F(x)=0</annotation></semantics></math>
+for</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mi>A</mi><mover><mi>A</mi><mo accent="true">‾</mo></mover><mo>+</mo><mi>f</mi><mi>B</mi><mover><mi>B</mi><mo accent="true">‾</mo></mover><mo>∈</mo><mi>K</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>X</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex"> F=A\bar A+f B\bar B\in K[X], </annotation></semantics></math></p>
+<p>where conjugation acts on polynomial coefficients. When
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>,</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">A,B</annotation></semantics></math>
+are nonzero the valuations of its two terms at the irreducible
+polynomial
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math>
+are respectively
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><msub><mi>v</mi><mi>f</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">2v_f(A)</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><mn>2</mn><msub><mi>v</mi><mi>f</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">1+2v_f(B)</annotation></semantics></math>,
+because coefficient conjugation fixes
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math>.
+They cannot cancel. If just one of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>,</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">A,B</annotation></semantics></math>
+is zero, the nonzero remaining term also proves
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">F\ne0</annotation></semantics></math>.
+Furthermore,</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>deg</mo><mi>F</mi><mo>≤</mo><mo>max</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>h</mi><mo>,</mo><mn>3</mn><mo>+</mo><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>h</mi><mo>−</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>s</mi><mi>.</mi></mrow><annotation encoding="application/x-tex"> \deg F\le\max(2h, 3+2(h-2))=s.</annotation></semantics></math></p>
+<p>If both coordinates at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+vanish, their difference gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>z</mi><mi>x</mi></msub><mo>+</mo><msub><mover><mi>z</mi><mo accent="true">‾</mo></mover><mi>x</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mi>B</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(z_x+\bar z_x)B(x)=0</annotation></semantics></math>
+and hence
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>B</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">A(x)=B(x)=0</annotation></semantics></math>.
+Thus
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>X</mi><mo>−</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>∣</mo><mi>F</mi></mrow><annotation encoding="application/x-tex">(X-x)^2\mid F</annotation></semantics></math>.
+Counting root multiplicities shows that every nonzero polynomial pair
+has at most
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
+zero coordinates, so the minimum code distance is at least
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
+and the evaluation map is injective. Its domain has dimension
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>h</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>h</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>s</mi></mrow><annotation encoding="application/x-tex">(h+1)+(h-1)=s</annotation></semantics></math>.
+In fact the distance is exactly
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>:
+take
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">B=0</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+to be the product of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>
+distinct linear factors
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>−</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">X-a</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">a\in K</annotation></semantics></math>.
+The resulting codeword has precisely
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>h</mi><mo>=</mo><mi>s</mi></mrow><annotation encoding="application/x-tex">2h=s</annotation></semantics></math>
+zero coordinates.</p>
+<p>For two polynomial pairs
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mo>,</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>C</mi><mo>,</mo><mi>D</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">(A,B),(C,D)</annotation></semantics></math>
+the Hermitian inner product of their evaluations is</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"></mtd><mtd columnalign="left" style="text-align: left"><munder><mo>∑</mo><mrow><mi>x</mi><mo>∈</mo><mi>K</mi></mrow></munder><msubsup><mi>w</mi><mi>x</mi><mn>2</mn></msubsup><mo minsize="1.2" maxsize="1.2" stretchy="false" form="prefix">[</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mo>+</mo><msub><mi>z</mi><mi>x</mi></msub><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>C</mi><mo accent="true">‾</mo></mover><mo>+</mo><msub><mover><mi>z</mi><mo accent="true">‾</mo></mover><mi>x</mi></msub><mover><mi>D</mi><mo accent="true">‾</mo></mover><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mo>+</mo><msub><mover><mi>z</mi><mo accent="true">‾</mo></mover><mi>x</mi></msub><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>C</mi><mo accent="true">‾</mo></mover><mo>+</mo><msub><mi>z</mi><mi>x</mi></msub><mover><mi>D</mi><mo accent="true">‾</mo></mover><mo stretchy="true" form="postfix">)</mo></mrow><mo minsize="1.2" maxsize="1.2" stretchy="false" form="postfix">]</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><munder><mo>∑</mo><mrow><mi>x</mi><mo>∈</mo><mi>K</mi></mrow></munder><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mover><mi>D</mi><mo accent="true">‾</mo></mover><mo>+</mo><mi>B</mi><mover><mi>C</mi><mo accent="true">‾</mo></mover><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0</mn><mi>.</mi></mtd></mtr></mtable><annotation encoding="application/x-tex">\begin{aligned}
+&amp;\sum_{x\in K}w_x^2\big[(A+z_xB)(\bar C+\bar z_x\bar D)+(A+\bar z_xB)(\bar C+z_x\bar D)\big](x)\\
+&amp;=\sum_{x\in K}(A\bar D+B\bar C)(x)=0.
+\end{aligned}</annotation></semantics></math></p>
+<p>Indeed the diagonal terms cancel in characteristic two, and the mixed
+terms have the factor
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>w</mi><mi>x</mi><mn>2</mn></msubsup><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>z</mi><mi>x</mi></msub><mo>+</mo><msub><mover><mi>z</mi><mo accent="true">‾</mo></mover><mi>x</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">w_x^2(z_x+\bar z_x)=1</annotation></semantics></math>.
+The polynomial in the last sum has degree at most
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">s-2</annotation></semantics></math>;
+every monomial of these degrees has zero sum over
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>,
+including the constant monomial since the characteristic divides
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>.
+The code is Hermitian self-orthogonal and has dimension half the length,
+so it is Hermitian self-dual. Since its minimum distance is exactly
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>,
+it is near-MDS (not MDS).</p>
+<p>The standard trace-symplectic stabilizer correspondence for a
+Hermitian self-dual
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math>-linear
+code gives a pure stabilizer state on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>s</mi></mrow><annotation encoding="application/x-tex">2s</annotation></semantics></math>
+parties of local dimension
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
+whose nonidentity stabilizer elements have weight at least
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>.
+By tracing the stabilizer projector over complementary parties, all
+reductions to at most
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">s-1</annotation></semantics></math>
+parties are maximally mixed. Trace out one party. The remaining
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>s</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">2s-1</annotation></semantics></math>
+parties are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mi>s</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(s-1)</annotation></semantics></math>-uniform,
+and the reduced density operator has rank exactly
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
+by the single-party reduction of the original pure state and its Schmidt
+decomposition. Hence
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mrow><mn>2</mn><mi>s</mi><mo>−</mo><mn>1</mn></mrow></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>s</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>≤</mo><mi>s</mi></mrow><annotation encoding="application/x-tex">r_{2s-1}(s)\le s</annotation></semantics></math>.
+This does <strong>not</strong> show that the state on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>s</mi></mrow><annotation encoding="application/x-tex">2s</annotation></semantics></math>
+parties is AME or that the mixed-state rank is minimal.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>▫</mi><annotation encoding="application/x-tex">\square</annotation></semantics></math></p>
+<h2 id="coupling">Coupling consequence</h2>
+<p>For every
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>≥</mo><mi>s</mi></mrow><annotation encoding="application/x-tex">q\ge s</annotation></semantics></math>
+such that
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>AME</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>s</mi><mo>,</mo><mi>q</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\operatorname{AME}(2s,q)</annotation></semantics></math>
+exists,</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>AME</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>s</mi><mo>−</mo><mn>1</mn><mo>,</mo><mi>s</mi><mi>q</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> exists</mtext></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">\operatorname{AME}(2s-1,sq)\text{ exists}.</annotation></semantics></math></p>
+<p>This follows from the rank bound and <a
+href="https://arxiv.org/html/2612.00509v2">Pandya, arXiv:2612.00509v2,
+Theorem 1</a>, applied to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mn>2</mn><mi>s</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">N=2s-1</annotation></semantics></math>
+and rank
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mi>s</mi></mrow><annotation encoding="application/x-tex">R=s</annotation></semantics></math>.
+For every odd prime power
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>≥</mo><mi>s</mi></mrow><annotation encoding="application/x-tex">q\ge s</annotation></semantics></math>,
+the requisite parent exists by <a
+href="https://arxiv.org/abs/2609.11796v2">Hontarenko and Życzkowski,
+arXiv:2609.11796v2, Theorem 1</a>. For even prime powers
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>,
+the previously archived characteristic-two theorem supplies this parent
+when
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>s</mi><mo>≤</mo><mn>2</mn><mi>q</mi><mo>−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">2s\le 2q-2</annotation></semantics></math>,
+i.e. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>≥</mo><mi>s</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">q\ge s+1</annotation></semantics></math>.
+Neither the code construction nor the coupling supplies a parent at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mi>s</mi></mrow><annotation encoding="application/x-tex">q=s</annotation></semantics></math>
+when
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>AME</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>s</mi><mo>,</mo><mi>s</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\operatorname{AME}(2s,s)</annotation></semantics></math>
+is unresolved.</p>
+<h2 id="overlap">Overlap with the existing archive</h2>
+<p>There is a simpler, earlier-theorem proof of the entire rank and AME
+consequence, which is why this supplement is classified as an
+alternative construction rather than an independent new rank or
+existence theorem. The archived <a
+href="https://gexi-hub.github.io/ame-constructions-and-bounds-public/theorem-9-proof-v107.html">V1.0.7
+Theorem 9</a> gives a pure
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>AME</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>s</mi><mo>−</mo><mn>2</mn><mo>,</mo><mi>s</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\operatorname{AME}(2s-2,s)</annotation></semantics></math>
+state
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ψ</mi><mi>s</mi></msub><annotation encoding="application/x-tex">\psi_s</annotation></semantics></math>
+for every even prime power
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>.
+Then</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">|</mo><msub><mi>ψ</mi><mi>s</mi></msub><mo stretchy="false" form="postfix">⟩</mo><mo stretchy="false" form="prefix">⟨</mo><msub><mi>ψ</mi><mi>s</mi></msub><mo stretchy="true" form="postfix">|</mo></mrow><mo>⊗</mo><msub><mi>I</mi><mi>s</mi></msub><mi>/</mi><mi>s</mi></mrow><annotation encoding="application/x-tex">\rho=|\psi_s\rangle\langle\psi_s|\otimes I_s/s</annotation></semantics></math></p>
+<p>is an
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mi>s</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(s-1)</annotation></semantics></math>-uniform
+state on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>s</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">2s-1</annotation></semantics></math>
+parties of rank
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>:
+any retained set of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">s-1</annotation></semantics></math>
+parties not containing the extra party has the AME marginal; if it
+contains the extra party, its other
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">s-2</annotation></semantics></math>
+parties have the appropriate marginal of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ψ</mi><mi>s</mi></msub><annotation encoding="application/x-tex">\psi_s</annotation></semantics></math>,
+tensored with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>I</mi><mi>s</mi></msub><mi>/</mi><mi>s</mi></mrow><annotation encoding="application/x-tex">I_s/s</annotation></semantics></math>.
+This is the same type of padding argument already used by Pandya V2,
+Appendix H, for a five-dimensional seed. Combining this earlier archive
+theorem with the published coupling theorem therefore proves precisely
+the conditional composite-dimension family above, independently of the
+cubic code.</p>
+<p>For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">s=8</annotation></semantics></math>,
+Pandya V2, Appendix H explicitly cites a known pure
+AME<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>15</mn><mo>,</mo><mn>8</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(15,8)</annotation></semantics></math>
+state from the code tables. Tensoring it with the odd-prime-power
+AME<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>15</mn><mo>,</mo><mi>q</mi><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(15,q)</annotation></semantics></math>
+states covers the four examples below. Thus even the rank-one witness is
+already available in that case.</p>
+<p>The related Hermitian self-dual near-MDS constructions of <a
+href="https://arxiv.org/abs/1609.04602">Tong and Wang (2016),
+arXiv:1609.04602</a> Theorems 7–8 concern odd-characteristic hypotheses.
+<a
+href="https://journal-itb.org/jmfs/volumes/2014/46/issues/1/new-hermitian-self-dual-mds-or-near-mds-codes-over-finite-fields.html">New
+Hermitian Self-Dual MDS or Near-MDS Codes over Finite Fields (2014)</a>
+provide short-length examples. The scoped searches do not certify
+novelty of the present exact code parameters or equivalence class, and
+no global first-construction claim is made.</p>
+<h2 id="examples">Representative parameter specializations</h2>
+<p>All examples use odd prime-power
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>
+and the proof above. The
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">s=8</annotation></semantics></math>
+row is externally covered by products and omitted from the new
+point-index count. The five other rows are recorded as
+earlier-archive-derived instances, not new independent discoveries.</p>
+<table>
+<colgroup>
+<col style="width: 26%" />
+<col style="width: 26%" />
+<col style="width: 26%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Parties
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math></th>
+<th
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math></th>
+<th style="text-align: right;">New proof’s upper bound</th>
+<th>Local dimensions
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mi>s</mi><mi>q</mi></mrow><annotation encoding="application/x-tex">d=sq</annotation></semantics></math></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">8 (known stronger rank 1)</td>
+<td>72, 88, 104, 136</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">31</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">16</td>
+<td>272, 304, 368, 400</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">63</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">32</td>
+<td>1184, 1312, 1376, 1504</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">127</td>
+<td style="text-align: right;">64</td>
+<td style="text-align: right;">64</td>
+<td>4288, 4544, 4672, 5056</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">255</td>
+<td style="text-align: right;">128</td>
+<td style="text-align: right;">128</td>
+<td>16768, 17536, 17792, 19072</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">511</td>
+<td style="text-align: right;">256</td>
+<td style="text-align: right;">256</td>
+<td>65792, 67328, 68864, 69376</td>
+</tr>
+</tbody>
+</table>
+<p>The twenty non-fifteen-party examples were absent from the previous
+finite atlas index; their general existence already followed from the
+archive plus the published coupling. Individual third-party coverage
+remains unexhausted.</p>
+<h2 id="verify">Exact numerical sanity checks</h2>
+<p>The <a href="verify_cubic_norm.cpp">deterministic verifier</a> uses a
+binary polynomial representation of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>
+and a trace-one quadratic tower for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math>.
+It constructs one example for each
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>4</mn><mo>,</mo><mn>8</mn><mo>,</mo><mn>16</mn><mo>,</mo><mn>32</mn><mo>,</mo><mn>64</mn><mo>,</mo><mn>128</mn><mo>,</mo><mn>256</mn></mrow><annotation encoding="application/x-tex">s=4,8,16,32,64,128,256</annotation></semantics></math>,
+verifies the norm fiber sizes, traces and weights, all unordered
+Hermitian Gram entries (43,942 total), linear dimension, finite-field
+power sums, and a
+weight-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
+codeword. All checks passed; see the <a
+href="ame-dec25d-recheck.log">log</a>. The distance lower bound for all
+fields is the analytical zero-multiplicity argument above, not an
+extrapolation from the checks.</p>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">g++</span> <span class="at">-std</span><span class="op">=</span>c++17 <span class="at">-O3</span> <span class="at">-UNDEBUG</span> verify_cubic_norm.cpp <span class="at">-o</span> check</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">./check</span></span></code></pre></div>
+<p>Original code MIT; original proofs/data CC BY 4.0. This supplement
+does not change the frozen V1.0.7 archive, its DOI, or the V21
+manuscript verification snapshot. ChatGPT assisted with organizing
+research records, drafting and checking mathematical arguments,
+developing and executing verification programs, literature searches, and
+archive preparation; it is not an author.</p>
+</main></body></html>

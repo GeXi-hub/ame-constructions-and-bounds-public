@@ -1,0 +1,7 @@
+s=4 K-mod=7 tower t^2+t+2 cubic X^3+0X^2+0X+2; nonzero norm fibers 3; Gram checks 10; rank 4; weight-s witness 4 PASS
+s=8 K-mod=11 tower t^2+t+1 cubic X^3+0X^2+1X+2; nonzero norm fibers 7; Gram checks 36; rank 8; weight-s witness 8 PASS
+s=16 K-mod=19 tower t^2+t+8 cubic X^3+0X^2+0X+2; nonzero norm fibers 15; Gram checks 136; rank 16; weight-s witness 16 PASS
+s=32 K-mod=37 tower t^2+t+1 cubic X^3+0X^2+1X+1; nonzero norm fibers 31; Gram checks 528; rank 32; weight-s witness 32 PASS
+s=64 K-mod=67 tower t^2+t+32 cubic X^3+0X^2+0X+2; nonzero norm fibers 63; Gram checks 2080; rank 64; weight-s witness 64 PASS
+s=128 K-mod=131 tower t^2+t+1 cubic X^3+0X^2+1X+1; nonzero norm fibers 127; Gram checks 8256; rank 128; weight-s witness 128 PASS
+s=256 K-mod=283 tower t^2+t+32 cubic X^3+0X^2+0X+2; nonzero norm fibers 255; Gram checks 32896; rank 256; weight-s witness 256 PASS

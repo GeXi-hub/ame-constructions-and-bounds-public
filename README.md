@@ -11,6 +11,16 @@
 
 > **Version guide:** V1.0.7 is the frozen 22 December research archive. The live register below adds the dated 23 and 25 December increments; cite its fixed research reference separately. The proof views are presentation-only.
 
+## Representative results and open-parameter progress — 26 December 2026
+
+[Representative research results page](https://gexi-hub.github.io/ame-constructions-and-bounds-public/representative-results.html) brings together archived existence theorems and the new, exact structural evidence:
+
+- AME(8,6) if it exists has support at least 1836 and at most 756 saturated amplitudes in any local orthonormal product basis.
+- Rank at least 27 (attained) for eight-uniform states in the specified G3 five-sector model, not a universal rank obstruction.
+- Six-qutrit purity bound and associated conditional negative-spectrum bound.
+
+[Fixed proofs and complete certificates](https://github.com/GeXi-hub/quantum-combinatorial-results/blob/0d757275a550bcf59470a57a2cc112a0d9366d32/dec26-ame-structural-results.md) · [Replay log](https://github.com/GeXi-hub/quantum-combinatorial-results/blob/0d757275a550bcf59470a57a2cc112a0d9366d32/dec26-ame-recheck.log). These four structural statements are recorded in the comprehensive repository rather than claimed as four newly solved AME existence cases. The 247 concrete parameters, 114 rank-bound records, 100 family records, frozen releases and existing DOI remain unchanged.
+
 ## Progress on open parameters — 25 December 2026
 
 **AME(11,3) remains open.** In any local product basis, a hypothetical state has support 972 or at least 981 (at least 999 if not 972 and no amplitude is saturated). At most 81 amplitudes attain squared modulus 1/729. An exact restricted Golay-support maximum of 444 out of 462 five-site reductions and a four-coset obstruction are documented separately. AME(11,6) also remains open; a specific Dodecacode–Golay coupling is excluded.

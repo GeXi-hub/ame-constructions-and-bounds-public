@@ -4,11 +4,11 @@ title: "AME Atlas: Explicit Constructions, Existence and Rank Bounds of Homogene
 type: software
 authors:
   - family-names: "gexi"
-version: "1.0.7"
-doi: "10.5281/zenodo.25518758"
-date-released: "2026-12-22"
+version: "1.0.8"
+doi: "10.5281/zenodo.25660322"
+date-released: "2026-12-26"
 repository-code: "https://github.com/GeXi-hub/ame-constructions-and-bounds-public"
-url: "https://github.com/GeXi-hub/ame-constructions-and-bounds-public/releases/tag/v1.0.7"
+url: "https://doi.org/10.5281/zenodo.25660322"
 license:
   - MIT
   - CC-BY-4.0

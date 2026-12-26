@@ -1,5 +1,7 @@
 # AME Atlas
 
+[![Latest DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25660322.svg)](https://doi.org/10.5281/zenodo.25660322) · **[Latest frozen archive V1.0.8](https://doi.org/10.5281/zenodo.25660322)** · [All versions](https://doi.org/10.5281/zenodo.25469044)
+
 **[Fixed research references and incremental update citations](RESEARCH_UPDATES.md)**
 
 
@@ -9,7 +11,7 @@
 
 [![154 archived parameter pairs, 118 scoped candidates, 15 publicly covered, and 21 pending (finite register unchanged)](docs/atlas-overview-v106.png)](https://gexi-hub.github.io/ame-constructions-and-bounds-public/)
 
-> **Version guide:** V1.0.7 is the frozen 22 December research archive. The live register below adds the dated 23 and 25 December increments; cite its fixed research reference separately. The proof views are presentation-only.
+> **Version guide:** V1.0.8 freezes the 26 December verified snapshot together with V1.0.7 (22 December). The live register may subsequently change; cite the corresponding fixed proof. The proof views are presentation-only.
 
 ## Representative results and open-parameter progress — 26 December 2026
 
@@ -116,7 +118,7 @@ The [finite parameter register](docs/publication-index-v106.csv) contains **154 
 
 Download the matching release, extract the archive, and run bash verify.sh --index. The new proof and verification modules are under constructions/even_frobenius_pairs/ and constructions/frobenius_genus2/. Original code is MIT; original mathematical proofs and data are CC BY 4.0. Third-party material retains its source terms.
 
-- **V1.0.7 (latest):** [research archive](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/releases/tag/v1.0.7) · [Zenodo DOI 10.5281/zenodo.25518758](https://doi.org/10.5281/zenodo.25518758).
+- **V1.0.7 (historical):** [research archive](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/releases/tag/v1.0.7) · [Zenodo DOI 10.5281/zenodo.25518758](https://doi.org/10.5281/zenodo.25518758).
 - **V1.0.6 (historical):** [release](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/releases/tag/v1.0.6) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25510152).
 - **V1.0.4 (historical):** [release](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/releases/tag/v1.0.4) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25469045).
 

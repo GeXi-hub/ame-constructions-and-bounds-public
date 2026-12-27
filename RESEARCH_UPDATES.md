@@ -2,6 +2,11 @@
 
 Curated by **gexi**. This living index distinguishes permanent, commit-specific references from the evolving main branch. The index itself may change; each linked commit identifies the exact recorded files, and the archived releases remain unchanged.
 
+## 27 December 2026
+
+- **AME(15,24)**: one additional homogeneous ordinary existence parameter from explicit complementary GF(3)/GF(8) graph cuts. Exact field arithmetic verified all 6,435 balanced cuts; the related thirty ordinary parameters already covered were not re-counted.
+- [Commit-pinned proof and scoped coverage audit](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/blob/feb655265274c612bdb788007c0fc5e5b938f64a/docs/ame-dec27-results.md) · [Verifier](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/blob/feb655265274c612bdb788007c0fc5e5b938f64a/docs/verify_ame15_24.py). The live atlas has 248 distinct pairs; rank-bound and family registers unchanged. No global priority claim, archive overwrite or new DOI.
+
 ## 25 December 2026
 
 **AME Constructions and Bounds — low-rank research increment.**

@@ -13,6 +13,10 @@
 
 > **Version guide:** V1.0.8 freezes the 26 December verified snapshot together with V1.0.7 (22 December). The live register may subsequently change; cite the corresponding fixed proof. The proof views are presentation-only.
 
+## Live update — 27 December 2026
+
+**AME(15,24) exists.** Explicit homogeneous graph-state construction over GF(3) and GF(8) with complementary cut cancellation. All 6,435 balanced cuts independently verified by exact field arithmetic. [Full proof](https://gexi-hub.github.io/ame-constructions-and-bounds-public/ame-dec27-proof.html) · [English theorem and scoped literature audit](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/blob/feb655265274c612bdb788007c0fc5e5b938f64a/docs/ame-dec27-results.md) · [Verifier](docs/verify_ame15_24.py) · [Replay log](docs/ame-dec27-recheck.log) · [CSV](docs/ame-dec27-parameters.csv). One new ordinary parameter candidate, not a global priority claim. The live register now records **248 pairs (162 scoped candidates)**, with 114 rank bounds and 100 family records unchanged. Historical archive V1.0.8 and its DOI are unchanged; the 26 December counts below describe that historical snapshot.
+
 ## Representative results and open-parameter progress — 26 December 2026
 
 [Representative research results page](https://gexi-hub.github.io/ame-constructions-and-bounds-public/representative-results.html) brings together archived existence theorems and the new, exact structural evidence:

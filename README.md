@@ -130,4 +130,4 @@ Download the matching release, extract the archive, and run bash verify.sh --ind
 
 The root V1.0.4 ZIP, VERSION and all_results.csv are historical snapshot files; the versioned release attachments and linked registers are authoritative.
 
-ChatGPT assisted with organizing research records, drafting and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation.
+ChatGPT assisted with organizing research records, developing and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation.

@@ -72,7 +72,7 @@ accessible at
 Finite certificate checks and arithmetic verification supplement the analytical
 proofs, but do not substitute for peer review or prove global priority.
 Original code: MIT. Original research data: CC BY 4.0. Third-party inputs retain
-their source terms. ChatGPT assisted with organizing research records, drafting
+their source terms. ChatGPT assisted with organizing research records, developing
 and checking mathematical arguments, developing and executing verification
 programs, literature searches, and archive preparation; it is not an author.
 

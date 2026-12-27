@@ -38,4 +38,4 @@ For each (N,s) below, r_N(s) ≤ s is guaranteed. For q ≥ s, if AME(N+1,q) exi
 | 21 | 9 | 9 | recovered historical | — |
 | 23 | 9 | 9 | recovered historical | — |
 
-The supplied prior-art comparison did not identify the same new rank bounds in the checked sources; Grassl table coverage and indirect literature implications remain incomplete. All new bounds remain scoped candidates. No complete manuscript, frozen archive or DOI is modified. ChatGPT assisted with organizing research records, drafting and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation; it is not an author.
+The supplied prior-art comparison did not identify the same new rank bounds in the checked sources; Grassl table coverage and indirect literature implications remain incomplete. All new bounds remain scoped candidates. No complete manuscript, frozen archive or DOI is modified. ChatGPT assisted with organizing research records, developing and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation; it is not an author.

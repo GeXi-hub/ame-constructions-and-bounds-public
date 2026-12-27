@@ -81,4 +81,4 @@ g++ -std=c++17 -O3 -UNDEBUG verify_cubic_norm.cpp -o check
 ./check
 ```
 
-Original code MIT; original proofs/data CC BY 4.0. This supplement does not change the frozen V1.0.7 archive, its DOI, or the V21 manuscript verification snapshot. ChatGPT assisted with organizing research records, drafting and checking mathematical arguments, developing and executing verification programs, literature searches, and archive preparation; it is not an author.
+Original code MIT; original proofs/data CC BY 4.0. This supplement does not change the frozen V1.0.7 archive, its DOI, or the V21 manuscript verification snapshot. ChatGPT assisted with organizing research records, developing and checking mathematical arguments, developing and executing verification programs, literature searches, and archive preparation; it is not an author.

@@ -1,6 +1,8 @@
 # AME Atlas
 
-[![Latest DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25660322.svg)](https://doi.org/10.5281/zenodo.25660322) · **[Latest frozen archive V1.0.8](https://doi.org/10.5281/zenodo.25660322)** · [All versions](https://doi.org/10.5281/zenodo.25469044)
+[![Latest DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25692246.svg)](https://doi.org/10.5281/zenodo.25692246) · **[Latest frozen archive V1.0.9](https://doi.org/10.5281/zenodo.25692246)** · [All versions](https://doi.org/10.5281/zenodo.25469044)
+
+[Previous V1.0.8](https://doi.org/10.5281/zenodo.25660322) · [Fixed 1.0.9 source tree](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/tree/cdf6cbdd3225ef4a356b4ec0d8530d84c482ae15)
 
 **[Fixed research references and incremental update citations](RESEARCH_UPDATES.md)**
 

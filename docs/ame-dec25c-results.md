@@ -56,4 +56,4 @@ The [point CSV](ame-dec25c-parameters.csv) gives 21 representative instances of 
 
 The new and recovered point rows remain priority-pending; the earlier scoped literature searches found no exact match to the new 87-party construction, but an exhaustive direct or indirect comparison, especially for large dimensions, has not been completed. The archived [version DOI](https://doi.org/10.5281/zenodo.25518758) is unchanged and does not cover this increment.
 
-Original proof and data CC BY 4.0; original code MIT. ChatGPT assisted with organizing research records, developing and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation; it is not an author.
+Original proof and data CC BY 4.0; original code MIT. 

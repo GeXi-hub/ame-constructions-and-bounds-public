@@ -1,6 +1,6 @@
 # Plane quartics and low-rank auxiliary states: 23 December 2026 increment
 
-**gexi — live repository update after v1.0.7; no new version DOI.** The frozen v1.0.7 archive and its DOI refer to the earlier research snapshot, not this increment. The new proofs and certificates below are independently addressable repository files. ChatGPT assisted with organizing research records, developing and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation. It is not an author.
+**gexi — live repository update after v1.0.7; no new version DOI.** The frozen v1.0.7 archive and its DOI refer to the earlier research snapshot, not this increment. The new proofs and certificates below are independently addressable repository files. 
 
 ## 1. Plane-quartic evaluation criterion
 

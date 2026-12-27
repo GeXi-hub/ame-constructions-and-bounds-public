@@ -1,0 +1,2 @@
+PASS: 6435 exact balanced cuts; all R3 and A8 ranks equal 7.
+Rank(D3), rank(D8): [((6, 8), 535), ((8, 7), 710), ((8, 8), 5190)]

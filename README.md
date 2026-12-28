@@ -15,6 +15,10 @@
 
 > **Version guide:** V1.0.8 freezes the 26 December verified snapshot together with V1.0.7 (22 December). The live register may subsequently change; cite the corresponding fixed proof. The proof views are presentation-only.
 
+## Live update — 28 December 2026
+
+**Four seventeen-party constructions and recovered historical evidence.** The bound r₁₇(12) ≤ 60 improves 72 and proves AME(17,d) for d = 732, 780, 804, 852. AME(15,90) is now individually indexed from the 21 December V1.0.4 public archive. AME(15,120) has a direct proof; priority remains pending. **253 live points (166 scoped candidates, 16 publicly covered, 51 pending, 20 earlier-theorem deductions); 114 rank records and 100 families.** [Proofs and source comparison](docs/ame-dec28-results.md) · [Exact certificates](docs/ame-dec28-verification.zip) · [CSV](docs/ame-dec28-parameters.csv). Frozen DOI versions unchanged.
+
 ## Live update — 27 December 2026
 
 **AME(15,24) exists.** Explicit homogeneous graph-state construction over GF(3) and GF(8) with complementary cut cancellation. All 6,435 balanced cuts independently verified by exact field arithmetic. [Full proof](https://gexi-hub.github.io/ame-constructions-and-bounds-public/ame-dec27-proof.html) · [English theorem and scoped literature audit](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/blob/feb655265274c612bdb788007c0fc5e5b938f64a/docs/ame-dec27-results.md) · [Verifier](docs/verify_ame15_24.py) · [Replay log](docs/ame-dec27-recheck.log) · [CSV](docs/ame-dec27-parameters.csv). One new ordinary parameter candidate, not a global priority claim. The live register now records **248 pairs (162 scoped candidates)**, with 114 rank bounds and 100 family records unchanged. Historical archive V1.0.8 and its DOI are unchanged; the 26 December counts below describe that historical snapshot.

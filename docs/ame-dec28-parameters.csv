@@ -1,0 +1,7 @@
+N,d,status,proof_file,verification
+15,90,pending_review,docs/ame-dec28-results.md,docs/ame-dec28-historical90-recheck.log
+17,732,original_candidate,docs/ame-dec28-results.md,docs/ame-dec28-rank60-recheck.log
+17,780,original_candidate,docs/ame-dec28-results.md,docs/ame-dec28-rank60-recheck.log
+17,804,original_candidate,docs/ame-dec28-results.md,docs/ame-dec28-rank60-recheck.log
+17,852,original_candidate,docs/ame-dec28-results.md,docs/ame-dec28-rank60-recheck.log
+15,120,pending_review,docs/ame-dec28-results.md,docs/ame-dec28-120-recheck.log

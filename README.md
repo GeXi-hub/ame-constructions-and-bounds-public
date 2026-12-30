@@ -15,6 +15,10 @@
 
 > **Version guide:** V1.0.8 freezes the 26 December verified snapshot together with V1.0.7 (22 December). The live register may subsequently change; cite the corresponding fixed proof. The proof views are presentation-only.
 
+## 30 December — related verified supplementary results
+
+[Conditional Schmidt-rank and moment bounds](https://github.com/GeXi-hub/quantum-combinatorial-results/blob/main/AME_EVEN_RANK_PROOF.md): scoped restrictions for hypothetical AME states; no unconditional nonexistence or new ordinary existence points. The separate 57-curve-rank-bound paper is permanently archived at [DOI 10.5281/zenodo.25790698](https://doi.org/10.5281/zenodo.25790698). The [fixed dated supplementary archive](https://doi.org/10.5281/zenodo.25791844) includes proof notes, exact programs and checksums. See the [central result register](https://github.com/GeXi-hub/quantum-combinatorial-results/blob/main/HISTORICAL_RESULTS_2026-12-30.md). Prior release counts and DOIs remain unchanged.
+
 ## Published preprint — 28 December 2026 (Hexagon v1)
 
 Xi Ge, Yajuan Zang, and Zihong Tian. *Existence and Algebraic Constructions of Absolutely Maximally Entangled States*. [Hexagon: 2612.10175v1](https://hexagonmath.org/2612.10175v1) · [Personal preprint record](https://gexi-hub.github.io/preprints/xg-2026-001/). This is a version-specific preprint identifier; the Zenodo DOIs above identify research archives, not the manuscript.

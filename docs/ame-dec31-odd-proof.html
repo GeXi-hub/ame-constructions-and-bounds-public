@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Odd-party AME existence — 31 December 2026</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Odd-party AME existence — 31 December 2026</h1>
+</header>
+<h1
+id="odd-party-absolutely-maximally-entangled-states-over-prime-power-dimensions">Odd-party
+absolutely maximally entangled states over prime-power dimensions</h1>
+<p><strong>Xi Ge, Yajuan Zang, Zihong Tian — 31 December
+2026</strong><br />
+Hebei Normal University</p>
+<p>This dated research increment records the construction in the
+authors’ Chinese manuscript, <em>Construction of Odd-Party Absolutely
+Maximally Entangled States over Prime-Power Local Dimensions</em>, V1,
+Theorem 3.1 and Proposition 4.1. It is a proof note and reproducibility
+supplement, not a replacement for the manuscript or a claim of journal
+acceptance.</p>
+<h2 id="statement-and-scope">Statement and scope</h2>
+<p>Let q be any prime power, K = GF(q), g = floor(q/2), r ∈ {q−1,q}, n =
+2r+1. There is a K-linear additive code C ⊆ K^n × K^n of dimension n,
+self-dual for the trace-symplectic form, with symplectic Hamming
+distance exactly r+1. Consequently stabilizer AME(2q−1,q) and
+AME(2q+1,q) states exist.</p>
+<p>The new candidate scope is AME(2q+1,q) and the characteristic-two
+subfamily AME(2q−1,q); the odd-prime-power 2q−1 case is already supplied
+by Hontarenko–Życzkowski. Under the previously archived even/odd results
+this gives continuous existence through 2q+1 for odd q, and through 2q−1
+plus 2q+1 for even q. It does <strong>not</strong> establish AME(2q,q)
+for every even q.</p>
+<p>Twelve highlighted points are listed in odd-ame-parameters.csv. They
+are instances of two general families, not twelve independent theorems;
+priority is scoped to the cited sources and not certified globally. In
+particular r₃₁(16) and r₆₃(32) are improved from previous upper bounds
+16 and 32 to exact value 1 (a pure state).</p>
+<h2 id="a-quadratic-algebra-with-two-points-above-each-field-element">1.
+A quadratic algebra with two points above each field element</h2>
+<p>Choose a polynomial P of degree g, a scalar σ, and homogeneous binary
+quadratic forms Q,R, with Q anisotropic (Q(U,V)=0 only at U=V=0).
+Set</p>
+<pre><code>F = X Q(P,1) + R(P,1),       Y² = σY + F.</code></pre>
+<p>For odd q take P=X^g, σ=0; choose α∈GF(q²) of nonsquare norm ν∈K. Put
+Q(U,V)=Norm((U+V)+α(U−V)) and R(U,V)=V²−U². The norm is zero only if its
+argument is zero. Since α∉K and 2≠0, Q is anisotropic. At x=0, F(x)=1;
+at nonzero squares F(x)=4x; at nonsquares F(x)=4νx. All are nonzero
+squares.</p>
+<p>For q=2^e, choose a∈K of absolute trace 1 and put
+P(X)=sum_{j=0}<sup>{e−1}(aX)</sup>(2^j), σ=1, Q(U,V)=U²+UV+aV² and
+R(U,V)=aUV. If V≠0 then Q(U,V)=0 would give an impossible root of t²+t+a
+by the trace condition. If V=0 the only zero is U=0. For x∈K,
+P(x)=Tr(ax)∈GF(2), so F(x)=ax+aP(x) has trace zero. Hence y²+y=F(x) has
+exactly two distinct roots in K. In both cases deg F=2g+1 because the
+leading term of Q(P,1) is Q(1,0)lc(P)² X^(2g).</p>
+<p>Let S_r=K for r=q, and K× for r=q−1. Set D=∏_{x∈S_r}(X−x), and
+Ω₀={(x,y):x∈S_r, y²=σy+F(x)}. Add one coefficient coordinate ∞, giving
+Ω=Ω₀∪{∞}.</p>
+<p>In the algebra A=K[X,Y]/(Y²−σY−F), each element f=A₀+YB₀ has unique
+polynomial coordinates. Define δ(f)=max(2deg A₀, 2g+1+2deg B₀), with deg
+0=−∞. The multiplication matrix of f in the basis (1,Y) is
+[[A₀,FB₀],[B₀,A₀+σB₀]]. Its determinant A₀²+σA₀B₀−FB₀² has degree δ(f)
+for f≠0: the two outer degrees have distinct parity and the middle
+degree is strictly smaller than their maximum. Thus A has no zero
+divisors, δ(fh)=δ(f)+δ(h), and dim_K A/fA=δ(f) by Smith normal form over
+K[X]. More generally a rank-two K[X]-sublattice of finite codimension
+has codimension equal to the degree of its basis determinant.</p>
+<h2 id="evaluation-space">2. Evaluation space</h2>
+<p>Put M=r+2g−1 and V={f∈A:δ(f)≤M}. Evaluate f at each finite point and
+use the coefficient of the unique monomial of weight M as its ∞
+coordinate. Write E:V→K^Ω for this map. The bounds are deg
+A₀≤floor(M/2), deg B₀≤floor((r−2)/2).</p>
+<table>
+<thead>
+<tr class="header">
+<th>q</th>
+<th>r</th>
+<th>deg A₀</th>
+<th>deg B₀</th>
+<th>∞ coordinate</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2g+1</td>
+<td>q</td>
+<td>r−1</td>
+<td>g−1</td>
+<td>[X^(r−1)] A₀</td>
+</tr>
+<tr class="even">
+<td>2g</td>
+<td>q</td>
+<td>r−1</td>
+<td>g−1</td>
+<td>[X^(g−1)] B₀</td>
+</tr>
+<tr class="odd">
+<td>2g+1</td>
+<td>q−1</td>
+<td>r−1</td>
+<td>g−1</td>
+<td>[X^(g−1)] B₀</td>
+</tr>
+<tr class="even">
+<td>2g</td>
+<td>q−1</td>
+<td>r</td>
+<td>g−2</td>
+<td>[X^r] A₀</td>
+</tr>
+</tbody>
+</table>
+<p>Here a negative degree bound means the zero polynomial. These
+dimensions give dim V=r+g. If Ef=0 the two distinct roots over each x
+force A₀(x)=B₀(x)=0. Both are divisible by D; the bounds force zero
+except possibly A₀ a scalar multiple of D in the last row, excluded by
+the ∞ coordinate. Thus E is injective.</p>
+<p>For any r-coordinate set T, E_T is surjective. Prescribe ∞ first if
+present. Each x at which both finite coordinates occur in T fixes B₀(x)
+using the difference of the two desired values divided by the difference
+of their roots. There are at most floor(r/2) such x. The number of B₀
+coefficients equals floor(r/2); if its top coefficient is prescribed, r
+is even and the number of doubled x is at most (r−2)/2. Interpolate B₀
+with those conditions. Each remaining distinct x fixes A₀(x); there are
+at most r, or r−1 when the ∞ coefficient is prescribed. The degree
+bounds above permit interpolation in every case.</p>
+<h2 id="symplectic-code-and-the-full-distance-proof">3. Symplectic code
+and the full distance proof</h2>
+<p>For A₀+YB₀ define ℓ(A₀+YB₀) = [X^(-1)]∞ A₀/(DP), L(A₀+YB₀) =
+[X^(-1)]∞ A₀/P. Then ℓ(Df)=L(f). The pairing ℓ(fh) is symmetric. Define
+C={(Ef,z): f∈V, z∈K^Ω, z·Eh=ℓ(fh) for every h∈V}. Since E is injective,
+for fixed f the linear equations for z have rank dim V. Hence dim
+C=n. The symplectic inner product of (Ef,z),(Eh,z′) vanishes by
+commutativity. Nondegeneracy of the symplectic form and dim C=n give
+self-duality; the trace form has the same orthogonal complement because
+C is K-linear and the field trace pairing is nondegenerate.</p>
+<p>Suppose a nonzero codeword has weight ≤r. Choose r+1 zero coordinates
+S, leaving T=Ω∖S of size r. Let T₀=T∩Ω₀ and ε=1 if ∞∈S, otherwise 0. If
+f=0 then z is supported in T and orthogonal to E_T(V)=K^T, impossible.
+Thus f≠0 and δ(f)≤M−ε.</p>
+<p>Let I be the ideal of functions vanishing on T₀. Since every
+quadratic splits into two distinct roots at x∈S_r, the Chinese remainder
+theorem gives A/DA≅K^(2r) with the evaluation coordinates, and dim
+A/I=|T₀|=r−1+ε. Since f vanishes at the finite coordinates of S, fI⊆DA.
+Define the ideal J={j∈A:Dj∈fI}. Then DJ=fI. Comparing the codimensions
+in A/fI, using multiplication by D and by f, gives</p>
+<pre><code>b=dim A/J=δ(f)+|T₀|−2r=δ(f)−r−1+ε,  0≤b≤2g−2.</code></pre>
+<p>For j∈J with δ(j)≤2g−1+b, write Dj=fh with h∈I. If j≠0,
+multiplicativity gives δ(h)=2r+δ(j)−δ(f)≤M−1+ε. Thus h∈V, and when ∞∈T
+one has δ(h)&lt;M. Hence Eh vanishes on T, so z·Eh=0 and
+L(j)=ℓ(Dj)=ℓ(fh)=0. (1)</p>
+<p>If b=0 then J=A, and j=X^(g−1) contradicts (1) because L(j)=1/lc(P).
+This includes the boundary q=2,3.</p>
+<p>For b&gt;0 choose a K[X]-basis of J with matrix B_J in the basis
+(1,Y), and normalize its determinant u to be monic. Then deg u=b and
+uA⊆J. Divide u=Pw+h₀, deg h₀&lt;g. For 0≤j≤g−1−floor(b/2), (1) applies
+to X^j u, so [X^(-1)]∞ X^j h₀/P=0. A leading-coefficient test gives deg
+h₀&lt;floor(b/2). If b&lt;g then h₀=u, contrary to this bound.
+Consequently w≠0 and deg w=b−g&lt;floor(b/2).</p>
+<p>The functional L on W={v:δ(v)≤2g−1+b} factors through (W+J)/J by (1),
+and extends to a linear functional φ on A/J. Pull back through A/uA. The
+pairing [X^(-1)]∞ cd/u on K[X]/(u) is nondegenerate: for a nonzero
+representative c of degree d&lt;b, multiply by X^(b−1−d). Consequently
+there exist representatives w′,k of degree &lt;b such that</p>
+<pre><code>φ(A₀+YB₀+J)=[X^(-1)]∞(w′A₀+kB₀)/u.</code></pre>
+<p>For 0≤j&lt;b, X^j∈W. The difference 1/P−w/u=h₀/(Pu) starts at order
+X^(−b−1) or lower. Comparing φ(X^j) with L(X^j) and using nondegeneracy
+yields w′=w. For 0≤j&lt;floor(b/2), YX^j∈W and L(YX^j)=0; comparing the
+leading coefficient of k gives deg k&lt;ceil(b/2).</p>
+<p>For any basis column A₀+YB₀ of J, all its polynomial multiples are in
+J, so wA₀+kB₀≡0 mod u by nondegeneracy. Applying the same to Y(A₀+YB₀)
+gives kA₀+(Fw+σk)B₀≡0 mod u. Thus the product</p>
+<pre><code>[[w,k],[k,Fw+σk]] B_J</code></pre>
+<p>has entries divisible by u. Its determinant is divisible by u² and
+det B_J=u. Therefore u divides Fw²+σwk−k². Homogeneity of Q,R and Pw≡−h₀
+mod u give u | XQ(−h₀,w)+R(−h₀,w)+σwk−k². (2)</p>
+<p>Put t=max(deg h₀,deg w), so t≥0 and anisotropy gives deg Q(−h₀,w)=2t.
+If deg k≤t, the term XQ has the unique highest degree 2t+1. If deg
+k&gt;t then −k² has the unique highest degree 2deg k. Both degrees are
+strictly less than b, since t&lt;floor(b/2) and deg k&lt;ceil(b/2). In
+either case (2) claims a monic degree-b polynomial divides a nonzero
+lower-degree polynomial. Contradiction. This proves distance ≥r+1. The
+additive Singleton bound follows by puncturing d−1 coordinates:
+q<sup>n≤q</sup>(2(n−d+1)), yielding d≤r+1.</p>
+<h2 id="state-and-finite-certificates">4. State and finite
+certificates</h2>
+<p>A self-dual trace-symplectic additive code defines a one-dimensional
+nonbinary stabilizer state: choose a GF(p)-basis of labels, adjust the
+phases so each Pauli generator has order p, and take their common fixed
+space. Independence gives a group of q^n commuting operators with no
+nonidentity scalar; the projector is q^(−n) times their sum, of trace
+one. Every nonzero label has weight ≥r+1, hence has a traceless local
+factor outside every r-coordinate set. Its partial trace vanishes there.
+Only the identity contributes, giving q^(−r) I on each such set. This
+proves AME(n,q).</p>
+<p>For an explicit generator, let G have rows E(f_i) for the monomial
+basis of V, H_ij=ℓ(f_i f_j). For any pivot-column set I of G put
+Z_I=H(G_I<sup>T)</sup>(-1), Z_{I^c}=0. Let U have rows spanning the
+right nullspace of G. The generator consists of (G,Z) above (0,U); its n
+rows are independent and symplectically orthogonal. A cut J of r+1
+positions has full row rank for the combined X/Z columns iff no nonzero
+codeword vanishes on it. The companion program produces actual
+integer-encoded finite-field generator matrices, verifies rank and
+isotropy, and performs exhaustive small-case and deterministic sampled
+larger-case cut checks. The universal proof is §3, not the sampled
+checks.</p>
+<h2 id="literature-and-distinction-from-earlier-work">5. Literature and
+distinction from earlier work</h2>
+<ul>
+<li>Ketkar, Klappenecker, Kumar and Sarvepalli, <em>Nonbinary stabilizer
+codes over finite fields</em>, IEEE TIT 52 (2006), 4892–4914,
+arXiv:quant-ph/0508070, provides the stabilizer correspondence.</li>
+<li>Hontarenko and Życzkowski, <a
+href="https://arxiv.org/abs/2609.11796v2">arXiv:2609.11796v2</a>, prove
+the odd-prime-power range through 2q. Odd 2q−1 is not a new existence
+claim.</li>
+<li>The earlier <a
+href="https://doi.org/10.5281/zenodo.25518758">V1.0.7</a>
+characteristic-two theorem guarantees 2≤N≤2q−2, and the <a
+href="https://gexi-hub.github.io/ame-constructions-and-bounds-public/ame-dec25d-proof.html">25
+December cubic norm result</a> gives weaker auxiliary rank bounds (not
+the new pure states).</li>
+<li><a href="https://arxiv.org/abs/2612.18501v1">OpenPhysics-Bench,
+arXiv:2612.18501v1</a> D44 lists AME(19,9) and AME(23,11); both excluded
+from the twelve highlighted points because of prior public coverage.
+Small previously known cases are not new claims.</li>
+<li><a href="https://arxiv.org/abs/2612.17724v3">McGuire,
+arXiv:2612.17724v3</a>: his characteristic-two Theorem 1.1(d) does not
+imply the target pure [[31,1,16]] or [[63,1,32]] codes under its bound
+3(u+k−1)≤2^j−2.</li>
+<li><a href="https://arxiv.org/abs/2612.45363v1">Bhagat and Yadav,
+arXiv:2612.45363v1</a> give additive MDS column-twisting methods, not
+the present trace-symplectic self-duality and norm-ideal argument.</li>
+<li><a href="https://arxiv.org/abs/2612.00509v2">Pandya,
+arXiv:2612.00509v2</a> supplies a coupling theorem, distinct from this
+direct homogeneous construction.</li>
+</ul>
+<p>Literature review is scoped as of 31 December 2026. The 12 points are
+candidate new explicit existence records, pending further
+literature/maintainer review; no absolute priority claim. The
+manuscript’s assertions about historical exhaustive large-cut runs are
+not relied on here: the attached exact replay reports only checks
+actually executed for this increment. Neither a new even-length result
+nor a global nonexistence claim follows.</p>
+</body>
+</html>

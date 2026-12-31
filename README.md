@@ -1,8 +1,8 @@
 # AME Atlas
 
-[![Latest DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25692246.svg)](https://doi.org/10.5281/zenodo.25692246) · **[Latest frozen archive V1.0.9](https://doi.org/10.5281/zenodo.25692246)** · [All versions](https://doi.org/10.5281/zenodo.25469044)
+[![Latest DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25837584.svg)](https://doi.org/10.5281/zenodo.25837584) · **[Latest frozen archive V1.1.0](https://doi.org/10.5281/zenodo.25837584)** · [All versions](https://doi.org/10.5281/zenodo.25469044)
 
-[Previous V1.0.8](https://doi.org/10.5281/zenodo.25660322) · [Fixed 1.0.9 source tree](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/tree/cdf6cbdd3225ef4a356b4ec0d8530d84c482ae15)
+[Previous V1.0.9](https://doi.org/10.5281/zenodo.25692246) · [Previous V1.0.8](https://doi.org/10.5281/zenodo.25660322) · [Historical 1.0.9 source tree](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/tree/cdf6cbdd3225ef4a356b4ec0d8530d84c482ae15)
 
 **[Fixed research references and incremental update citations](RESEARCH_UPDATES.md)**
 
@@ -15,9 +15,19 @@
 
 > **Version guide:** V1.0.8 freezes the 26 December verified snapshot together with V1.0.7 (22 December). The live register may subsequently change; cite the corresponding fixed proof. The proof views are presentation-only.
 
+## Live update — 31 December 2026: odd-party existence
+
+**[Frozen V1.1.0 DOI](https://doi.org/10.5281/zenodo.25837584)** · [Pinned source tree](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/tree/a7824dc7758dec758730c61d9e7c201b02ee64c2).
+
+Xi Ge, Yajuan Zang, Zihong Tian. Stabilizer AME(2q+1,q) and AME(2q−1,q) exist for every prime power q. The characteristic-two 2q−1 extension and the 2q+1 family are distinct from the earlier 2q−2 and odd-prime-power 2q existence ranges. Known small cases are credited; the two families do not establish AME(2q,q) for general even q.
+
+Highlighted candidate parameters: (27,13), (31,16), (33,16), (35,17), (39,19), (47,23), (51,25), (55,27), (59,29), (63,31), (63,32), (65,32). The live atlas has 265 parameter rows (178 scoped candidates, 16 publicly covered, 51 pending, 20 earlier-theorem deductions), 102 family rows and 114 rank rows, including two improved to exact rank one. No worldwide priority claim. Exact replay checks rank and isotropy and finite cuts: 8,958 exhaustive small-case cuts plus 12,000 sampled large-case cuts, with zero failures; the universal minimum-distance argument is analytic.
+
+[Full analytic proof](docs/ame-dec31-odd-proof.md) · [Readable proof](https://gexi-hub.github.io/ame-constructions-and-bounds-public/ame-dec31-odd-proof.html) · [12 parameter CSV](docs/odd-ame-parameters.csv) · [Exact certificates and verifier](docs/AME_odd_families_2026-12-31.zip) · [Replay log](docs/ame-dec31-verification.log).
+
 ## 30 December — related verified supplementary results
 
-[Conditional Schmidt-rank and moment bounds](https://github.com/GeXi-hub/quantum-combinatorial-results/blob/main/AME_EVEN_RANK_PROOF.md): scoped restrictions for hypothetical AME states; no unconditional nonexistence or new ordinary existence points. The separate 57-curve-rank-bound paper is permanently archived at [DOI 10.5281/zenodo.25790698](https://doi.org/10.5281/zenodo.25790698). The [fixed dated supplementary archive](https://doi.org/10.5281/zenodo.25791844) includes proof notes, exact programs and checksums. See the [central result register](https://github.com/GeXi-hub/quantum-combinatorial-results/blob/main/HISTORICAL_RESULTS_2026-12-30.md). Prior release counts and DOIs remain unchanged.
+[Conditional Schmidt-rank and moment bounds](https://github.com/GeXi-hub/quantum-combinatorial-results/blob/main/AME_EVEN_RANK_PROOF.md): scoped restrictions for hypothetical AME states; no unconditional nonexistence or new ordinary existence points. The separate 57-curve-rank-bound paper is permanently archived at [English v1.1.0 DOI 10.5281/zenodo.25800279](https://doi.org/10.5281/zenodo.25800279) (historical Chinese [DOI 10.5281/zenodo.25790698](https://doi.org/10.5281/zenodo.25790698)). The [fixed dated supplementary archive](https://doi.org/10.5281/zenodo.25791844) includes proof notes, exact programs and checksums. See the [central result register](https://github.com/GeXi-hub/quantum-combinatorial-results/blob/main/HISTORICAL_RESULTS_2026-12-30.md). Prior release counts and DOIs remain unchanged.
 
 ## Published preprint — 28 December 2026 (Hexagon v1)
 

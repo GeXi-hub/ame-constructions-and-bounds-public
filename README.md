@@ -13,7 +13,7 @@
 
 [![154 archived parameter pairs, 118 scoped candidates, 15 publicly covered, and 21 pending (finite register unchanged)](docs/atlas-overview-v106.png)](https://gexi-hub.github.io/ame-constructions-and-bounds-public/)
 
-> **Version guide:** V1.0.8 freezes the 26 December verified snapshot together with V1.0.7 (22 December). The live register may subsequently change; cite the corresponding fixed proof. The proof views are presentation-only.
+> **Version guide:** The current fixed atlas archive is V1.1.0 (31 December 2026), DOI 10.5281/zenodo.25837584. V1.0.8 freezes the 26 December verified snapshot together with V1.0.7 (22 December). The root `VERSION` file belongs to the historical V1.0.4 snapshot and is intentionally preserved. The live register may subsequently change; cite the corresponding fixed proof. The proof views are presentation-only.
 
 ## Live update — 31 December 2026: odd-party existence
 
@@ -24,6 +24,8 @@ Xi Ge, Yajuan Zang, Zihong Tian. Stabilizer AME(2q+1,q) and AME(2q−1,q) exist 
 Highlighted candidate parameters: (27,13), (31,16), (33,16), (35,17), (39,19), (47,23), (51,25), (55,27), (59,29), (63,31), (63,32), (65,32). The live atlas has 265 parameter rows (178 scoped candidates, 16 publicly covered, 51 pending, 20 earlier-theorem deductions), 102 family rows and 114 rank rows, including two improved to exact rank one. No worldwide priority claim. Exact replay checks rank and isotropy and finite cuts: 8,958 exhaustive small-case cuts plus 12,000 sampled large-case cuts, with zero failures; the universal minimum-distance argument is analytic.
 
 [Full analytic proof](docs/ame-dec31-odd-proof.md) · [Readable proof](https://gexi-hub.github.io/ame-constructions-and-bounds-public/ame-dec31-odd-proof.html) · [12 parameter CSV](docs/odd-ame-parameters.csv) · [Exact certificates and verifier](docs/AME_odd_families_2026-12-31.zip) · [Replay log](docs/ame-dec31-verification.log).
+
+[Representative results](docs/representative-results.html) · [E14 submission #248 (awaiting review)](https://github.com/jpbruneton/open_quantum_problems/issues/248).
 
 ## 30 December — related verified supplementary results
 

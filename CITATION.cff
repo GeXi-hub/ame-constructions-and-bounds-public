@@ -3,12 +3,14 @@ message: "Please cite the actual archived version and relevant mathematical proo
 title: "AME Atlas: Explicit Constructions, Existence and Rank Bounds of Homogeneous Absolutely Maximally Entangled States"
 type: software
 authors:
-  - family-names: "gexi"
-version: "1.0.9"
-doi: "10.5281/zenodo.25692246"
-date-released: "2026-12-28"
+  - family-names: "Ge"
+    given-names: "Xi"
+    orcid: "https://orcid.org/0009-0009-3316-5622"
+version: "1.1.0"
+doi: "10.5281/zenodo.25837584"
+date-released: "2026-12-31"
 repository-code: "https://github.com/GeXi-hub/ame-constructions-and-bounds-public"
-url: "https://doi.org/10.5281/zenodo.25692246"
+url: "https://doi.org/10.5281/zenodo.25837584"
 license:
   - MIT
   - CC-BY-4.0

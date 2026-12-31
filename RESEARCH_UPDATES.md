@@ -2,6 +2,14 @@
 
 Curated by **gexi**. This living index distinguishes permanent, commit-specific references from the evolving main branch. The index itself may change; each linked commit identifies the exact recorded files, and the archived releases remain unchanged.
 
+## 31 December 2026 — odd-party AME existence
+
+Xi Ge, Yajuan Zang and Zihong Tian. For every prime power q, stabilizer AME(2q+1,q) and AME(2q−1,q) exist. The highlighted scope is the 2q+1 family and the characteristic-two 2q−1 extension, with known cases credited. Twelve concrete candidates are indexed, and the rank bounds for (31,16) and (63,32) improve to one. The universal distance proof is analytic; exact evidence includes 8,958 exhaustive small-case cuts and 12,000 sampled large-case cuts. No global priority or general even-q AME(2q,q) claim.
+
+- [Fixed V1.1.0 archive DOI](https://doi.org/10.5281/zenodo.25837584) · [Full proof](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/blob/a7824dc7758dec758730c61d9e7c201b02ee64c2/docs/ame-dec31-odd-proof.md) · [Verification bundle](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/blob/a7824dc7758dec758730c61d9e7c201b02ee64c2/docs/AME_odd_families_2026-12-31.zip) · [Parameter records](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/blob/a7824dc7758dec758730c61d9e7c201b02ee64c2/docs/odd-ame-parameters.csv)
+- [Published proof commit](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/commit/a7824dc7758dec758730c61d9e7c201b02ee64c2) · [E14 submission #248 (awaiting review)](https://github.com/jpbruneton/open_quantum_problems/issues/248).
+- See also the separate [English 57-curve-rank-bound archive](https://doi.org/10.5281/zenodo.25800279), and its [historical Chinese archive](https://doi.org/10.5281/zenodo.25790698). These are not the new odd-party theorem archive.
+
 ## 27 December 2026
 
 - **AME(15,24)**: one additional homogeneous ordinary existence parameter from explicit complementary GF(3)/GF(8) graph cuts. Exact field arithmetic verified all 6,435 balanced cuts; the related thirty ordinary parameters already covered were not re-counted.

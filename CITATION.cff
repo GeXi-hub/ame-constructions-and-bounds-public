@@ -6,11 +6,15 @@ authors:
   - family-names: "Ge"
     given-names: "Xi"
     orcid: "https://orcid.org/0009-0009-3316-5622"
-version: "1.1.0"
-doi: "10.5281/zenodo.25837584"
-date-released: "2026-12-31"
+  - family-names: "Zang"
+    given-names: "Yajuan"
+  - family-names: "Tian"
+    given-names: "Zihong"
+version: "1.1.1"
+doi: "10.5281/zenodo.25858663"
+date-released: "2027-01-01"
 repository-code: "https://github.com/GeXi-hub/ame-constructions-and-bounds-public"
-url: "https://doi.org/10.5281/zenodo.25837584"
+url: "https://doi.org/10.5281/zenodo.25858663"
 license:
   - MIT
   - CC-BY-4.0

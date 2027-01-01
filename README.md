@@ -1,8 +1,8 @@
 # AME Atlas
 
-[![Latest DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25837584.svg)](https://doi.org/10.5281/zenodo.25837584) · **[Latest frozen archive V1.1.0](https://doi.org/10.5281/zenodo.25837584)** · [All versions](https://doi.org/10.5281/zenodo.25469044)
+[![Latest DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25858663.svg)](https://doi.org/10.5281/zenodo.25858663) · **[Latest frozen archive V1.1.1](https://doi.org/10.5281/zenodo.25858663)** · [All versions](https://doi.org/10.5281/zenodo.25469044)
 
-[Previous V1.0.9](https://doi.org/10.5281/zenodo.25692246) · [Previous V1.0.8](https://doi.org/10.5281/zenodo.25660322) · [Historical 1.0.9 source tree](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/tree/cdf6cbdd3225ef4a356b4ec0d8530d84c482ae15)
+[Previous V1.1.0](https://doi.org/10.5281/zenodo.25837584) · [Previous V1.0.9](https://doi.org/10.5281/zenodo.25692246) · [Previous V1.0.8](https://doi.org/10.5281/zenodo.25660322) · [Historical 1.0.9 source tree](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/tree/cdf6cbdd3225ef4a356b4ec0d8530d84c482ae15)
 
 **[Fixed research references and incremental update citations](RESEARCH_UPDATES.md)**
 
@@ -13,7 +13,7 @@
 
 [![154 archived parameter pairs, 118 scoped candidates, 15 publicly covered, and 21 pending (finite register unchanged)](docs/atlas-overview-v106.png)](https://gexi-hub.github.io/ame-constructions-and-bounds-public/)
 
-> **Version guide:** The current fixed atlas archive is V1.1.0 (31 December 2026), DOI 10.5281/zenodo.25837584. V1.0.8 freezes the 26 December verified snapshot together with V1.0.7 (22 December). The root `VERSION` file belongs to the historical V1.0.4 snapshot and is intentionally preserved. The live register may subsequently change; cite the corresponding fixed proof. The proof views are presentation-only.
+> **Version guide:** The latest fixed atlas research increment is V1.1.1 (1 January 2027), DOI 10.5281/zenodo.25858663. The earlier 31 December odd-party theorem remains archived at V1.1.0 (DOI 10.5281/zenodo.25837584). V1.0.8 freezes the 26 December verified snapshot together with V1.0.7 (22 December). The root `VERSION` file belongs to the historical V1.0.4 snapshot and is intentionally preserved. The live register may subsequently change; cite the corresponding fixed proof. The proof views are presentation-only.
 
 ## Live update — 1 January 2027: uniform mixed-state rank extensions
 
@@ -21,7 +21,7 @@ Xi Ge, Yajuan Zang, Zihong Tian. General rank bound r_(2q+2a+1)(q) ≤ q^(2a) fo
 
 [Full English proof](docs/ame-jan1-rank-proof.md) · [Readable proof](https://gexi-hub.github.io/ame-constructions-and-bounds-public/ame-jan1-rank-proof.html) · [Parameter CSV](docs/ame-jan1-parameters.csv) · [Rank CSV](docs/ame-jan1-ranks.csv) · [Family CSV](docs/ame-jan1-families.csv) · [Exact verification bundle](docs/AME_rank_extensions_2027-01-01.zip) · [Replay log](docs/ame-jan1-verification.log).
 
-Earlier frozen releases and DOI records are preserved. Cite this dated increment and its fixed archive when available.
+**[Fixed research archive V1.1.1](https://doi.org/10.5281/zenodo.25858663)**. Earlier frozen releases and DOI records are preserved. Cite the actual fixed version for each mathematical result.
 
 ## Live update — 31 December 2026: odd-party existence
 
@@ -33,7 +33,7 @@ Highlighted candidate parameters: (27,13), (31,16), (33,16), (35,17), (39,19), (
 
 [Full analytic proof](docs/ame-dec31-odd-proof.md) · [Readable proof](https://gexi-hub.github.io/ame-constructions-and-bounds-public/ame-dec31-odd-proof.html) · [12 parameter CSV](docs/odd-ame-parameters.csv) · [Exact certificates and verifier](docs/AME_odd_families_2026-12-31.zip) · [Replay log](docs/ame-dec31-verification.log).
 
-[Representative results](docs/representative-results.html) · [E14 submission #248 (awaiting review)](https://github.com/jpbruneton/open_quantum_problems/issues/248).
+[Representative results](docs/representative-results.html) · [E14 #248 (accepted; technical review)](https://github.com/jpbruneton/open_quantum_problems/issues/248) · [External technical review](https://github.com/jpbruneton/open_quantum_problems/blob/a7cb78df52aab85cffe0ab1a83014e4e2d882bc5/docs/reviews/2026-12-31-literature-update.md#issues). The listing is not a peer-review or Lean-certification claim.
 
 ## 30 December — related verified supplementary results
 

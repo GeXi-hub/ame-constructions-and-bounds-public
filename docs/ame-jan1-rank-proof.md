@@ -2,7 +2,8 @@
 
 **Xi Ge, Yajuan Zang, and Zihong Tian**  
 Hebei Normal University  
-Research notes dated 31 December 2026; public increment 1 January 2027.
+Research notes dated 31 December 2026; public increment 1 January 2027.  
+**Fixed research archive V1.1.1:** [10.5281/zenodo.25858663](https://doi.org/10.5281/zenodo.25858663).
 
 This research increment records exact constructions and finite verification. It is not a claim of journal acceptance or worldwide priority. The two constructions are separate from the earlier general odd-party pure-state theorem (DOI [10.5281/zenodo.25837584](https://doi.org/10.5281/zenodo.25837584)) and from the 57-curve-rank-bound paper ([10.5281/zenodo.25800279](https://doi.org/10.5281/zenodo.25800279)).
 

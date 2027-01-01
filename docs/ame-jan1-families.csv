@@ -1,0 +1,7 @@
+id,title,statement,scope
+J01-F01,Enlarged evaluation code: general odd-party rank bound,"r_(2q+2a+1)(q) ≤ q^(2a), q≥3 prime power; 1≤a≤q−1 odd q, 1≤a≤q−2 even q. Coupling gives AME(2q+2a+1,qt) for t≥q^(2a) and mother AME(2q+2a+2,t), in particular every such prime-power t.",General sufficient construction; improves D25-G01 for a=1 where applicable; overlaps may exist.
+J01-F02,"Nested algebraic-curve codes, q=8","r_(25+2a)(8) ≤ 8^(2a+2), 0≤a≤8; AME(25+2a,8t) for t≥8^(2a+2) with AME(25+2a+1,t), including prime-power t.",Sufficient family; not all formula instances new or stronger.
+J01-F03,"Nested algebraic-curve codes, q=13","r_(39+2a)(13) ≤ 13^(2a+2), 0≤a≤12; AME(39+2a,13t) for t≥13^(2a+2) with AME(39+2a+1,t), including prime-power t.",Sufficient family; not all formula instances new or stronger.
+J01-F04,"Nested algebraic-curve codes, q=17","r_(47+2a)(17) ≤ 17^(2a+2), 0≤a≤16; AME(47+2a,17t) for t≥17^(2a+2) with AME(47+2a+1,t), including prime-power t.",Sufficient family; not all formula instances new or stronger.
+J01-F05,"Nested algebraic-curve codes, q=25","r_(63+2a)(25) ≤ 25^(2a+2), 0≤a≤24; AME(63+2a,25t) for t≥25^(2a+2) with AME(63+2a+1,t), including prime-power t.",Sufficient family; not all formula instances new or stronger.
+J01-F06,"Nested algebraic-curve codes, q=29","r_(67+2a)(29) ≤ 29^(2a+2), 0≤a≤28; AME(67+2a,29t) for t≥29^(2a+2) with AME(67+2a+1,t), including prime-power t.",Sufficient family; not all formula instances new or stronger.

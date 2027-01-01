@@ -1,0 +1,48 @@
+Independent exact finite-field extension checks, 2027-01-01
+q=3,a=1,n=9,rank=7; isotropic; 126/126 exhaustive cuts PASS
+q=4,a=1,n=11,rank=9; isotropic; 462/462 exhaustive cuts PASS
+q=5,a=1,n=13,rank=11; isotropic; 1716/1716 exhaustive cuts PASS
+q=5,a=2,n=15,rank=11; isotropic; 6435/6435 exhaustive cuts PASS
+q=7,a=1,n=17,rank=15; isotropic; 493/24310 deterministically sampled cuts PASS
+q=7,a=2,n=19,rank=15; isotropic; 499/92378 deterministically sampled cuts PASS
+q=7,a=3,n=21,rank=15; isotropic; 500/352716 deterministically sampled cuts PASS
+q=8,a=1,n=19,rank=17; isotropic; 497/92378 deterministically sampled cuts PASS
+q=8,a=2,n=21,rank=17; isotropic; 500/352716 deterministically sampled cuts PASS
+q=8,a=3,n=23,rank=17; isotropic; 500/1352078 deterministically sampled cuts PASS
+q=9,a=1,n=21,rank=19; isotropic; 500/352716 deterministically sampled cuts PASS
+q=9,a=2,n=23,rank=19; isotropic; 500/1352078 deterministically sampled cuts PASS
+q=47,a=1,n=97,rank=95; isotropic; 50/12738806129490428451365214300 deterministically sampled cuts PASS
+q=53,a=1,n=109,rank=107; isotropic; 50/49263609265046928387789436527216 deterministically sampled cuts PASS
+q=59,a=1,n=121,rank=119; isotropic; 50/191645966716130525165099506263706416 deterministically sampled cuts PASS
+q=61,a=1,n=125,rank=123; isotropic; 50/3017467217880703353213932318284164000 deterministically sampled cuts PASS
+q=64,a=1,n=131,rank=129; isotropic; 50/188694833082770476622296176145946360850 deterministically sampled cuts PASS
+
+Replayed on 2027-01-01 using Python 3 and GNU C++17, original PDF-embedded programs.
+verify8.py
+11 462 PASS
+13 1716 PASS
+15 6435 PASS
+17 24310 PASS
+Klein quartic points, orbits and local expansion PASS
+verify25.cpp
+Hermitian Gram matrix verified
+Set size 12, total 2704156, rank 11 on the first 11 rows for every set.
+Set size 13, total 2496144, rank 11 on the first 11 rows for every set.
+12-column sets where u or v (respectively) lies in restricted row space: 39076 37804
+On 13 columns both residues are nonzero. All 63 nonzero ratios occur.
+Total proportional pairs: 34602, min and max multiplicities: 198 652
+PASS
+verify_g4.cpp:
+13 points 38 126 28854 tested 22365
+elliptic counts 414 414, survivors 0 0. PASS
+17 points 46 230 84934 tested 68917
+elliptic counts 508 508, survivors 0 0. PASS
+25 points 62 502 391782 tested 321893
+elliptic counts 1055 1113, survivors 0 0. PASS
+29 points 66 750 711894 tested 637197
+elliptic counts 1454 1460, survivors 0 0. PASS
+independent.cpp:
+s=13 Q=(5,11,39) divisors=22365 elliptic-filtered=414,414 remainder0=44/14/356/0 remainder1=1/52/13/348 all excluded
+s=17 Q=(2,1,238) divisors=68917 elliptic-filtered=508,508 remainder0=46/30/432/0 remainder1=1/46/29/432 all excluded
+s=25 Q=(81,623,207) divisors=321893 elliptic-filtered=1055,1113 remainder0=5/46/1004/0 remainder1=0/43/160/910 all excluded
+s=29 Q=(63,741,103) divisors=637197 elliptic-filtered=1454,1460 remainder0=0/174/1280/0 remainder1=0/14/190/1256 all excluded

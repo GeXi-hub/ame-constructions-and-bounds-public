@@ -1,0 +1,17 @@
+N,d,auxiliary_q,mother_t,method,status,note
+25,536,8,67,Theorem B,original_candidate,Existence from rank bound and prime-power mother; worldwide priority not certified
+25,568,8,71,Theorem B,original_candidate,Existence from rank bound and prime-power mother; worldwide priority not certified
+25,584,8,73,Theorem B,original_candidate,Existence from rank bound and prime-power mother; worldwide priority not certified
+33,272,16,17,tensor product of known AME factors,previous_research_derived,"Deduction only; factors from Dec31 Ge-Zang-Tian and, where applicable, Hontarenko–Życzkowski"
+33,304,16,19,tensor product of known AME factors,previous_research_derived,"Deduction only; factors from Dec31 Ge-Zang-Tian and, where applicable, Hontarenko–Życzkowski"
+39,2249,13,173,Theorem B,original_candidate,Existence from rank bound and prime-power mother; worldwide priority not certified
+47,4981,17,293,Theorem B,original_candidate,Existence from rank bound and prime-power mother; worldwide priority not certified
+63,992,31,32,tensor product of known AME factors,previous_research_derived,"Deduction only; factors from Dec31 Ge-Zang-Tian and, where applicable, Hontarenko–Życzkowski"
+63,15775,25,631,Theorem B,original_candidate,Existence from rank bound and prime-power mother; worldwide priority not certified
+65,1184,32,37,tensor product of known AME factors,previous_research_derived,"Deduction only; factors from Dec31 Ge-Zang-Tian and, where applicable, Hontarenko–Życzkowski"
+67,24737,29,853,Theorem B,original_candidate,Existence from rank bound and prime-power mother; worldwide priority not certified
+97,104011,47,2213,"Theorem A, a=1",original_candidate,Existence from rank bound and prime-power mother; worldwide priority not certified
+109,149407,53,2819,"Theorem A, a=1",original_candidate,Existence from rank bound and prime-power mother; worldwide priority not certified
+121,205969,59,3491,"Theorem A, a=1",original_candidate,Existence from rank bound and prime-power mother; worldwide priority not certified
+125,227347,61,3727,"Theorem A, a=1",original_candidate,Existence from rank bound and prime-power mother; worldwide priority not certified
+131,262336,64,4099,"Theorem A, a=1",original_candidate,Existence from rank bound and prime-power mother; worldwide priority not certified

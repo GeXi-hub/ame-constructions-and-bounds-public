@@ -15,6 +15,14 @@
 
 > **Version guide:** The current fixed atlas archive is V1.1.0 (31 December 2026), DOI 10.5281/zenodo.25837584. V1.0.8 freezes the 26 December verified snapshot together with V1.0.7 (22 December). The root `VERSION` file belongs to the historical V1.0.4 snapshot and is intentionally preserved. The live register may subsequently change; cite the corresponding fixed proof. The proof views are presentation-only.
 
+## Live update — 1 January 2027: uniform mixed-state rank extensions
+
+Xi Ge, Yajuan Zang, Zihong Tian. General rank bound r_(2q+2a+1)(q) ≤ q^(2a) for prime-power q≥3 in the stated range of a, and five nested algebraic-curve families at q=8,13,17,25,29. In particular r_25(8) improves from 512 to 64. Six family records, 17 selected nested-code rank bounds (one improved existing record) and 5 illustrative general bounds, and 16 newly indexed point examples (12 scoped candidates and four earlier-theorem deductions). The live atlas contains 281 concrete pairs (190 candidate, 16 publicly covered, 51 pending, 24 derived), 108 family rows and 135 rank rows. The fixed-space rank obstruction is conditional, not a lower bound in all spaces. No worldwide novelty claim.
+
+[Full English proof](docs/ame-jan1-rank-proof.md) · [Readable proof](https://gexi-hub.github.io/ame-constructions-and-bounds-public/ame-jan1-rank-proof.html) · [Parameter CSV](docs/ame-jan1-parameters.csv) · [Rank CSV](docs/ame-jan1-ranks.csv) · [Family CSV](docs/ame-jan1-families.csv) · [Exact verification bundle](docs/AME_rank_extensions_2027-01-01.zip) · [Replay log](docs/ame-jan1-verification.log).
+
+Earlier frozen releases and DOI records are preserved. Cite this dated increment and its fixed archive when available.
+
 ## Live update — 31 December 2026: odd-party existence
 
 **[Frozen V1.1.0 DOI](https://doi.org/10.5281/zenodo.25837584)** · [Pinned source tree](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/tree/a7824dc7758dec758730c61d9e7c201b02ee64c2).
